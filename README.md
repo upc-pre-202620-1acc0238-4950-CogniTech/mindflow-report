@@ -5377,8 +5377,75 @@ La Tabla 108 detalla las User Stories del Sprint. Todas provienen del Product Ba
 
 La suma de 35 Story Points coincide con la velocity del Sprint, que continúa la tendencia de los Sprints anteriores (25 en el Sprint 1 y 30 en el Sprint 2). US30 se limita a las entradas del Diario. US20 (Registro de interacciones de IA, 2 Story Points) no entra en este Sprint: es una historia técnica sin efecto visible para el usuario y su inclusión elevaría la suma a 37, por encima de la velocity, por lo que permanece en el Product Backlog.
 
-## 4.3. Validation Interviews
 
+#### 4.2.3.2. Aspect Leaders and Collaborators
+
+Para el Sprint 3, el equipo organizó el trabajo en seis aspectos principales: la integración de la autenticación mediante Google; la sincronización de entradas del Diario sin conexión; la implementación de etiquetas contextuales y adjuntos multimedia; el desarrollo de analíticas mediante inteligencia artificial; la configuración de recordatorios de hidratación; y las pruebas automatizadas, documentación y evidencia del Sprint Review.
+
+Cada aspecto cuenta con un líder (**L**), encargado de coordinar su desarrollo y seguimiento, y colaboradores (**C**), quienes participan en las actividades de implementación, integración, validación y documentación. La distribución de responsabilidades propuesta se presenta en la Tabla 109.
+
+**Tabla 109. Sprint 3 — Aspect Leaders and Collaborators.**
+
+| Team Member (Last Name, First Name) | GitHub Username | Autenticación con Google | Sincronización offline | Diario: etiquetas y adjuntos | Analíticas con IA | Recordatorios | Pruebas, documentación y evidencia |
+|:---|:---|:---:|:---:|:---:|:---:|:---:|:---:|
+| Cabrera Sotelo, Camila Celeste | whcamm | C | C | **L** | C | C | C |
+| Jáuregui Cerna, Jean Franco | JFranco556 | **L** | C | C | C | **L** | C |
+| Limache Coronel, Imanol Fabrizio | ImaLi06 | C | C | C | C | C | **L** |
+| Güere Calero, Fernando Julio | FerG17 | C | **L** | C | **L** | C | C |
+| Díaz De la Cruz, Sebastián Gabriel | tipaso07 | C | C | C | C | C | C |
+
+La distribución propuesta considera la experiencia adquirida por los integrantes durante los Sprints anteriores. Cabrera Sotelo lidera las funcionalidades del Diario debido a su experiencia en la implementación e integración de sus interfaces. Jáuregui Cerna asume la coordinación de la autenticación y los recordatorios por su participación previa en las funcionalidades de cuenta y configuración de la aplicación móvil. Güere Calero lidera la sincronización offline y las analíticas con inteligencia artificial debido a su experiencia en la integración de los Web Services. Limache Coronel coordina las actividades de validación y recopilación de evidencias del Sprint Review. Díaz De la Cruz participa en la organización del Sprint Backlog, el seguimiento de las User Stories y la documentación de las responsabilidades del equipo.
+
+#### 4.2.3.3. Sprint Backlog 3
+
+El objetivo del Sprint 3 es completar las funcionalidades pendientes del Product Backlog en la aplicación móvil Flutter, incorporando mejoras en el Diario, la sincronización de datos sin conexión, las analíticas mediante inteligencia artificial, los recordatorios de hidratación y la autenticación con Google.
+
+Las ocho User Stories seleccionadas durante el Sprint Planning 3 se descompusieron en tareas específicas de desarrollo, integración y validación. Estas actividades permiten organizar el trabajo del equipo y realizar el seguimiento de las funcionalidades correspondientes a la entrega TB2. La Tabla 110 presenta el Sprint Backlog 3, considerando los 35 Story Points planificados.
+
+**Tabla 110. Sprint 3 — Sprint Backlog 3.**
+
+| Sprint # | Sprint 3 | | | | | | |
+|---|---|---|---|---|---|---|---|
+| **User Story Id** | **User Story Title** | **Work-Item Id** | **Work-Item Title** | **Description** | **Story Points (US)** | **Assigned To** | **Status** |
+| US01 | Registro con OAuth (Google) | T01 | Integrar el SDK de Google | Incorporar el SDK de autenticación de Google en la aplicación Flutter. | 3 | JFranco556 | To-do |
+| US01 | Registro con OAuth (Google) | T02 | Integrar OAuth con el backend | Conectar el flujo de autenticación mediante Google con los Web Services. | — | JFranco556 | To-do |
+| US01 | Registro con OAuth (Google) | T03 | Validar la autenticación | Verificar el registro y el inicio de sesión mediante una cuenta de Google. | — | JFranco556 | To-do |
+| US30 | Sincronización de datos offline | T04 | Implementar almacenamiento local | Almacenar localmente las entradas del Diario cuando no exista conexión a Internet. | 8 | FerG17 | Done |
+| US30 | Sincronización de datos offline | T05 | Implementar cola de sincronización | Gestionar las entradas pendientes de sincronización con el backend. | — | FerG17 | Done |
+| US30 | Sincronización de datos offline | T06 | Sincronizar entradas pendientes | Enviar las entradas almacenadas localmente cuando se recupere la conectividad. | — | FerG17 | Done |
+| US30 | Sincronización de datos offline | T07 | Gestionar duplicados | Evitar registros duplicados y mantener separados los datos de cada usuario. | — | FerG17 | Done |
+| US38 | Pruebas automatizadas | T08 | Pruebas de sincronización offline | Implementar pruebas automatizadas para verificar el almacenamiento y la sincronización de entradas. | 5 | FerG17 | Done |
+| US38 | Pruebas automatizadas | T09 | Pruebas de recordatorios y analíticas | Implementar pruebas de configuración de recordatorios y procesamiento de analíticas. | — | FerG17 | Done |
+| US38 | Pruebas automatizadas | T10 | Pruebas de los Web Services | Implementar pruebas para el análisis emocional y el cálculo de frecuencia de palabras. | — | FerG17 | Done |
+| US38 | Pruebas automatizadas | T11 | Ejecutar y documentar las pruebas | Registrar los resultados de la ejecución de las pruebas automatizadas. | — | ImaLi06 | To-do |
+| US14 | Etiquetas contextuales | T12 | Implementar interfaz de etiquetas | Permitir la incorporación y gestión de etiquetas contextuales en las entradas del Diario. | 2 | whcamm | Done |
+| US14 | Etiquetas contextuales | T13 | Integrar etiquetas con el backend | Conectar las funcionalidades de etiquetas con los Web Services correspondientes. | — | FerG17 | Done |
+| US15 | Adjuntos multimedia | T14 | Implementar selección de archivos | Permitir la selección de archivos multimedia desde el dispositivo. | 5 | whcamm | Done |
+| US15 | Adjuntos multimedia | T15 | Integrar archivos adjuntos | Implementar la carga y visualización de archivos asociados a las entradas del Diario. | — | whcamm | Done |
+| US15 | Adjuntos multimedia | T16 | Eliminar archivos adjuntos | Implementar la eliminación de archivos mediante los servicios del backend. | — | FerG17 | Done |
+| US18 | Resumen semanal mediante IA | T17 | Implementar servicio de resumen semanal | Generar un resumen de las entradas del Diario mediante inteligencia artificial. | 5 | FerG17 | Done |
+| US18 | Resumen semanal mediante IA | T18 | Visualizar resumen semanal | Integrar la visualización del resumen generado por IA en la aplicación Flutter. | — | FerG17 | Done |
+| US32 | Nube de palabras | T19 | Calcular frecuencia de palabras | Procesar las entradas del Diario para obtener las palabras más frecuentes. | 5 | FerG17 | Done |
+| US32 | Nube de palabras | T20 | Visualizar nube de palabras | Representar gráficamente las palabras según su frecuencia de aparición. | — | FerG17 | Done |
+| US27 | Alerta de hidratación | T21 | Configurar recordatorios | Permitir al usuario establecer horarios e intervalos de hidratación. | 2 | JFranco556 | Done |
+| US27 | Alerta de hidratación | T22 | Programar notificaciones locales | Implementar la programación de notificaciones de hidratación en el dispositivo. | — | JFranco556 | Done |
+| US27 | Alerta de hidratación | T23 | Gestionar permisos y horarios | Gestionar los permisos de notificación, las zonas horarias y la cancelación de recordatorios. | — | FerG17 | Done |
+| — | — | — | **Total** | **23 tareas: 19 implementadas y 4 pendientes de ejecución o confirmación.** | **35** | — | — |
+
+El Sprint Backlog 3 comprende un total de ocho User Stories y 35 Story Points planificados. De acuerdo con la revisión del código fuente y el tablero de seguimiento, seis User Stories se encuentran registradas como completadas, lo que representa 27 Story Points. Las historias relacionadas con la autenticación mediante Google y la ejecución documentada de pruebas automatizadas requieren completar o confirmar sus actividades de validación.
+
+Para el seguimiento de las User Stories se utilizó la herramienta Trello, mediante un tablero organizado en cuatro listas: Product Backlog, To-do, In Progress y Done. Esta organización permite visualizar el estado de las funcionalidades correspondientes al Sprint 3.
+
+<div align="center">
+  <img src="assets/img/participants/sprint3-backlog.png" alt="Tablero del Sprint Backlog 3 en Trello" width="900"/>
+</div>
+
+*Figura 171. Tablero de Trello correspondiente al Sprint Backlog 3 de MindFlow.*
+
+Enlace al tablero: [MindFlow Sprint 3](https://trello.com/b/zjbcK5it/mindflow-sprint-3).
+
+
+## 4.3. Validation Interviews
 ### 4.3.1. Diseño de Entrevistas
 
 Las entrevistas de validación buscan conocer cómo usuarios reales de cada segmento objetivo perciben y entienden la **Landing Page** y la **aplicación móvil Android** de MindFlow, e identificar problemas de usabilidad, arquitectura de información y diseño inclusivo. Se realizarán **3 entrevistas por segmento (6 en total)**, con una duración de entre 3 y 5 minutos cada una.
