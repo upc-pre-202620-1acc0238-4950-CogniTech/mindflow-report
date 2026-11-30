@@ -5751,6 +5751,12 @@ Este video de navegación recorre la Mobile Application en Flutter en su versió
 - **Fecha de grabación:** 30/11/2026
 - **Plataforma:** Google Drive
 
+<p align="center">
+<img src="assets/img/product-navigation/Video_Navegacion_Flutter_TB2.png" alt="Fotograma del video de navegación de la aplicación Flutter en su versión final" width="700"/>
+
+*Figura 171.17. Fotograma del video de navegación de la Mobile Application (Flutter) en su versión final, con la vista Hoy.*
+</p>
+
 #### 4.2.3.7. Services Documentation Evidence for Sprint Review
 
 En el Sprint 3 los Web Services sumaron cuatro operaciones a su documentación **OpenAPI (Swagger)**: el resumen semanal generado por IA (`GET /api/v1/analytics/weekly-summary`, US18), la nube de palabras (`GET /api/v1/analytics/word-cloud`, US32) y la eliminación de adjuntos (`DELETE /api/v1/journal/media/{id}`, US15), agregadas en `65c102ded14b`, más la creación de etiquetas (`POST /api/v1/journal/tags`, US14), agregada en la revisión del 17/11/2026 (`484ede67194d`). La documentación se genera a partir de los controladores, por lo que cada endpoint nuevo apareció en Swagger al desplegarse en Railway. Los dos endpoints de analíticas incluyen además un comentario `<summary>` que Swagger muestra como descripción de la operación.
