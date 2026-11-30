@@ -475,6 +475,7 @@ El trabajo de esta entrega incluyó la planificación del Sprint 2 (Sprint Plann
       - [4.2.3.3. Sprint Backlog 3](#4233-sprint-backlog-3)
       - [4.2.3.4. Development Evidence for Sprint Review](#4234-development-evidence-for-sprint-review)
       - [4.2.3.5. Testing Suite Evidence for Sprint Review](#4235-testing-suite-evidence-for-sprint-review)
+      - [4.2.3.6. Execution Evidence for Sprint Review](#4236-execution-evidence-for-sprint-review)
   - [4.3. Validation Interviews](#43-validation-interviews)
     - [4.3.1. Diseño de Entrevistas](#431-diseño-de-entrevistas)
     - [4.3.2. Registro de Entrevistas](#432-registro-de-entrevistas)
@@ -5565,6 +5566,82 @@ El archivo de traducciones `lib/l10n/app_localizations.dart` no está versionado
 *Figura 171.4. Ejecución de las pruebas de `mindflow-backend`: 47 de 47 aprobadas.*
 
 **Qué cubren y qué no.** Las pruebas cubren la lógica de la cola sin conexión (US30), la programación de recordatorios (US27), el flujo de acceso con Google (US01), el cálculo y la presentación de la nube de palabras (US32) y la lectura del análisis de la IA y del resumen semanal (US18). No cubren las etiquetas ni los adjuntos del Diario (US14 y US15), que no tienen pruebas propias. Las pruebas de Flutter usan dobles de prueba en lugar del backend desplegado y las del backend no llaman a Gemini ni a la base de datos, por lo que no hay una suite automatizada de integración ni de extremo a extremo. Tampoco se midió la cobertura de código, la prueba unitaria de Android no se ejecutó en esta revisión y las especificaciones Gherkin siguen sin *step definitions*.
+
+#### 4.2.3.6. Execution Evidence for Sprint Review
+
+En el Sprint 3 el equipo completó en la aplicación oficial en Flutter (`mindflow-mobile-flutter`) las User Stories que aún faltaban del Product Backlog. Las nuevas funcionalidades se conectan a los Web Services desplegados en Railway, salvo los recordatorios, que funcionan solo en el dispositivo. La versión final se distribuye con Firebase App Distribution mediante el flujo de integración continua descrito en la sección 4.2.3.
+
+Logros principales del Sprint:
+
+- **Acceso con Google (US01).** La pantalla de inicio de sesión incluye el botón «Continuar con Google». Este abre el selector de cuentas del teléfono y envía el *ID token* a `POST /api/v1/users/google-auth`, que devuelve la sesión de MindFlow. Si el usuario cierra el selector, permanece en la pantalla de inicio de sesión sin ver un error, y al cerrar sesión la aplicación olvida la cuenta elegida (`04e8ca38e8a9`).
+- **Diario sin conexión (US30).** Si no hay conexión, la entrada se guarda en el teléfono con el estado «Pendiente de sincronizar» y se envía una sola vez con `POST /api/v1/journal/entries/sync` cuando vuelve la red. La cola se separa por usuario y se borra al eliminar la cuenta (`19a842504e19`).
+- **Etiquetas contextuales (US14).** En el detalle de una entrada el usuario crea etiquetas, las asigna y las quita. Las etiquetas se guardan en el backend.
+- **Analíticas con IA (US18 y US32).** La pantalla Análisis agrega la sección «Tu semana según MindFlow AI», con el resumen semanal que genera Gemini, y «Palabras que más se repiten», una nube de palabras en la que el tamaño de cada término depende de su frecuencia en las entradas del periodo.
+- **Recordatorios (US27).** Desde Ajustes → Recordatorios el usuario activa un recordatorio diario de hábitos a la hora que elija y recordatorios de hidratación cada 1, 2, 3 o 4 horas dentro de una franja horaria. Son notificaciones locales que siguen la zona horaria del teléfono (`1e3029b2840d`).
+- **Ajustes sobre la aplicación entregada.** La aplicación vuelve a pedir el PIN después de 30 segundos en segundo plano (`d653849d9cd2`); Hoy, Diario y Análisis se recargan al volver a su pestaña (`e174f0386e0b`); el enlace de la Línea 113 en Hoy inicia la llamada; y los Términos y la Política de Privacidad enlazan al Landing Page.
+- **Adjuntos multimedia (US15).** La carga de adjuntos se implementó en `19a842504e19`, pero `ff96fdd56291` la retiró del detalle de la entrada. Por eso la versión final muestra solo las etiquetas, y los endpoints de adjuntos permanecen únicamente en el backend (sección 4.2.3.4).
+
+##### Vistas implementadas
+
+**Tabla 110.6. Execution Evidence for Sprint Review — Vistas nuevas o modificadas en la Mobile Application (Flutter) durante el Sprint 3.**
+
+| Vista | Funcionalidad implementada | User Stories | Conexión con el backend |
+|---|---|---|---|
+| Acceso | Botón «Continuar con Google» con el selector de cuentas del teléfono y enlaces a los Términos y a la Política de Privacidad (Figura 171.5). | US01 | `POST /api/v1/users/google-auth` |
+| Nueva entrada (sin conexión) | Guardado local de la entrada con aviso «Sin conexión», estado «Pendiente de sincronizar» y envío automático al recuperar la red (Figura 171.6). | US30 | `POST /api/v1/journal/entries/sync` |
+| Detalle de entrada | Creación, asignación y retiro de etiquetas en la entrada (Figura 171.7). | US14 | `GET` y `POST /api/v1/journal/tags`; `GET`, `POST` y `DELETE /api/v1/journal/entry-tags` |
+| Análisis | Secciones «Tu semana según MindFlow AI» y «Palabras que más se repiten», además de las métricas del Sprint 2. Los datos se recargan cada vez que se abre la pestaña (Figura 171.8). | US18, US32 | `GET /api/v1/analytics/weekly-summary`, `GET /api/v1/analytics/word-cloud`, `GET /api/v1/analytics/dashboard` |
+| Recordatorios | Recordatorio de hábitos a una hora elegida y recordatorios de hidratación con un intervalo de 1 a 4 horas dentro de una franja horaria, con solicitud del permiso de notificaciones (Figura 171.9). | US27 | Sin backend: notificaciones locales del dispositivo |
+| Bloqueo por PIN | Vuelve a solicitar el PIN cuando la aplicación regresa después de 30 segundos en segundo plano. | US04 (mejora) | `POST /api/v1/users/pin/verify` |
+
+##### Trazabilidad con las User Stories del Sprint
+
+**Tabla 110.7. Execution Evidence for Sprint Review — Trazabilidad de las User Stories del Sprint 3.**
+
+| User Story | Vista | Tareas del Sprint Backlog (Tabla 110) | Commit de implementación (Tabla 110.1) | Captura |
+|---|---|---|---|---|
+| US01 Registro con OAuth (Google) | Acceso | T01, T02, T03 | `04e8ca38e8a9` | Figura 171.5 |
+| US30 Sincronización de datos offline | Nueva entrada | T04, T05, T06, T07 | `19a842504e19` | Figura 171.6 |
+| US38 Pruebas automatizadas | — | T08, T09, T10, T11 | `19a842504e19`, `04e8ca38e8a9`, `65c102ded14b` | Figuras 171.3 y 171.4 |
+| US14 Etiquetas contextuales | Detalle de entrada | T12, T13 | `19a842504e19` | Figura 171.7 |
+| US15 Adjuntos multimedia | — (retirada de la aplicación) | T14, T15, T16 | `19a842504e19`, retirada en `ff96fdd56291` | — |
+| US18 Resumen semanal mediante IA | Análisis | T17, T18 | `19a842504e19`, `65c102ded14b` | Figura 171.8 |
+| US32 Nube de palabras | Análisis | T19, T20 | `19a842504e19`, `65c102ded14b` | Figura 171.8 |
+| US27 Alerta de hidratación | Recordatorios | T21, T22, T23 | `19a842504e19`, `1e3029b2840d` | Figura 171.9 |
+
+##### Capturas de la aplicación
+
+Las capturas corresponden a la rama `develop` de `mindflow-mobile-flutter` (commit `75835bc`), ejecutada el 30/11/2026 en un emulador de Android, en modo claro e idioma español, con una cuenta recién creada y conectada al backend desplegado en Railway.
+
+**1. Acceso con Google.** La pantalla «Bienvenido de nuevo» muestra el botón «Continuar con Google» y, debajo, el aviso «Al continuar con Google aceptas los Términos y la Política de Privacidad», con enlaces al Landing Page. Debajo del separador «o usa tu correo» se mantiene el acceso con correo y contraseña (Figura 171.5).
+
+<img src="assets/img/flutter-execution/Flutter_Google_SignIn_Sprint3.png" alt="Inicio de sesión con Google en la aplicación Flutter" width="300"/>
+
+*Figura 171.5. Pantalla de acceso de la Mobile Application (Flutter) con el inicio de sesión mediante Google.*
+
+**2. Entrada sin conexión.** Con el modo avión activado (ícono en la barra de estado), la entrada escrita se guarda en el teléfono y aparece en la lista del Diario con el sentimiento «Por analizar» y el estado «Pendiente de sincronizar». Al recuperar la conexión se envía al backend, que la analiza (Figura 171.6).
+
+<img src="assets/img/flutter-execution/Flutter_Diario_Offline_Sprint3.png" alt="Entrada del Diario pendiente de sincronizar en la aplicación Flutter" width="300"/>
+
+*Figura 171.6. Entrada del Diario guardada sin conexión y pendiente de sincronizar.*
+
+**3. Etiquetas en el detalle de la entrada.** Es la misma entrada de la Figura 171.6, ya sincronizada: el backend le asignó el sentimiento «Positivo». Debajo del texto, la sección «Etiquetas» muestra la etiqueta asignada con la opción de quitarla y el botón «Añadir» para agregar otras; más abajo aparece la respuesta de MindFlow AI con su valoración (Figura 171.7).
+
+<img src="assets/img/flutter-execution/Flutter_Etiquetas_Sprint3.png" alt="Etiquetas en el detalle de una entrada en la aplicación Flutter" width="300"/>
+
+*Figura 171.7. Detalle de entrada con etiquetas contextuales.*
+
+**4. Análisis con IA.** Con la selección «Mes», debajo de la positividad general, las categorías principales y los hábitos completados, aparecen el resumen «Tu semana según MindFlow AI», generado a partir de las entradas de la semana, y la nube «Palabras que más se repiten», con los términos de esas entradas («aliviado», «cálculo», «examen», «mejor», «pensaba») (Figura 171.8).
+
+<img src="assets/img/flutter-execution/Flutter_Analisis_IA_Sprint3.png" alt="Resumen semanal y nube de palabras en la aplicación Flutter" width="300"/>
+
+*Figura 171.8. Análisis de la Mobile Application (Flutter) con el resumen semanal generado por IA y la nube de palabras.*
+
+**5. Recordatorios.** Con «Mis hábitos» activado, el aviso diario queda programado a las 20:00. Con «Hidratación» activada, los recordatorios llegan cada 2 horas entre las 09:00 y las 19:00. La nota inferior aclara que los avisos se programan en el teléfono (Figura 171.9).
+
+<img src="assets/img/flutter-execution/Flutter_Recordatorios_Sprint3.png" alt="Configuración de recordatorios en la aplicación Flutter" width="300"/>
+
+*Figura 171.9. Configuración de recordatorios de hábitos e hidratación.*
 
 
 ## 4.3. Validation Interviews
