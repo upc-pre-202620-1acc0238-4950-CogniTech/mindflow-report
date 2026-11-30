@@ -474,6 +474,7 @@ El trabajo de esta entrega incluyó la planificación del Sprint 2 (Sprint Plann
       - [4.2.3.2. Aspect Leaders and Collaborators](#4232-aspect-leaders-and-collaborators)
       - [4.2.3.3. Sprint Backlog 3](#4233-sprint-backlog-3)
       - [4.2.3.4. Development Evidence for Sprint Review](#4234-development-evidence-for-sprint-review)
+      - [4.2.3.5. Testing Suite Evidence for Sprint Review](#4235-testing-suite-evidence-for-sprint-review)
   - [4.3. Validation Interviews](#43-validation-interviews)
     - [4.3.1. Diseño de Entrevistas](#431-diseño-de-entrevistas)
     - [4.3.2. Registro de Entrevistas](#432-registro-de-entrevistas)
@@ -5499,6 +5500,65 @@ La Tabla 110.2 resume los commits sin merge de la Tabla 110.1 por integrante y r
 </div>
 
 *Figura 171.2. Historial de commits de la rama `develop` de `mindflow-backend` entre el 27/11/2026 y el 29/11/2026.*
+
+#### 4.2.3.5. Testing Suite Evidence for Sprint Review
+
+La revisión de `develop` (corte al 30/11/2026) separa las pruebas implementadas de las especificaciones propuestas y registra solo como aprobadas las pruebas que se ejecutaron. En el Sprint 2 la aplicación Flutter tenía un único Widget Test de arranque (Tabla 97). En el Sprint 3 se agregaron pruebas automatizadas en la aplicación Flutter y en los Web Services (US38).
+
+**Tabla 110.3. Testing Suite — Inventario del Sprint 3 y relación con las User Stories.**
+
+| Tipo | Archivo | Casos | Qué verifica | User Stories | Origen | Resultado |
+|---|---|---|---|---|---|---|
+| Unit | [`test/offline_journal_test.dart`](https://github.com/upc-pre-202620-1acc0238-4950-CogniTech/mindflow-mobile-flutter/blob/develop/test/offline_journal_test.dart) (Flutter) | 10 | La entrada escrita sin conexión queda en cola y se envía una sola vez al volver la red; no se pierde si el envío falla; no se encola tras un *timeout*; no se mezcla con la sesión de otro usuario; descartar y eliminar la cuenta limpian la cola; caché del estado del PIN. | US30 | Sprint 3 (`19a842504e19`) | PASS 10/10 |
+| Unit | [`test/reminders_and_insights_test.dart`](https://github.com/upc-pre-202620-1acc0238-4950-CogniTech/mindflow-mobile-flutter/blob/develop/test/reminders_and_insights_test.dart) (Flutter) | 11 | Horario de recordatorios de hidratación (cada 3 horas entre 09:00 y 18:00, sin pasar de medianoche), zona horaria del teléfono, permisos al activar y desactivar, tamaño de letra de la nube de palabras y lectura del resumen semanal cuando la IA no responde. | US27, US32, US18 | Sprint 3 (`19a842504e19`) | PASS 11/11 |
+| Unit | [`test/google_sign_in_test.dart`](https://github.com/upc-pre-202620-1acc0238-4950-CogniTech/mindflow-mobile-flutter/blob/develop/test/google_sign_in_test.dart) (Flutter) | 5 | Envío del token de Google al backend, cancelación del selector, rechazo del token, fallo de Google y ausencia de proveedor. | US01 | Sprint 3 (`04e8ca38e8a9`) | PASS 5/5 |
+| Widget | [`test/journal_refresh_test.dart`](https://github.com/upc-pre-202620-1acc0238-4950-CogniTech/mindflow-mobile-flutter/blob/develop/test/journal_refresh_test.dart) (Flutter) | 2 | El Diario muestra lo creado desde otra pestaña y la lista vacía se recarga al deslizar. | Regresión del Diario | Sprint 3 (`e174f0386e0b`) | PASS 2/2 |
+| Unit | [`test/api_client_test.dart`](https://github.com/upc-pre-202620-1acc0238-4950-CogniTech/mindflow-mobile-flutter/blob/develop/test/api_client_test.dart) (Flutter) | 11 | Lectura de mensajes de error, manejo de 401 y contrato de hábitos con el backend. | Transversal | Revisión del 17/11/2026 (`a997530`) | PASS 11/11 |
+| Widget | [`test/auth_gate_test.dart`](https://github.com/upc-pre-202620-1acc0238-4950-CogniTech/mindflow-mobile-flutter/blob/develop/test/auth_gate_test.dart) (Flutter) | 3 | Pantalla de reintento sin servidor y cierre de sesión con token vencido. | Transversal | Revisión del 17/11/2026 (`a997530`) | PASS 3/3 |
+| Unit | [`test/habits_view_model_test.dart`](https://github.com/upc-pre-202620-1acc0238-4950-CogniTech/mindflow-mobile-flutter/blob/develop/test/habits_view_model_test.dart) (Flutter) | 1 | Doble toque en «Agregar hábito» crea un solo hábito. | Regresión de Hábitos | Revisión del 17/11/2026 (`a997530`) | PASS 1/1 |
+| Widget | [`test/widget_test.dart`](https://github.com/upc-pre-202620-1acc0238-4950-CogniTech/mindflow-mobile-flutter/blob/develop/test/widget_test.dart) (Flutter) | 1 | Arranque de la aplicación. | Transversal | Sprint 2 (`6e285faab169`) | PASS 1/1 |
+| Unit | [`AiInsightsTests.cs`](https://github.com/upc-pre-202620-1acc0238-4950-CogniTech/mindflow-backend/blob/develop/MindFlow.Platform.Tests/AiInsightsTests.cs) (Web Services) | 15 | Lectura de la respuesta del análisis emocional con Gemini (11) y cálculo de frecuencia de palabras para la nube (4). | US18, US32 | Sprint 3 (`65c102ded14b`) | PASS 15/15 |
+| Unit | [`JournalEntryOrderingTests.cs`](https://github.com/upc-pre-202620-1acc0238-4950-CogniTech/mindflow-backend/blob/develop/MindFlow.Platform.Tests/JournalEntryOrderingTests.cs) (Web Services) | 3 | Orden de las entradas de un mismo día por hora de creación. | Regresión del Diario | Sprint 3 (`3fc3ca3172f8`) | PASS 3/3 |
+| Unit | [`DomainTests.cs`](https://github.com/upc-pre-202620-1acc0238-4950-CogniTech/mindflow-backend/blob/develop/MindFlow.Platform.Tests/DomainTests.cs) (Web Services) | 29 | Rachas de hábitos, detector de sentimiento, frecuencia de hábitos, cifrado AES y búsqueda. | Transversal | Revisión del 17/11/2026 (`484ede6`) | PASS 29/29 |
+| Unit | `ApiClientErrorMessageTest.kt` (Android Kotlin) | 5 | Lectura de mensajes de error de la API. | Aplicación Android original | Sprint 3 (`772489737bd8`) | No ejecutado en esta revisión |
+| Acceptance | Archivos `.feature` en [`gherkin/`](gherkin/) | — | Escenarios BDD del Sprint 2. | Sprint 2 | Sprint 2 | Sin *step definitions*; no ejecutado |
+
+**Tabla 110.4. Sprint 3 — Testing Commits.**
+
+| Repository | Branch | Commit Id | Message | Pruebas que añade | Date |
+|---|---|---|---|---|---|
+| `mindflow-mobile-flutter` | `develop` | [`19a842504e19`](https://github.com/upc-pre-202620-1acc0238-4950-CogniTech/mindflow-mobile-flutter/commit/19a842504e19db4ab1682a6a6a782dac610e1568) | `feat(app): tags, attachments, offline journal, AI insights and reminders` | `offline_journal_test.dart`, `reminders_and_insights_test.dart` | 2026-11-27 16:01:45 UTC |
+| `mindflow-mobile-flutter` | `develop` | [`04e8ca38e8a9`](https://github.com/upc-pre-202620-1acc0238-4950-CogniTech/mindflow-mobile-flutter/commit/04e8ca38e8a91a6740fe7f907aab49d0f252679f) | `feat(auth): sign in with Google` | `google_sign_in_test.dart` | 2026-11-28 03:00:48 UTC |
+| `mindflow-mobile-flutter` | `develop` | [`e174f0386e0b`](https://github.com/upc-pre-202620-1acc0238-4950-CogniTech/mindflow-mobile-flutter/commit/e174f0386e0bd9f64d67f0bf8a5585e3dd76760a) | `fix(ui): keep today and journal up to date across tabs` | `journal_refresh_test.dart` | 2026-11-29 02:52:33 UTC |
+| `mindflow-backend` | `develop` | [`65c102ded14b`](https://github.com/upc-pre-202620-1acc0238-4950-CogniTech/mindflow-backend/commit/65c102ded14b0e36cebca956e704b9fb2768def7) | `feat(ai): analyze sentiment with Gemini and add weekly summary and word cloud` | `AiInsightsTests.cs` | 2026-11-27 16:01:45 UTC |
+| `mindflow-backend` | `develop` | [`3fc3ca3172f8`](https://github.com/upc-pre-202620-1acc0238-4950-CogniTech/mindflow-backend/commit/3fc3ca3172f83ef79f5900f63e8380ff49f9b656) | `fix(journal): order entries of the same day by creation time` | `JournalEntryOrderingTests.cs` | 2026-11-29 03:19:12 UTC |
+| `mindflow-frontend` | `develop` | [`772489737bd8`](https://github.com/upc-pre-202620-1acc0238-4950-CogniTech/mindflow-frontend/commit/772489737bd8431bfc87f0c5b9b0ef80dcbbabdb) | `fix(android): harden auth, privacy and settings; remove dead code` | `ApiClientErrorMessageTest.kt` | 2026-11-27 14:51:22 UTC |
+
+**Tabla 110.5. Testing Suite — Ejecución de las pruebas del Sprint 3.**
+
+| Campo | Aplicación Flutter | Web Services |
+|---|---|---|
+| Fecha de ejecución | 30/11/2026 | 30/11/2026 |
+| Repositorio y commit | `mindflow-mobile-flutter`, rama `develop`, commit `75835bc` | `mindflow-backend`, rama `develop`, commit `669caf9` |
+| Entorno | Windows 11 x64, Flutter 3.47.9, Dart 3.13.7 (versión fijada en el flujo de CI del repositorio) | Contenedor Linux x64 `mcr.microsoft.com/dotnet/sdk:10.0`, .NET SDK 10.0.404, xUnit 2.9.3 |
+| Comando | `flutter gen-l10n` y luego `flutter test --concurrency=1` | `dotnet test MindFlow.Platform.Tests` |
+| Resultado | PASS: 44 pruebas ejecutadas, 44 aprobadas, 0 fallidas (`All tests passed!`) | PASS: 47 pruebas ejecutadas, 47 aprobadas, 0 fallidas (`Test Run Successful`) |
+
+El archivo de traducciones `lib/l10n/app_localizations.dart` no está versionado, por lo que `flutter test` falla al compilar si antes no se ejecuta `flutter gen-l10n`.
+
+<div align="center">
+  <img src="assets/img/Sprint3_Test_Flutter.png" alt="Ejecución de flutter test con 44 pruebas aprobadas" width="800"/>
+</div>
+
+*Figura 171.3. Ejecución de las pruebas de `mindflow-mobile-flutter`: 44 de 44 aprobadas.*
+
+<div align="center">
+  <img src="assets/img/Sprint3_Test_Backend.png" alt="Ejecución de dotnet test con 47 pruebas aprobadas" width="800"/>
+</div>
+
+*Figura 171.4. Ejecución de las pruebas de `mindflow-backend`: 47 de 47 aprobadas.*
+
+**Qué cubren y qué no.** Las pruebas cubren la lógica de la cola sin conexión (US30), la programación de recordatorios (US27), el flujo de acceso con Google (US01), el cálculo y la presentación de la nube de palabras (US32) y la lectura del análisis de la IA y del resumen semanal (US18). No cubren las etiquetas ni los adjuntos del Diario (US14 y US15), que no tienen pruebas propias. Las pruebas de Flutter usan dobles de prueba en lugar del backend desplegado y las del backend no llaman a Gemini ni a la base de datos, por lo que no hay una suite automatizada de integración ni de extremo a extremo. Tampoco se midió la cobertura de código, la prueba unitaria de Android no se ejecutó en esta revisión y las especificaciones Gherkin siguen sin *step definitions*.
 
 
 ## 4.3. Validation Interviews
