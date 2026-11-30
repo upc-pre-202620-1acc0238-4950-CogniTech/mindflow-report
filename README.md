@@ -490,6 +490,8 @@ El trabajo de esta entrega incluyó la planificación del Sprint 2 (Sprint Plann
 - [Glosario](#glosario)
 - [Bibliografía](#bibliografía)
 - [Anexos](#anexos)
+  - [Anexo A. Términos y Condiciones de MindFlow](#anexo-a-términos-y-condiciones-de-mindflow)
+  - [Anexo B. Garantías de privacidad de MindFlow](#anexo-b-garantías-de-privacidad-de-mindflow)
 
 ---
 
@@ -849,9 +851,9 @@ Para delimitar y comprender a profundidad el alcance de esta problemática, se e
 * **Who (Quién):** Estudiantes universitarios (18-25 años) y profesionales jóvenes (26-35 años) que enfrentan altos niveles de exigencia académica o laboral, y que son nativos digitales en busca de herramientas de autogestión emocional.
 * **What (Qué):** Alta prevalencia de estrés, ansiedad y *burnout*, sumado a la incapacidad de mantener rutinas de bienestar sostenibles y a la alta tasa de abandono de las aplicaciones de salud mental convencionales por su falta de personalización e interactividad.
 * **Where (Dónde):** En entornos académicos (universidades, institutos) y espacios laborales (oficinas, esquemas de teletrabajo) a nivel nacional en Perú y la región latinoamericana, donde el ritmo de vida acelerado dificulta la desconexión mental.
-* **When (Cuándo):** De manera constante, pero con picos de intensidad durante periodos de evaluaciones universitarias, cierres de proyectos laborales, o momentos de crisis personal donde no se dispone de asistencia psicológica inmediata.
-* **Why (Por qué):** Debido a los altos costos económicos de la terapia tradicional, la falta de tiempo para agendar sesiones físicas, el estigma social que aún rodea a la vulnerabilidad emocional, y la carencia de herramientas digitales que ofrezcan empatía y retroalimentación clínica validada en tiempo real.
-* **How (Cómo):** El problema se manifiesta a través del agotamiento cognitivo, alteraciones del sueño y baja productividad. Actualmente, los usuarios intentan mitigarlo mediante diarios en papel o aplicaciones genéricas que fallan al no analizar el estado del usuario. Para resolver esto de forma efectiva, la integración de intervenciones digitales impulsadas por Inteligencia Artificial resulta fundamental: revisiones sistemáticas recientes confirman que los chatbots de IA reducen el malestar psicológico y promueven conductas saludables en estudiantes universitarios y en adolescentes y jóvenes (Nyakhar & Wang, 2025; Feng et al., 2025), en línea con lo señalado por la Organización Mundial de la Salud (OMS), para quien las herramientas de salud digital basadas en algoritmos tienen el potencial de superar barreras históricas de acceso y ofrecer un monitoreo continuo que empodera al paciente en su autocuidado (OMS, 2021, *Global strategy on digital health 2020-2025*).
+* **When (Cuándo):** De manera constante, pero con picos de intensidad durante periodos de evaluaciones universitarias, cierres de proyectos laborales, o momentos de malestar en los que no se dispone de asistencia psicológica inmediata. MindFlow no atiende emergencias: para ellas la aplicación muestra la Línea 113.
+* **Why (Por qué):** Debido a los altos costos económicos de la terapia tradicional, la falta de tiempo para agendar sesiones físicas, el estigma social que aún rodea a la vulnerabilidad emocional, y la carencia de herramientas digitales que ofrezcan empatía y retroalimentación inmediata.
+* **How (Cómo):** El problema se manifiesta a través del agotamiento cognitivo, alteraciones del sueño y baja productividad. Actualmente, los usuarios intentan mitigarlo mediante diarios en papel o aplicaciones genéricas que fallan al no analizar el estado del usuario. Para resolver esto de forma efectiva, la integración de intervenciones digitales impulsadas por Inteligencia Artificial resulta fundamental: revisiones sistemáticas recientes sobre chatbots de IA en general reportan menor malestar psicológico y más conductas saludables en estudiantes universitarios y en adolescentes y jóvenes (Nyakhar & Wang, 2025; Feng et al., 2025). Esa evidencia corresponde a otras herramientas y no demuestra por sí sola la eficacia de MindFlow, cuyo efecto no ha sido evaluado; MindFlow es una herramienta de reflexión y apoyo, no un servicio clínico. La idea de que las herramientas digitales pueden ampliar el acceso al apoyo está en línea con lo señalado por la Organización Mundial de la Salud (OMS), para quien las herramientas de salud digital basadas en algoritmos tienen el potencial de superar barreras históricas de acceso y ofrecer un monitoreo continuo que empodera al paciente en su autocuidado (OMS, 2021, *Global strategy on digital health 2020-2025*).
 * **How much (Cuánto):** El costo y el impacto de esta problemática son cuantificables y alarmantes. A nivel global, la depresión y la ansiedad generan la pérdida de 12,000 millones de días de trabajo cada año, costando a la economía mundial cerca de 1 billón de dólares anuales en pérdida de productividad (OMS, 2022, *World mental health report*). En el contexto peruano, el Ministerio de Salud (MINSA) informó que entre enero y setiembre de 2023 sus establecimientos atendieron 1 333 930 casos por trastornos de salud mental y problemas psicosociales, entre los cuales la ansiedad (343 897 casos) y la depresión (207 068 casos) figuran entre las patologías más frecuentes (MINSA, 2023).
 
 ### 1.2.2. Lean UX Process
@@ -860,9 +862,9 @@ Esta sección aplica el enfoque Lean UX (Gothelf & Seiden, 2021), que parte de d
 
 #### 1.2.2.1. Lean UX Problem Statements
 
-El estado actual del mercado de aplicaciones de salud mental y *habit tracking* revela una deficiencia crítica en la interactividad. Las soluciones existentes obligan a los usuarios a realizar el esfuerzo cognitivo de registrar sus emociones en aislamiento, ofreciendo únicamente métricas pasivas sin proporcionar contención ni guía en tiempo real.
+El estado actual del mercado de aplicaciones de salud mental y *habit tracking* revela una deficiencia crítica en la interactividad. Las soluciones existentes obligan a los usuarios a realizar el esfuerzo cognitivo de registrar sus emociones en aislamiento, ofreciendo únicamente métricas pasivas sin proporcionar acompañamiento ni guía en tiempo real.
 A raíz de esta problemática, planteamos los siguiente problem statement:
-* **Problem Statement 1 (Enfoque de contención emocional):**
+* **Problem Statement 1 (Enfoque de apoyo emocional):**
   Hemos observado que los estudiantes universitarios y jóvenes profesionales intentan gestionar su estrés mediante diarios digitales o físicos, pero abandonan estas prácticas rápidamente debido a la falta de retroalimentación inmediata, lo que resulta en frustración y en la persistencia de episodios de ansiedad no tratados. *¿Cómo podríamos proporcionarles una herramienta que procese sus registros emocionales y les ofrezca una respuesta empática y accionable en tiempo real, de modo que perciban un apoyo constante y mejoren su autorregulación?*
 
 * **Problem Statement 2 (Enfoque de adherencia a hábitos):**
@@ -878,7 +880,7 @@ Para fundamentar nuestra experimentación y mitigar riesgos en el desarrollo, he
 * Reducir los costos de adquisición de clientes (CAC) apalancándose en la viralidad orgánica dentro de comunidades universitarias y redes profesionales.
 
 **2. User Outcomes (Resultados esperados para el Usuario):**
-* **Contención inmediata:** Reducción de la carga mental y el estrés agudo gracias a la validación empática recibida justo en el momento de registrar una emoción negativa.
+* **Acompañamiento inmediato:** Percepción de apoyo y menor sensación de aislamiento gracias a la validación empática recibida justo en el momento de registrar una emoción negativa.
 * **Consistencia:** Mayor adherencia a rutinas de bienestar mediante recomendaciones que se adaptan dinámicamente a la capacidad de energía diaria del usuario, evitando la frustración.
 * **Autodescubrimiento:** Empoderamiento del usuario al identificar patrones de comportamiento y detonadores de ansiedad a través de análisis de datos históricos.
 
@@ -886,12 +888,12 @@ Para fundamentar nuestra experimentación y mitigar riesgos en el desarrollo, he
 * **AI Mood Journal:** Diario interactivo impulsado por Procesamiento de Lenguaje Natural (NLP) que analiza el sentimiento del texto y devuelve respuestas empáticas en tiempo real.
 * **Dynamic Habit Tracker:** Gestor de hábitos inteligente que ajusta la dificultad o cantidad de tareas sugeridas basándose en el estado de ánimo detectado por la IA.
 * **Smart Interventions:** Sugerencia automatizada de micro-ejercicios (ej. técnica de respiración 4-7-8 o pausas activas) cuando se detectan picos de estrés.
-* **Wellness Analytics Dashboard:** Panel de tendencias emocionales con capacidad de exportar reportes clínicos en PDF (Funcionalidad Premium) para ser compartidos con terapeutas.
+* **Wellness Analytics Dashboard:** Panel de tendencias emocionales con capacidad de exportar reportes de tendencia emocional en PDF y CSV (funcionalidad Premium), que el usuario puede guardar o compartir si lo desea.
 
 **4. Business & User Assumptions (Supuestos Críticos):**
 * **Supuesto de Valor (Negocio):** Creemos que la ventaja competitiva de MindFlow radica en la analítica de sentimientos, y que los usuarios pagarán por acceder a su historial de datos estructurado.
 * **Supuesto de Adopción (Usuario):** Creemos que los jóvenes profesionales y estudiantes preferirán tipear en su móvil antes de dormir, en lugar de usar un cuaderno físico.
-* **Supuesto de Confianza (Usuario):** Asumimos que los usuarios están dispuestos a compartir información vulnerable con un motor de IA, siempre y cuando se garantice la encriptación de extremo a extremo y el sistema sea transparente respecto a que no reemplaza a un profesional médico clínico.
+* **Supuesto de Confianza (Usuario):** Asumimos que los usuarios están dispuestos a compartir información vulnerable con un motor de IA, siempre y cuando el sistema sea transparente sobre cómo protege y procesa sus textos y sobre el hecho de que no reemplaza a un profesional de la salud. MindFlow no ofrece cifrado de extremo a extremo: cifra el contenido de las entradas del diario en el servidor y envía fragmentos de texto a un servicio externo de IA para responder (Anexo B).
 
 #### 1.2.2.3. Lean UX Hypothesis Statements
 
@@ -903,14 +905,17 @@ Para validar nuestros supuestos, planteamos las siguientes hipótesis de diseño
   **Cuando veamos** que la tasa de retención semanal supera el 40% y el promedio de uso es mayor a 3 sesiones por semana durante el primer mes de lanzamiento.
 
 * **Hipótesis 2 (Recomendaciones Dinámicas y Estrés):**
-  **Creemos que** sugerir micro-ejercicios (como pausas activas o respiración guiada) basados en el análisis de sentimiento del usuario proporcionará herramientas efectivas de mitigación del estrés.
+  **Creemos que** sugerir micro-ejercicios (como pausas activas o respiración guiada) basados en el análisis de sentimiento del usuario ofrecerá herramientas breves que los usuarios perciben como útiles en momentos de estrés.
   **Sabremos que** estamos en lo correcto
-  **Cuando veamos** que al menos el 50% de los usuarios que reciben una alerta de "alto estrés" hacen clic en la recomendación y la califican positivamente (4 o 5 estrellas de utilidad).
+  **Cuando veamos** que al menos el 50% de los usuarios que reciben una alerta de "alto estrés" abren la recomendación y la califican positivamente (4 o 5 estrellas de utilidad percibida).
+  Esta métrica mide interés y utilidad percibida, no una reducción del estrés. Si se quiere comprobar la mitigación del estrés hace falta una medición específica, por ejemplo una escala breve de estrés autorreportada antes y después del ejercicio, que no forma parte de la validación actual.
 
 * **Hipótesis 3 (Generación de Ingresos):**
   **Creemos que** ofrecer la exportación de "Reportes de Tendencia Emocional" avanzados como una función de pago validará nuestro modelo de monetización Freemium.
   **Sabremos que** nuestra estrategia de negocio funciona
-  **Cuando veamos** una tasa de conversión del 5% de usuarios gratuitos a usuarios *premium* dentro del primer trimestre de operación.
+  **Cuando veamos** una tasa de conversión del 5% de los usuarios que usan el plan gratuito a usuarios *premium* dentro del primer trimestre de operación. Las cuentas nuevas se crean en Premium; el usuario puede pasar a Freemium y volver a Premium con un pago, y la conversión se mide sobre quienes usan Freemium.
+
+Las métricas de las tres hipótesis son resultados esperados: ninguna se ha comprobado todavía. Los resultados de uso y de validación con usuarios que sí existen se presentan, separados de estas metas, en las Conclusiones (conclusión 7).
 
 #### 1.2.2.4. Lean UX Canvas
 
@@ -930,7 +935,7 @@ La identificación de los segmentos objetivo para **MindFlow** se basa en la int
 Este segmento comprende jóvenes entre los 18 y 25 años que cursan estudios de pregrado en entornos de alta exigencia académica (universidades e institutos técnicos).
 
 * **Perfil Psicográfico:** Individuos con una alta carga cognitiva diaria, sometidos a periodos críticos de evaluación. Valoran la inmediatez y la gratificación instantánea. Suelen priorizar herramientas gratuitas o de bajo costo debido a su presupuesto limitado.
-* **Necesidades Críticas:** Contención rápida durante crisis de ansiedad por exámenes, gestión de la procrastinación y una herramienta que no se sienta como una "tarea extra" en su día a día.
+* **Necesidades Críticas:** Desahogo rápido ante la ansiedad por exámenes, gestión de la procrastinación y una herramienta que no se sienta como una "tarea extra" en su día a día.
 * **Puntos de Dolor:** Sentimiento de aislamiento académico, falta de recursos para costear terapia privada y dificultad para mantener hábitos saludables (sueño, alimentación) bajo presión.
 
 #### 1.3.2. Segmento B: Profesionales Jóvenes (High-Performance Achievers)
@@ -1795,6 +1800,21 @@ La columna **Priority** representa la importancia relativa de cada elemento dent
 | 49 | US06 | Modo oscuro | Como usuario, quiero activar el modo oscuro, para reducir la fatiga visual durante el uso nocturno. | Low | 2 |
 | 50 | US27 | Alerta de hidratación | Como usuario, quiero recibir recordatorios para beber agua, para mantener hábitos saludables durante mi rutina diaria. | Low | 2 |
 | 51 | US36 | Exportación en CSV | Como usuario Premium, quiero exportar mi información en formato CSV, para analizar los datos mediante herramientas externas. | Low | 3 |
+
+**Regla de planes vigente.** MindFlow ofrece dos planes. Toda cuenta nueva se crea en **Premium** y el usuario puede pasar a **Freemium** en cualquier momento desde la pantalla Planes, con un aviso de confirmación. Para volver a Premium debe completar el pago con Stripe. La diferencia entre planes se aplica en el servidor (Tabla 14.1).
+
+**Tabla 14.1. Requirements Specification — Funcionalidades por plan.**
+
+| Funcionalidad | User Stories | Freemium | Premium |
+|---|---|---|---|
+| Diario con respuesta de la IA, etiquetas, búsqueda y calendario | US11 a US17 | Sí | Sí |
+| Hábitos, rachas y ajuste por nivel de estrés | US21 a US23 y US28 | Sí | Sí |
+| Guías de respiración y micro-meditaciones | US24 y US25 | Sí | Sí |
+| Analíticas: panel, resumen semanal con IA y nube de palabras | US18, US31 y US32 | Sí | Sí |
+| Soporte técnico y notificaciones | US37 | Sí | Sí |
+| Exportación de reportes en PDF y CSV | US35 y US36 | No (el servidor responde `403`) | Sí |
+
+El servidor aplica la regla con estos endpoints. `GET /api/v1/subscriptions/me` devuelve el plan efectivo: Premium si la cuenta no tiene una suscripción registrada. `POST /api/v1/subscriptions/plan` recibe `{ "plan": "freemium" }` o `{ "plan": "premium" }`: bajar a Freemium es inmediato y cancela la suscripción de Stripe si existe; volver a Premium responde `409` con `checkout_required` y se completa con `POST /api/v1/subscriptions/checkout`, tras lo cual el webhook de Stripe activa Premium. Las exportaciones `GET /api/v1/analytics/report.pdf` y `GET /api/v1/analytics/report.csv` responden `403` a una cuenta Freemium. `POST /api/v1/subscriptions/demo/plan/{plan}` es solo de demostración: responde `404` fuera del entorno de desarrollo, salvo para un usuario con rol Admin, y no es la vía por la que los usuarios obtienen Premium.
 
 ## 2.5. Strategic-Level Domain-Driven Design
 
@@ -2978,7 +2998,7 @@ El bounded context Notifications persiste en una única tabla, `notifications`, 
 
 ### 2.6.7. Bounded Context: Subscriptions
 
-El bounded context **Subscriptions** es responsable del plan de suscripción del usuario (freemium o Premium) y de toda su facturación: iniciar el pago, recibir la confirmación del proveedor, y el plan de demostración. El equipo decidió modelarlo de la forma más simple posible: un único agregado anémico y toda la lógica concentrada directamente en el controlador, sin un Application Service ni un puerto de dominio propio — a diferencia de Journal, aquí no hay un catálogo de casos de uso lo bastante grande como para justificar esa capa intermedia. **No existe cancelación de suscripción.**
+El bounded context **Subscriptions** es responsable del plan de suscripción del usuario (freemium o Premium) y de toda su facturación: iniciar el pago, recibir la confirmación del proveedor, cambiar de plan y el plan de demostración. El equipo decidió modelarlo de la forma más simple posible: un único agregado anémico y toda la lógica concentrada directamente en el controlador, sin un Application Service ni un puerto de dominio propio — a diferencia de Journal, aquí no hay un catálogo de casos de uso lo bastante grande como para justificar esa capa intermedia. Premium se revoca cuando el usuario baja a Freemium (`POST plan`, que cancela la suscripción de Stripe si existe) o cuando Stripe notifica la cancelación (webhook `customer.subscription.deleted`).
 
 #### 2.6.7.1. Domain Layer
 
@@ -2998,23 +3018,23 @@ El Aggregate Design Canvas de `Subscription` describe cómo cambia el plan del u
 |---|---|
 | **1. Name** | `Subscription` |
 | **2. Description** | Representa el plan de un usuario (`freemium` o `premium`), su estado y los identificadores de cliente y suscripción en Stripe. Se decidió no guardar el historial de pagos: Stripe es la fuente de verdad de los cobros, y MindFlow solo conserva lo necesario para saber qué plan tiene el usuario. Un usuario sin registro se trata como *freemium*, así que el registro se crea recién cuando cambia de plan. |
-| **3. State Transitions** | *Sin registro* (freemium implícito) → *freemium* o *premium* (`POST demo/plan/{plan}`, sin restricción de entorno)<br>*Sin registro* o *freemium* → *premium* (webhook `checkout.session.completed` de Stripe)<br>*premium* → *freemium* (`demo/plan/freemium`) |
+| **3. State Transitions** | *Sin registro* (premium por defecto) → *freemium* (`POST plan`)<br>*freemium* → *premium* (`POST checkout` y webhook `checkout.session.completed` de Stripe; si Stripe no está configurado, `POST plan`)<br>*premium* → *freemium* (`POST plan`, que cancela la suscripción de Stripe si existe)<br>`POST demo/plan/{plan}` solo en Development o para el rol Admin |
 | **4. Enforced Invariants** | Cada usuario tiene como máximo una suscripción (índice único sobre `UserId`).<br>`Plan` solo puede ser `freemium` o `premium`.<br>Solo un webhook con firma HMAC-SHA256 válida de Stripe, recibido dentro de un margen de 300 segundos, puede activar *premium* a partir de un pago. |
 | **5. Corrective Policies** | El webhook es idempotente: si Stripe lo reenvía, vuelve a fijar *premium* sobre el mismo registro sin duplicarlo.<br>Si el usuario aún no tenía registro cuando llega el webhook, se crea en ese momento.<br>Si un usuario sin registro consulta su plan, se le devuelve *freemium* por defecto en lugar de un error.<br>No existe ninguna política de cancelación: una vez en *premium*, solo el endpoint de demostración puede volver a bajarlo a *freemium*. |
-| **6. Handled Commands** | *Start checkout* (`POST checkout`), *Confirm payment* (`POST webhook`), *Change demo plan* (`POST demo/plan/{plan}`). En este contexto no son clases Command, sino acciones de `SubscriptionsController`. |
+| **6. Handled Commands** | *Start checkout* (`POST checkout`), *Confirm payment* (`POST webhook`), *Change plan* (`POST plan`), *Change demo plan* (`POST demo/plan/{plan}`, solo Development o Admin). En este contexto no son clases Command, sino acciones de `SubscriptionsController`. |
 | **7. Created Events** | *Checkout session started*, *Payment confirmed* (evento externo de Stripe), *Subscription upgraded to premium*, *Plan changed* |
 | **8. Throughput** | Muy bajo. Un usuario cambia de plan pocas veces en toda su vida. |
 | **9. Size** | Muy pequeño. Es un único registro por usuario, sin colecciones, que cambia solo cuando el usuario cambia de plan. |
 
 #### 2.6.7.2. Interface Layer
 
-El Interface Layer expone los planes, la suscripción del usuario, el checkout, el webhook del proveedor de pagos y el plan de demostración como un único controlador REST, que contiene toda la lógica de negocio directamente (Tabla 46).
+El Interface Layer expone los planes, la suscripción del usuario, el cambio de plan, el checkout, el webhook del proveedor de pagos y el plan de demostración como un único controlador REST, que contiene toda la lógica de negocio directamente (Tabla 46).
 
 **Tabla 46. Bounded Context: Subscriptions — Interface Layer.**
 
 | Clase | Tipo | Propósito | Endpoints / Métodos | Relaciones |
 |---|---|---|---|---|
-| `SubscriptionsController` | REST Controller (`api/v1/subscriptions`) | Expone los planes disponibles, la consulta del plan actual, el inicio de checkout, la recepción del webhook y el cambio de plan de demostración. Contiene toda la lógica: no delega en un Application Service. | `GET plans` (público; freemium 0 USD, premium 4.99 USD/mes), `GET me`, `POST checkout` (crea la sesión de Stripe Checkout), `POST webhook` (`[AllowAnonymous]`, firma HMAC-SHA256, tolerancia 300 s), `POST demo/plan/{plan}` (cambia de plan sin pagar; **sin restricción de entorno**, puede llamarse en producción) | Depende directamente de `AppDbContext` y de la API REST de Stripe vía `IHttpClientFactory` (cliente nombrado `"Stripe"`, sin SDK oficial); no usa Resources, Assemblers ni un puerto de Application Layer |
+| `SubscriptionsController` | REST Controller (`api/v1/subscriptions`) | Expone los planes disponibles, la consulta del plan actual, el inicio de checkout, la recepción del webhook, el cambio de plan y el cambio de plan de demostración (solo en Development o para el rol Admin). Contiene toda la lógica: no delega en un Application Service. | `GET plans` (público; freemium 0 USD, premium 4.99 USD/mes), `GET me`, `POST checkout` (crea la sesión de Stripe Checkout), `POST webhook` (`[AllowAnonymous]`, firma HMAC-SHA256, tolerancia 300 s), `POST plan` (cambia de plan: bajar a Freemium es inmediato y volver a Premium exige el pago con Stripe) y `POST demo/plan/{plan}` (cambia de plan sin pagar; solo en Development o para el rol Admin) | Depende directamente de `AppDbContext` y de la API REST de Stripe vía `IHttpClientFactory` (cliente nombrado `"Stripe"`, sin SDK oficial); no usa Resources, Assemblers ni un puerto de Application Layer |
 
 #### 2.6.7.3. Application Layer
 
@@ -4015,7 +4035,7 @@ flowchart TD
 
 **Explicación del flujo:**
 
-- **Happy path:** Nordie entra a Planes desde Configuración o desde el diálogo del User Flow 5. Compara lo que incluye cada plan (US33), pulsa "Actualizar a Premium" y confirma. La aplicación abre Stripe Checkout (US34), donde completa el pago. Al regresar, la aplicación consulta al servidor la suscripción confirmada y muestra Premium como plan actual, con la exportación ya habilitada.
+- **Happy path:** Nordie entra a Planes desde Configuración o desde el diálogo del User Flow 5. Compara lo que incluye cada plan (US33), pulsa "Actualizar a Premium" y confirma. La aplicación abre Stripe Checkout (US34), donde completa el pago. Al regresar, la aplicación consulta al servidor la suscripción confirmada y muestra Premium como plan actual, con la exportación ya habilitada. Las cuentas nuevas ya inician en Premium, y desde Planes también puede pasar a Freemium con un aviso de confirmación; para volver a Premium paga con Stripe.
 - **Unhappy paths:**
   - Si cancela el diálogo de confirmación o abandona el pago en Stripe, vuelve a Planes sin cambios en su plan.
   - Si no se puede crear la sesión de pago (por ejemplo, por falta de conexión), se muestra un mensaje de error y puede reintentar.
@@ -4665,7 +4685,7 @@ La Tabla 83 agrupa los endpoints de notificaciones del usuario.
 | GET | `/api/v1/subscriptions/me` | — | `200` con la suscripción del usuario (`plan`, `status`, `current_period_end`). Si no tiene una, devuelve `freemium`. |
 | POST | `/api/v1/subscriptions/checkout` | — | `200` con `checkout_url` y `session_id` de Stripe Checkout en modo prueba (US34). `503` si Stripe no está configurado, `502` si Stripe rechaza la solicitud. |
 | POST | `/api/v1/subscriptions/webhook` | Header `Stripe-Signature`. Body: evento de Stripe | `200` al procesar `checkout.session.completed` y activar el plan Premium. `401` si la firma no es válida. Lo invoca Stripe, no la aplicación. |
-| POST | `/api/v1/subscriptions/demo/plan/{plan}` | Path: `plan` (`freemium` o `premium`) | `200` con la suscripción actualizada. Endpoint de demostración para cambiar de plan sin pasar por Stripe. |
+| POST | `/api/v1/subscriptions/demo/plan/{plan}` | Path: `plan` (`freemium` o `premium`) | `200` con la suscripción actualizada. Endpoint de demostración para cambiar de plan sin pasar por Stripe. Desde el 18/11/2026 responde `404` fuera del entorno de desarrollo, salvo para el rol Admin. |
 
 Ejemplo de respuesta de checkout (Tabla 84):
 
@@ -4918,27 +4938,29 @@ El objetivo del Sprint 2 es que la Mobile Application funcione por completo sobr
 | Sprint # | Sprint 2 | | | | | | |
 |---|---|---|---|---|---|---|---|
 | **User Story Id** | **User Story Title** | **Work-Item Id** | **Work-Item Title** | **Description** | **Estimation (Hours)** | **Assigned To** | **Status** |
-| US17 | Calendario de estado de ánimo | T01 | Cargar el historial del Diario desde el backend | Reemplazar la lectura de SQLite por `GET /api/v1/journal/entries` con ordenamiento por fecha, manteniendo SQLite como caché. | 4 | whcamm | Done |
-| US17 | Calendario de estado de ánimo | T02 | Colorear el calendario con el sentimiento del backend | Pintar cada día del calendario según el campo `sentiment` de las entradas recibidas. | 3 | whcamm | Done |
-| US16 | Búsqueda por palabras clave | T03 | Buscar entradas en el backend | Enviar el término de búsqueda en el parámetro `q` de `GET /api/v1/journal/entries` y mostrar los resultados. | 3 | whcamm | Done |
-| US21 | Creación de hábitos | T04 | Gestionar hábitos con el backend | Crear, editar y eliminar hábitos con `POST`, `PUT` y `DELETE /api/v1/habits`, y listar con `GET /api/v1/habits`. | 4 | whcamm | Done |
-| US22 | Registro de cumplimiento de hábitos | T05 | Registrar cumplimientos en el backend | Marcar un hábito como cumplido con `POST /api/v1/habit-logs` y refrescar su racha. | 3 | whcamm | Done |
-| US31 | Dashboard de analítica | T06 | Mostrar el dashboard con datos del backend | Calcular las métricas del periodo con `GET /api/v1/analytics/dashboard` en lugar de hacerlo en el dispositivo. | 4 | whcamm | Done |
-| US31 | Dashboard de analítica | T07 | Indicar el origen y la sincronización de los datos | Mostrar en Analíticas la fecha de la última sincronización con el backend (problema mostrado en las Figuras 180 y 181). | 2 | whcamm | Done |
-| US04 | Bloqueo mediante PIN | T08 | Pantalla de bloqueo por PIN | Solicitar el PIN al abrir la aplicación y validarlo con `POST /api/v1/users/pin/verify`. | 4 | JFranco556 | Done |
-| US04 | Bloqueo mediante PIN | T09 | Activar y desactivar el PIN | Configurar el PIN desde Configuración con `POST /api/v1/users/pin` y `DELETE /api/v1/users/pin`, y consultar su estado con `GET /api/v1/users/pin/status`. | 2 | JFranco556 | Done |
-| US05 | Perfil de usuario | T10 | Editar el perfil en el backend | Cargar y guardar nombre y ocupación con `GET` y `PUT /api/v1/users/profile`. | 2 | JFranco556 | Done |
-| US07 | Eliminación de cuenta | T11 | Eliminar la cuenta en el backend | Confirmar la eliminación, llamar a `DELETE /api/v1/users`, borrar la caché local y cerrar la sesión. | 2 | JFranco556 | Done |
-| US37 | Soporte técnico | T12 | Enviar tickets de soporte | Enviar el formulario de Configuración a `POST /api/v1/support/tickets`. | 3 | ImaLi06 | Done |
-| US37 | Soporte técnico | T13 | Ver tickets y respuestas | Listar los tickets del usuario y su conversación con `GET /api/v1/support/tickets` y `GET /api/v1/support/tickets/{id}`. | 3 | ImaLi06 | Done |
-| US37 | Soporte técnico | T14 | Bandeja de notificaciones | Mostrar las notificaciones y el contador de no leídas con `GET /api/v1/notifications` y `GET /api/v1/notifications/unread-count`, y marcarlas como leídas. | 4 | ImaLi06 | Done |
-| — | — | T15 | Desplegar el backend al 100% con documentación | Verificar en Railway todos los endpoints de los 8 bounded contexts y publicar su documentación Swagger. | 4 | FerG17 | Done |
-| — | — | T16 | Aclarar el alcance de la IA y el tratamiento de datos | Agregar en el onboarding y en Configuración que MindFlow es un asistente de reflexión y no un servicio clínico, y cómo se procesan los textos (problemas #1 y #2 de la sección 4.3.3). | 3 | JFranco556 | Done |
-| — | — | T17 | Mejorar el contraste de los botones principales | Ajustar los colores de los botones principales para cumplir el contraste mínimo (problema #3 de la sección 4.3.3). | 2 | JFranco556 | Done |
-| — | — | T18 | Publicar Términos y Condiciones en el Landing Page | Actualizar los Términos y Condiciones y la Política de Privacidad con los datos del backend. | 3 | FerG17 | Done |
-| — | — | T19 | Grabar los videos del AV2 | Grabar la primera versión de los videos App Validation, About the Product y About the Team. | 6 | ImaLi06 | Done |
-| — | — | T20 | Documentar la evidencia del Sprint Review 2 | Completar en el informe la evidencia de desarrollo, pruebas, ejecución, servicios, despliegue y colaboración del Sprint 2. | 5 | ImaLi06 | Done |
-| — | — | T21 | Documentar el Sprint Planning y el Sprint Backlog 2 | Redactar el Sprint Planning 2, la matriz de liderazgo y el Sprint Backlog 2 en el informe. | 3 | whcamm | Done |
+| US17 | Calendario de estado de ánimo | T01 | Cargar el historial del Diario desde el backend | Reemplazar la lectura de SQLite por `GET /api/v1/journal/entries` con ordenamiento por fecha, manteniendo SQLite como caché. | 4 | whcamm | Implementada |
+| US17 | Calendario de estado de ánimo | T02 | Colorear el calendario con el sentimiento del backend | Pintar cada día del calendario según el campo `sentiment` de las entradas recibidas. | 3 | whcamm | Implementada |
+| US16 | Búsqueda por palabras clave | T03 | Buscar entradas en el backend | Enviar el término de búsqueda en el parámetro `q` de `GET /api/v1/journal/entries` y mostrar los resultados. | 3 | whcamm | Implementada |
+| US21 | Creación de hábitos | T04 | Gestionar hábitos con el backend | Crear, editar y eliminar hábitos con `POST`, `PUT` y `DELETE /api/v1/habits`, y listar con `GET /api/v1/habits`. | 4 | whcamm | Implementada |
+| US22 | Registro de cumplimiento de hábitos | T05 | Registrar cumplimientos en el backend | Marcar un hábito como cumplido con `POST /api/v1/habit-logs` y refrescar su racha. | 3 | whcamm | Implementada |
+| US31 | Dashboard de analítica | T06 | Mostrar el dashboard con datos del backend | Calcular las métricas del periodo con `GET /api/v1/analytics/dashboard` en lugar de hacerlo en el dispositivo. | 4 | whcamm | Implementada |
+| US31 | Dashboard de analítica | T07 | Indicar el origen y la sincronización de los datos | Mostrar en Analíticas la fecha de la última sincronización con el backend (problema mostrado en las Figuras 180 y 181). | 2 | whcamm | Implementada |
+| US04 | Bloqueo mediante PIN | T08 | Pantalla de bloqueo por PIN | Solicitar el PIN al abrir la aplicación y validarlo con `POST /api/v1/users/pin/verify`. | 4 | JFranco556 | Implementada |
+| US04 | Bloqueo mediante PIN | T09 | Activar y desactivar el PIN | Configurar el PIN desde Configuración con `POST /api/v1/users/pin` y `DELETE /api/v1/users/pin`, y consultar su estado con `GET /api/v1/users/pin/status`. | 2 | JFranco556 | Implementada |
+| US05 | Perfil de usuario | T10 | Editar el perfil en el backend | Cargar y guardar nombre y ocupación con `GET` y `PUT /api/v1/users/profile`. | 2 | JFranco556 | Implementada |
+| US07 | Eliminación de cuenta | T11 | Eliminar la cuenta en el backend | Confirmar la eliminación, llamar a `DELETE /api/v1/users`, borrar la caché local y cerrar la sesión. | 2 | JFranco556 | Implementada |
+| US37 | Soporte técnico | T12 | Enviar tickets de soporte | Enviar el formulario de Configuración a `POST /api/v1/support/tickets`. | 3 | ImaLi06 | Implementada |
+| US37 | Soporte técnico | T13 | Ver tickets y respuestas | Listar los tickets del usuario y su conversación con `GET /api/v1/support/tickets` y `GET /api/v1/support/tickets/{id}`. | 3 | ImaLi06 | Implementada |
+| US37 | Soporte técnico | T14 | Bandeja de notificaciones | Mostrar las notificaciones y el contador de no leídas con `GET /api/v1/notifications` y `GET /api/v1/notifications/unread-count`, y marcarlas como leídas. | 4 | ImaLi06 | Implementada |
+| — | — | T15 | Desplegar el backend al 100% con documentación | Verificar en Railway todos los endpoints de los 8 bounded contexts y publicar su documentación Swagger. | 4 | FerG17 | Implementada |
+| — | — | T16 | Aclarar el alcance de la IA y el tratamiento de datos | Agregar en el onboarding y en Configuración que MindFlow es un asistente de reflexión y no un servicio clínico, y cómo se procesan los textos (problemas #1 y #2 de la sección 4.3.3). | 3 | JFranco556 | Implementada |
+| — | — | T17 | Mejorar el contraste de los botones principales | Ajustar los colores de los botones principales para cumplir el contraste mínimo (problema #3 de la sección 4.3.3). | 2 | JFranco556 | Implementada |
+| — | — | T18 | Publicar Términos y Condiciones en el Landing Page | Actualizar los Términos y Condiciones y la Política de Privacidad con los datos del backend. | 3 | FerG17 | Implementada |
+| — | — | T19 | Grabar los videos del AV2 | Grabar la primera versión de los videos App Validation, About the Product y About the Team. | 6 | ImaLi06 | Implementada |
+| — | — | T20 | Documentar la evidencia del Sprint Review 2 | Completar en el informe la evidencia de desarrollo, pruebas, ejecución, servicios, despliegue y colaboración del Sprint 2. | 5 | ImaLi06 | Implementada |
+| — | — | T21 | Documentar el Sprint Planning y el Sprint Backlog 2 | Redactar el Sprint Planning 2, la matriz de liderazgo y el Sprint Backlog 2 en el informe. | 3 | whcamm | Implementada |
+
+**Estados del Sprint Backlog.** «Implementada» indica que la tarea está desarrollada e integrada en `develop`. Que una User Story quede cerrada exige además evidencia de aceptación, que se documenta en la sección 4.2.2.5.
 
 #### 4.2.2.4. Development Evidence for Sprint Review
 
@@ -5274,13 +5296,13 @@ El backend se desplegó en un nuevo servicio `mindflow-backend` de Railway, cone
 
 ##### Mobile Application: Firebase
 
-**1. Proyecto en Firebase.** Se creó el proyecto **Mindflow** en Firebase, en el plan gratuito *Spark*, y se registró en él la aplicación Android **MindFlow Android**. Con la aplicación vinculada, Google Analytics for Firebase recoge automáticamente la actividad de los usuarios: el panel de estadísticas del proyecto muestra los usuarios activos por día entre el 4 y el 10 de noviembre de 2026, periodo en el que la aplicación se instaló y probó contra el backend (Figura 166).
+**1. Proyecto en Firebase.** Se creó el proyecto **Mindflow** en Firebase, en el plan gratuito *Spark*, y se registró en él la aplicación Android, que corresponde a la aplicación Flutter (identificador `pe.edu.upc.mindflow_workday`) y aparece en el panel con el nombre **MindFlow Android**. Con la aplicación vinculada, Google Analytics for Firebase registra la actividad de los usuarios. En el periodo observado, del 4 al 10 de noviembre de 2026, el panel muestra un único pico de aproximadamente 3 usuarios activos en un día y la retención del día 1 aparece sin datos (Figura 166): la muestra corresponde solo a los dispositivos de prueba del equipo.
 
 <img src="assets/img/deployment/06-firebase-proyecto.jpeg" alt="Descripción general del proyecto Mindflow en Firebase" width="700"/>
 
 *Figura 166. Proyecto Mindflow en Firebase con la aplicación MindFlow Android y sus usuarios activos por día.*
 
-**2. Seguimiento de la versión publicada.** Desde *Latest Release* el equipo verifica el estado de la última versión instalada en los dispositivos de prueba. La versión **1.0.0** de MindFlow Android figura con estado *Correcta*, con el 100 % de los usuarios activos en esa versión y el 100 % de usuarios sin fallos (Figura 167).
+**2. Seguimiento de la versión publicada.** Desde *Latest Release* se consulta el estado de la última versión instalada en los dispositivos de prueba. El panel muestra la versión **1.0.0** de la aplicación MindFlow Android (Flutter) con estado *Correcta*, el 100 % de los usuarios activos en esa versión y el 100 % de usuarios sin fallos (Figura 167). Ese 100 % se calcula sobre los pocos usuarios de prueba descritos arriba y el panel no muestra el número de sesiones. Además, la aplicación integra Firebase Analytics pero no Crashlytics, por lo que el indicador no mide fallos reales: sirve como seguimiento de la versión instalada y no sustituye las pruebas de aceptación de las User Stories (sección 4.2.2.5).
 
 <img src="assets/img/deployment/07-firebase-latest-release.jpeg" alt="Resumen de la última versión de MindFlow Android en Firebase" width="700"/>
 
@@ -5365,7 +5387,7 @@ El Sprint Planning Meeting del Sprint 3 partió de la revisión de lo entregado 
 | Location | Reunión virtual vía Google Meet |
 | Prepared By | Güere Calero, Fernando Julio |
 | Attendees | Cabrera Sotelo, Camila Celeste / Díaz De la Cruz, Sebastián Gabriel / Güere Calero, Fernando Julio / Jáuregui Cerna, Jean Franco / Limache Coronel, Imanol Fabrizio |
-| Sprint 2 Review Summary | Se entregó la aplicación móvil en Flutter conectada a los Web Services desplegados en un nuevo servicio de Railway, con Diario, Hábitos, Análisis, Soporte, Notificaciones, Chat con la IA, Planes y Ajustes (PIN, perfil y eliminación de cuenta). Las nueve User Stories priorizadas del Sprint quedaron respaldadas por commits en `develop`, las 21 tareas del Sprint Backlog 2 figuran como Done, la aplicación se distribuye a los dispositivos de prueba con Firebase App Distribution y la Landing Page actualizó sus Términos y Condiciones y su Política de Privacidad. Después de la entrega, la revisión de los repositorios (17/11/2026) corrigió en el backend y en Flutter el contrato de hábitos, las validaciones, el manejo de la sesión expirada y la eliminación de la cuenta, e incorporó pruebas automatizadas en ambos. Quedaron sin implementar en Flutter las etiquetas, los adjuntos, la nube de palabras, el resumen semanal con IA, los recordatorios, el acceso con Google y la sincronización sin conexión, y la evidencia de pruebas seguía siendo limitada. |
+| Sprint 2 Review Summary | Se entregó la aplicación móvil en Flutter conectada a los Web Services desplegados en un nuevo servicio de Railway, con Diario, Hábitos, Análisis, Soporte, Notificaciones, Chat con la IA, Planes y Ajustes (PIN, perfil y eliminación de cuenta). Las nueve User Stories priorizadas del Sprint quedaron respaldadas por commits en `develop`, las 21 tareas del Sprint Backlog 2 figuran como Implementadas, la aplicación se distribuye a los dispositivos de prueba con Firebase App Distribution y la Landing Page actualizó sus Términos y Condiciones y su Política de Privacidad. Después de la entrega, la revisión de los repositorios (17/11/2026) corrigió en el backend y en Flutter el contrato de hábitos, las validaciones, el manejo de la sesión expirada y la eliminación de la cuenta, e incorporó pruebas automatizadas en ambos. Quedaron sin implementar en Flutter las etiquetas, los adjuntos, la nube de palabras, el resumen semanal con IA, los recordatorios, el acceso con Google y la sincronización sin conexión, y la evidencia de pruebas seguía siendo limitada. |
 | Sprint 2 Retrospective Summary | Como aciertos, el equipo destacó el uso de Pull Requests desde ramas `feature/*` para las funcionalidades principales de la aplicación Flutter (PR n.º 1 a 11) y la distribución automática de cada versión con Firebase App Distribution, que permitió probar los cambios en dispositivos reales. Como oportunidades de mejora, identificó que los ajustes posteriores a esos Pull Requests se integraron en `develop` sin revisión, que la ejecución de tareas siguió concentrada en pocos integrantes (Tabla 106) y que las pruebas automatizadas cubrían solo el arranque de la aplicación. Para el Sprint 3 acordó trabajar cada User Story en una rama `feature/*` con Pull Request, repartir entre los cinco integrantes las secciones del informe y las tareas del producto, y ejecutar y documentar las pruebas antes de dar una User Story por cerrada. |
 | **Sprint Goal & User Stories** | |
 | Sprint 3 Goal | Nuestro enfoque está en completar el Product Backlog en la aplicación Flutter oficial: etiquetas y adjuntos en el Diario, sincronización sin conexión, nube de palabras, resumen semanal con IA, recordatorios y acceso con Google, junto con pruebas automatizadas ejecutadas. Creemos que esto entrega a los estudiantes universitarios y a los profesionales jóvenes una aplicación completa que pueden seguir usando aunque no tengan conexión en ese momento. Esto se confirmará cuando las ocho User Stories estén verificadas contra el backend desplegado en un dispositivo físico y la versión final de la aplicación se distribuya al equipo mediante Firebase App Distribution. |
@@ -6237,6 +6259,32 @@ La distribución de los problemas según su severidad (Tabla 120) y según el ej
 
 Los resultados indican que MindFlow no presenta problemas muy graves (severidad 4) que impidan completar las tareas evaluadas. Ambos entrevistados entendieron la propuesta de valor y valoraron la integración entre el diario, los hábitos y las analíticas. Las principales oportunidades de mejora se concentran en tres áreas: (1) transparencia sobre el alcance de la IA y el tratamiento de los datos (problemas #1 y #2), (2) accesibilidad visual y táctil de la interfaz (problemas #3, #4, #12 y #14) y (3) personalización de recordatorios y claridad de los planes (problemas #5, #6 y #8). Los cuatro problemas de severidad 3 deben corregirse antes del siguiente release.
 
+##### Estado de los hallazgos en la aplicación oficial
+
+Los 16 hallazgos son históricos: se evaluaron sobre la aplicación Android del Sprint 1. La Tabla 121.1 separa los que ya están atendidos en la aplicación Flutter, que es la oficial, de los que siguen abiertos o sin revalidar. Solo se marcan como atendidos los que se verificaron en el código.
+
+**Tabla 121.1. Evaluación según Heurísticas — Estado de los hallazgos en la aplicación Flutter.**
+
+| # | Severidad | Estado en la aplicación Flutter | Evidencia |
+|---|---|---|---|
+| 1 | 3 | Atendido: Ajustes indica que MindFlow es una herramienta de reflexión y no un servicio clínico ni de emergencias, y el chat repite el aviso. | Pantalla Ajustes y chat de `mindflow-mobile-flutter` |
+| 2 | 3 | Atendido: Ajustes explica que el contenido del diario se guarda cifrado en el servidor y que se envían fragmentos de texto al servicio de IA (Gemini). | Pantalla Ajustes; garantías en el Anexo B |
+| 3 | 3 | Cumple: botón principal blanco sobre `#2B6AD9`, con relación de contraste de 5,04:1 (mínimo AA: 4,5:1). | Tema de la aplicación (`app_theme.dart`) |
+| 4 | 3 | Abierto: pertenece a la Landing Page y no se ha revalidado. | — |
+| 5 | 2 | Atendido: la pantalla Planes lista lo que incluye cada plan. | Tabla 14.1 y pantalla Planes |
+| 6 | 2 | Atendido: una cuenta Premium exporta directamente y solo una cuenta Freemium ve el diálogo «Función Premium». | Pruebas de planes de `mindflow-mobile-flutter` |
+| 7 | 2 | Por revalidar en Flutter. | — |
+| 8 | 2 | Atendido: Ajustes permite definir horario y frecuencia de los recordatorios (US27). | Sección 4.2.3.6 |
+| 9 | 2 | Por revalidar en Flutter. | — |
+| 10 | 2 | Por revalidar en Flutter. | — |
+| 11 | 2 | Por revalidar en Flutter. | — |
+| 12 | 2 | Por revalidar en Flutter. | — |
+| 13 | 2 | Abierto: pertenece a la Landing Page y no se ha revalidado. | — |
+| 14 | 2 | Por revalidar en Flutter. | — |
+| 15 | 1 | Por revalidar en Flutter. | — |
+| 16 | 1 | Abierto: no está en el Product Backlog; queda como trabajo futuro (Recomendación 3). | — |
+
+
 ---
 
 <div style="page-break-before: always;"></div>
@@ -6248,11 +6296,11 @@ Los resultados indican que MindFlow no presenta problemas muy graves (severidad 
 1. El modelado estratégico de los 8 Bounded Contexts (IAM, Journal, AI Assistant, Habits & Wellness, Analytics & Reporting, Notifications, Subscriptions y Support) se validó y refinó entre la primera entrega (AV1) y la segunda (TB1): los límites definidos mediante EventStorming y Candidate Context Discovery (sección 2.5.1) se sostuvieron, y el equipo profundizó su documentación con los Domain Message Flows (sección 2.5.1.2), los Bounded Context Canvases bajo el estándar DDD Crew (v5) (sección 2.5.1.3), el Context Mapping (sección 2.5.2) y el Aggregate Design Canvas de los agregados principales de cada contexto (sección 2.6). Este refinamiento alineó el diseño estratégico con lo efectivamente construido en el backend del Sprint 1 (sección 4.2.1).
 2. El Style Guide, la Information Architecture y los wireframes/mock-ups del Capítulo III tradujeron de forma consistente los hallazgos del Lean UX Process (Capítulo I) en una experiencia concreta: los 8 User Flows diseñados para la Mobile Application cubren el recorrido completo de los dos User Personas (Jimena y Nordie) y están directamente trazados a las User Stories priorizadas en el Product Backlog.
 3. La evidencia del Sprint 1 (sección 4.2.1) muestra que el equipo construyó, en paralelo, el backend de los 8 Bounded Contexts —documentado con Swagger y desplegado en Railway (secciones 4.2.1.7 y 4.2.1.8)—, publicó el Landing Page en GitHub Pages (sección 4.1.4) y construyó las ocho vistas de la aplicación móvil que cubren el recorrido completo del usuario, desde el acceso hasta la gestión de la suscripción (sección 4.2.1.6).
-4. En el Sprint 2 (sección 4.2.2) el desarrollo de la Mobile Application se concentró en una nueva implementación en Flutter (`mindflow-mobile-flutter`), que desde entonces es la aplicación móvil oficial del producto. Sus commits en `develop` aportan evidencia de las nueve User Stories priorizadas sobre los Web Services reales: bloqueo por PIN, perfil y eliminación de cuenta (US04, US05 y US07), búsqueda y calendario del diario (US16 y US17), creación y cumplimiento de hábitos (US21 y US22), analíticas (US31) y soporte (US37) (sección 4.2.2.4). El backend se desplegó en un nuevo servicio de Railway desde la rama `develop`, y la aplicación se registró en Firebase, donde su versión 1.0.0 figura con el 100 % de usuarios sin fallos durante las pruebas (sección 4.2.2.8). La evidencia de pruebas del Sprint 2 fue limitada —un Widget Test de arranque y especificaciones Gherkin sin *step definitions* ni ejecución (sección 4.2.2.5)—, por lo que las pruebas automatizadas (US38) se incluyeron en el Sprint 3.
+4. En el Sprint 2 (sección 4.2.2) el desarrollo de la Mobile Application se concentró en una nueva implementación en Flutter (`mindflow-mobile-flutter`), que desde entonces es la aplicación móvil oficial del producto. Sus commits en `develop` aportan evidencia de las nueve User Stories priorizadas sobre los Web Services reales: bloqueo por PIN, perfil y eliminación de cuenta (US04, US05 y US07), búsqueda y calendario del diario (US16 y US17), creación y cumplimiento de hábitos (US21 y US22), analíticas (US31) y soporte (US37) (sección 4.2.2.4). El backend se desplegó en un nuevo servicio de Railway desde la rama `develop`, y la aplicación se registró en Firebase, donde se observó la versión 1.0.0 en los dispositivos de prueba; el indicador de usuarios sin fallos del panel (100 %) cubre pocos usuarios y no sustituye las pruebas de aceptación (sección 4.2.2.8). La evidencia de pruebas del Sprint 2 fue limitada —un Widget Test de arranque y especificaciones Gherkin sin *step definitions* ni ejecución (sección 4.2.2.5)—, por lo que las pruebas automatizadas (US38) se incluyeron en el Sprint 3.
 5. La revisión de los tres repositorios posterior al Sprint 2 (17/11/2026) corrigió en el backend y en la aplicación Flutter el contrato de hábitos, las validaciones, el tratamiento de la sesión expirada y la eliminación de la cuenta, e incorporó pruebas automatizadas en ambos. Al contrastar el código con el Product Backlog (Tabla 14), el equipo planificó el Sprint 3 con las ocho User Stories que aún no estaban implementadas en la aplicación Flutter, 35 Story Points en total (sección 4.2.3.1). Como tecnología de aprendizaje autónomo, el equipo integró Firebase App Distribution con GitHub Actions, de modo que cada cambio en `develop` genera un APK firmado que se distribuye a los testers (secciones 4.1.4 y 4.2.3).
 6. Las cinco entrevistas de validación realizadas (tres del Segmento 1: Valeria, Cristian y Joaquín; dos del Segmento 2: Juan y Aldo) confirman la propuesta de valor de MindFlow en ambos segmentos —desahogo rápido, intervenciones breves de bienestar y pausa de hábitos sin culpa en época de exámenes para estudiantes; cierre de jornada laboral y trazabilidad de patrones de estrés para profesionales— y coinciden en una misma preocupación de confianza: la privacidad y el tratamiento de los datos emocionales registrados, tanto en el cifrado local como en su paso por APIs externas de IA. Además, los estudiantes coinciden en que la aplicación debe ser rápida y sencilla, y en que las funciones principales deben mantenerse en el plan gratuito. Las cinco entrevistas quedaron registradas en el video App Validation, de 52 minutos y 39 segundos, cuya secuencia se detalla en la sección Video App Validation.
-7. Frente a los Problem Statements, los supuestos y las hipótesis del Lean UX Process (sección 1.2.2), la evidencia disponible permite concluir lo siguiente. Problem Statement 1 (contención emocional): la entrada de diario con respuesta empática de la IA y el chat con MindFlow AI están implementados sobre el backend, y los entrevistados valoraron el desahogo rápido; sin embargo, el Supuesto de Confianza se cumple solo de forma condicionada, porque aceptan compartir información vulnerable siempre que el producto aclare que no reemplaza a un profesional clínico y explique cómo se tratan sus textos (problemas #1 y #2 de la evaluación heurística). Problem Statement 2 (adherencia a hábitos): los hábitos, las sugerencias de IA y la pausa de hábitos según el nivel de estrés están implementados, y los estudiantes valoraron poder pausar hábitos sin culpa en época de exámenes. Las tres hipótesis, en cambio, se formularon con métricas de uso real que el equipo no pudo medir: la retención semanal superior al 40 % con más de tres sesiones por semana (Hipótesis 1), el 50 % de los usuarios con una alerta de alto estrés que califica la recomendación con 4 o 5 estrellas (Hipótesis 2) y la conversión del 5 % al plan Premium (Hipótesis 3) requieren usuarios activos durante semanas o meses, y la aplicación solo se usó en dispositivos de prueba y con el pago de Stripe en modo de prueba. Por eso las hipótesis no pueden darse por confirmadas ni refutadas todavía: la validación con usuarios respalda la propuesta de valor, pero no sus métricas de éxito.
-8. La evaluación heurística (sección 4.3.3) identificó 16 problemas de Usabilidad, Inclusive Design e Information Architecture, de los cuales 4 son de severidad 3 ("problema mayor", Tabla 119): la falta de aclaración de que la IA es un asistente de reflexión y no un servicio clínico (problema #1), la falta de información sobre cómo se tratan los textos del diario al ser procesados por servicios externos de IA (problema #2), el contraste insuficiente de los botones principales (problema #3) y la ausencia de texto alternativo en las imágenes de la Landing Page (problema #4). Los problemas #1 y #2 coinciden directamente con la preocupación por privacidad expresada en las entrevistas de validación (conclusión 6), confirmando desde dos fuentes independientes que la confianza del usuario en el manejo de sus datos emocionales es un punto crítico en la experiencia de MindFlow. Los problemas #1 y #2 (alcance de la IA y tratamiento de los textos) y #3 (contraste de los botones) se asignaron a las tareas T16 y T17 del Sprint Backlog 2 (Tabla 92). La evaluación se realizó sobre la aplicación Android del Sprint 1, por lo que los problemas restantes (#4 a #16) quedan como oportunidades de mejora que deben revalidarse sobre la aplicación Flutter.
+7. Frente a los Problem Statements, los supuestos y las hipótesis del Lean UX Process (sección 1.2.2), la evidencia disponible permite concluir lo siguiente. Problem Statement 1 (apoyo emocional): la entrada de diario con respuesta empática de la IA y el chat con MindFlow AI están implementados sobre el backend, y los entrevistados valoraron el desahogo rápido; sin embargo, el Supuesto de Confianza se cumple solo de forma condicionada, porque aceptan compartir información vulnerable siempre que el producto aclare que no reemplaza a un profesional clínico y explique cómo se tratan sus textos (problemas #1 y #2 de la evaluación heurística). Problem Statement 2 (adherencia a hábitos): los hábitos, las sugerencias de IA y la pausa de hábitos según el nivel de estrés están implementados, y los estudiantes valoraron poder pausar hábitos sin culpa en época de exámenes. Las tres hipótesis, en cambio, se formularon con métricas de uso real que el equipo no pudo medir: la retención semanal superior al 40 % con más de tres sesiones por semana (Hipótesis 1), el 50 % de los usuarios con una alerta de alto estrés que abre la recomendación y la califica con 4 o 5 estrellas de utilidad percibida, que no equivale a una reducción del estrés (Hipótesis 2) y la conversión del 5 % al plan Premium (Hipótesis 3) requieren usuarios activos durante semanas o meses, y la aplicación solo se usó en dispositivos de prueba y con el pago de Stripe en modo de prueba. Por eso las hipótesis no pueden darse por confirmadas ni refutadas todavía: la validación con usuarios respalda la propuesta de valor, pero no sus métricas de éxito.
+8. La evaluación heurística (sección 4.3.3) identificó 16 problemas de Usabilidad, Inclusive Design e Information Architecture, de los cuales 4 son de severidad 3 ("problema mayor", Tabla 119): la falta de aclaración de que la IA es un asistente de reflexión y no un servicio clínico (problema #1), la falta de información sobre cómo se tratan los textos del diario al ser procesados por servicios externos de IA (problema #2), el contraste insuficiente de los botones principales (problema #3) y la ausencia de texto alternativo en las imágenes de la Landing Page (problema #4). Los problemas #1 y #2 coinciden directamente con la preocupación por privacidad expresada en las entrevistas de validación (conclusión 6), confirmando desde dos fuentes independientes que la confianza del usuario en el manejo de sus datos emocionales es un punto crítico en la experiencia de MindFlow. Los problemas #1 y #2 (alcance de la IA y tratamiento de los textos) y #3 (contraste de los botones) se asignaron a las tareas T16 y T17 del Sprint Backlog 2 (Tabla 92). La evaluación se realizó sobre la aplicación Android del Sprint 1; la Tabla 121.1 separa los hallazgos históricos de los que siguen abiertos o por revalidar en la aplicación Flutter.
 9. Durante el Sprint 2 el equipo avanzó de forma articulada en la entrega: los analíticos de colaboración de GitHub (sección 4.2.2.9, Tabla 106) registran el desarrollo de la Mobile Application en Flutter y los ajustes de los demás repositorios de producto, y la planificación, la evidencia y las conclusiones del Sprint se documentaron en el informe con aportes de varios integrantes. Como ya señaló la retrospectiva del Sprint 1, existe espacio para distribuir de forma más equilibrada la ejecución de tareas en los repositorios de producto, de acuerdo con la matriz de líderes y colaboradores (Tabla 91), considerando además que los commits no recogen todo el aporte del equipo (diseño, entrevistas, grabación de videos y revisión del informe). Para la entrega TB2 las secciones del informe se repartieron entre los cinco integrantes, cada una en su propia rama de trabajo y con su Pull Request.
 
 ## Recomendaciones
@@ -6262,8 +6310,8 @@ Los resultados indican que MindFlow no presenta problemas muy graves (severidad 
 3. Priorizar en el Product Backlog posterior los vacíos que señalaron los segmentos y que no están implementados: notificaciones push con Firebase Cloud Messaging (los recordatorios del Sprint 3 se programan en el dispositivo), registro de entradas por voz e integración de los hábitos con un calendario externo. Incluir también la historia técnica US20 (registro de interacciones de IA), que quedó fuera del Sprint 3.
 4. Aprovechar que Flutter es multiplataforma para compilar, probar y distribuir la aplicación en iOS, que hoy solo se distribuye para Android, y mantener `mindflow-frontend` como referencia histórica del Sprint 1.
 5. Revisar, antes de abrir la aplicación a usuarios reales, los Términos y Condiciones y la Política de Privacidad (Anexo A) con asesoría legal, mantener visible el aviso de que MindFlow no reemplaza a un profesional de la salud y verificar periódicamente el borrado de datos al eliminar la cuenta y el tratamiento de los textos por el proveedor de IA, que fue la mayor preocupación de los entrevistados.
-6. Validar con usuarios de ambos segmentos qué funciones justifican el plan Premium: los estudiantes entrevistados pidieron mantener las funciones principales en el plan gratuito, lo que pone en riesgo la meta de conversión del 5 % (Hipótesis 3). Antes de cobrar, la integración con Stripe debe pasar del modo de prueba al de producción.
-7. Repetir las entrevistas y la evaluación heurística sobre la aplicación Flutter oficial y corregir los problemas #4 a #16 que sigan presentes, con prioridad en la accesibilidad (áreas táctiles, leyenda del calendario y textos en inglés).
+6. Validar con usuarios de ambos segmentos qué funciones justifican el plan Premium: los estudiantes entrevistados pidieron mantener las funciones principales en el plan gratuito, lo que pone en riesgo la meta de conversión del 5 % (Hipótesis 3). Hoy la única función exclusiva de Premium es la exportación de reportes (Tabla 14.1). Antes de cobrar, la integración con Stripe debe pasar del modo de prueba al de producción.
+7. Repetir las entrevistas y la evaluación heurística sobre la aplicación Flutter oficial y corregir los hallazgos abiertos o por revalidar de la Tabla 121.1, con prioridad en la accesibilidad (áreas táctiles, leyenda del calendario y textos en inglés).
 8. Mantener en todos los repositorios el flujo GitFlow con ramas `feature/*`, Pull Requests y Conventional Commits, incluidos los ajustes posteriores a la integración de las funcionalidades principales, y contrastar a mitad de cada Sprint el reparto de tareas con los analíticos de colaboración de GitHub, registrando también el trabajo que no genera commits (diseño, entrevistas, pruebas y videos).
 
 ## Video App Validation
@@ -6419,4 +6467,30 @@ Documento completo publicado en el Landing Page (inglés por defecto, con españ
 
 https://upc-pre-202620-1acc0238-4950-cognitech.github.io/mindflow-landingPage/assets/legal/terms.html
 
-Cubre: aceptación de los términos; elegibilidad y cuentas; uso de la App; suscripciones y pagos; privacidad y datos (cifrado AES-256 del diario y las conversaciones con la IA, proveedores de terceros involucrados, derechos del usuario conforme a la Ley N.º 29733); limitación de responsabilidad; y cambios y contacto (cognitech.mindflow@gmail.com). La Política de Privacidad y la Política de Cookies, con el mismo nivel de detalle, están enlazadas desde la misma página.
+Cubre: aceptación de los términos; elegibilidad y cuentas; uso de la App; suscripciones y pagos; privacidad y datos (cifrado AES-256 del contenido de las entradas del diario, proveedores de terceros involucrados, derechos del usuario conforme a la Ley N.º 29733); limitación de responsabilidad; y cambios y contacto (cognitech.mindflow@gmail.com). La Política de Privacidad y la Política de Cookies, con el mismo nivel de detalle, están enlazadas desde la misma página.
+
+---
+
+<div style="page-break-before: always;"></div>
+
+## Anexo B. Garantías de privacidad de MindFlow
+
+Este anexo describe qué datos protege MindFlow y cómo, quién puede leerlos y cuáles se transmiten a terceros. Corresponde al comportamiento del servicio y de la aplicación Flutter al cierre del Sprint 3. MindFlow **no ofrece cifrado de extremo a extremo**: el servidor necesita leer el texto del diario para analizarlo con IA y para buscarlo, por lo que la protección es un cifrado en reposo con una clave que guarda el servidor, junto con el control de acceso por sesión (JWT) y conexiones HTTPS.
+
+**Tabla B.1. Garantías de privacidad — Datos, protección, acceso y terceros.**
+
+| Dato | Dónde se guarda | Protección | Quién puede leerlo | Qué recibe un tercero |
+|---|---|---|---|---|
+| Contenido de las entradas del diario | Base de datos MySQL del servicio en Railway | Cifrado AES-256 en reposo, con clave del servidor y vector de inicialización aleatorio | El servicio de backend, que lo descifra para procesarlo. En la base de datos solo aparece cifrado; quien tenga acceso a la base y a la clave del servidor podría descifrarlo | Gemini (Google) recibe fragmentos: hasta 2000 caracteres por entrada para clasificar el sentimiento y responder |
+| Título, categoría, estado de ánimo, etiquetas y respuesta de la IA de cada entrada | Base de datos MySQL | Sin cifrado de aplicación; acceso por sesión autenticada | El backend y quien administre la base de datos | — |
+| Búsqueda por palabra clave | Base de datos MySQL | Índice de términos con hash (HMAC), no texto legible | El backend | — |
+| Mensajes de las conversaciones con MindFlow AI | Base de datos MySQL | Sin cifrado de aplicación; acceso por sesión autenticada | El backend y quien administre la base de datos | Gemini recibe los últimos 10 mensajes de la conversación |
+| Hábitos y registros de cumplimiento | Base de datos MySQL | Sin cifrado de aplicación; acceso por sesión autenticada | El backend y quien administre la base de datos | Gemini recibe nombres de hábitos (hasta 10) y 5 fragmentos de entradas recientes de 100 caracteres para las sugerencias |
+| Resumen semanal | No se guarda en la base de datos; se conserva 12 horas en caché | Acceso por sesión autenticada | El backend | Gemini recibe hasta 10 fragmentos de 200 caracteres de la semana |
+| Contraseña y PIN | Base de datos MySQL | Se guardan como hash, no como texto | Nadie: solo se verifican | — |
+| Token de sesión | Almacenamiento seguro del dispositivo | `flutter_secure_storage` | El propio dispositivo | — |
+| Pago de Premium | Stripe | La tarjeta nunca pasa por MindFlow; el servicio solo guarda el plan y su estado | Stripe | Stripe procesa el pago |
+| Uso de la aplicación | Firebase Analytics | Eventos de uso del proveedor | Equipo con acceso al proyecto de Firebase | Google (Firebase) recibe los eventos de uso |
+| Archivos adjuntos | Cloudinary (solo desde el backend; la versión final de la aplicación no permite cargarlos) | Servicio del proveedor | El proveedor y el backend | Cloudinary almacena el archivo |
+
+Lo que MindFlow comunica al usuario en la aplicación coincide con esta tabla: la pantalla Ajustes indica que el contenido del diario se guarda cifrado en el servidor y que se envían fragmentos de texto al servicio de IA (Gemini).
