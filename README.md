@@ -34,20 +34,21 @@ Proyecto
 
 ### Integrantes
 
-| Código      | Apellidos y Nombres |
-| ----------- | -------------------- |
-| u202412462  | Cabrera Sotelo, Camila Celeste |
-| u202410421  | Diaz de la Cruz, Sebastian Gabriel |
-| u202413169  | Güere Calero, Fernando Julio |
-| u202410024  | Jáuregui Cerna, Jean Franco |
-| u202410382  | Limache Coronel, Imanol Fabrizio |
+<table style="border:none;border-collapse:collapse;width:auto;margin:6px 0 12px 0;">
+  <tr><th style="border:none;background:none;padding:2px 28px 6px 0;text-align:left;font-weight:bold;">Código</th><th style="border:none;background:none;padding:2px 28px 6px 0;text-align:left;font-weight:bold;">Apellidos y Nombres</th></tr>
+  <tr><td style="border:none;background:none;padding:2px 28px 2px 0;text-align:left;font-weight:normal;">u202412462</td><td style="border:none;background:none;padding:2px 28px 2px 0;text-align:left;font-weight:normal;">Cabrera Sotelo, Camila Celeste</td></tr>
+  <tr><td style="border:none;background:none;padding:2px 28px 2px 0;text-align:left;font-weight:normal;">u202410421</td><td style="border:none;background:none;padding:2px 28px 2px 0;text-align:left;font-weight:normal;">Diaz de la Cruz, Sebastian Gabriel</td></tr>
+  <tr><td style="border:none;background:none;padding:2px 28px 2px 0;text-align:left;font-weight:normal;">u202413169</td><td style="border:none;background:none;padding:2px 28px 2px 0;text-align:left;font-weight:normal;">Güere Calero, Fernando Julio</td></tr>
+  <tr><td style="border:none;background:none;padding:2px 28px 2px 0;text-align:left;font-weight:normal;">u202410024</td><td style="border:none;background:none;padding:2px 28px 2px 0;text-align:left;font-weight:normal;">Jáuregui Cerna, Jean Franco</td></tr>
+  <tr><td style="border:none;background:none;padding:2px 28px 2px 0;text-align:left;font-weight:normal;">u202410382</td><td style="border:none;background:none;padding:2px 28px 2px 0;text-align:left;font-weight:normal;">Limache Coronel, Imanol Fabrizio</td></tr>
+</table>
 
 <br>
 
 
 **Periodo 202620**
 
-**Octubre 2026**
+**Noviembre 2026**
 
 </div>
 
@@ -480,8 +481,9 @@ El trabajo de esta entrega incluyó la planificación del Sprint 2 (Sprint Plann
     - [4.3.1. Diseño de Entrevistas](#431-diseño-de-entrevistas)
     - [4.3.2. Registro de Entrevistas](#432-registro-de-entrevistas)
     - [4.3.3. Evaluaciones según heurísticas](#433-evaluaciones-según-heurísticas)
-- [Conclusiones](#conclusiones)
-  - [Conclusiones y recomendaciones](#conclusiones-y-recomendaciones)
+- [Conclusiones y recomendaciones](#conclusiones-y-recomendaciones)
+  - [Conclusiones](#conclusiones)
+  - [Recomendaciones](#recomendaciones)
   - [Video App Validation](#video-app-validation)
   - [Video About the product](#video-about-the-product)
   - [Video About the team](#video-about-the-team)
@@ -6239,11 +6241,9 @@ Los resultados indican que MindFlow no presenta problemas muy graves (severidad 
 
 <div style="page-break-before: always;"></div>
 
-# Conclusiones
+# Conclusiones y recomendaciones
 
-## Conclusiones y recomendaciones
-
-**Conclusiones**
+## Conclusiones
 
 1. El modelado estratégico de los 8 Bounded Contexts (IAM, Journal, AI Assistant, Habits & Wellness, Analytics & Reporting, Notifications, Subscriptions y Support) se validó y refinó entre la primera entrega (AV1) y la segunda (TB1): los límites definidos mediante EventStorming y Candidate Context Discovery (sección 2.5.1) se sostuvieron, y el equipo profundizó su documentación con los Domain Message Flows (sección 2.5.1.2), los Bounded Context Canvases bajo el estándar DDD Crew (v5) (sección 2.5.1.3), el Context Mapping (sección 2.5.2) y el Aggregate Design Canvas de los agregados principales de cada contexto (sección 2.6). Este refinamiento alineó el diseño estratégico con lo efectivamente construido en el backend del Sprint 1 (sección 4.2.1).
 2. El Style Guide, la Information Architecture y los wireframes/mock-ups del Capítulo III tradujeron de forma consistente los hallazgos del Lean UX Process (Capítulo I) en una experiencia concreta: los 8 User Flows diseñados para la Mobile Application cubren el recorrido completo de los dos User Personas (Jimena y Nordie) y están directamente trazados a las User Stories priorizadas en el Product Backlog.
@@ -6255,7 +6255,7 @@ Los resultados indican que MindFlow no presenta problemas muy graves (severidad 
 8. La evaluación heurística (sección 4.3.3) identificó 16 problemas de Usabilidad, Inclusive Design e Information Architecture, de los cuales 4 son de severidad 3 ("problema mayor", Tabla 119): la falta de aclaración de que la IA es un asistente de reflexión y no un servicio clínico (problema #1), la falta de información sobre cómo se tratan los textos del diario al ser procesados por servicios externos de IA (problema #2), el contraste insuficiente de los botones principales (problema #3) y la ausencia de texto alternativo en las imágenes de la Landing Page (problema #4). Los problemas #1 y #2 coinciden directamente con la preocupación por privacidad expresada en las entrevistas de validación (conclusión 6), confirmando desde dos fuentes independientes que la confianza del usuario en el manejo de sus datos emocionales es un punto crítico en la experiencia de MindFlow. Los problemas #1 y #2 (alcance de la IA y tratamiento de los textos) y #3 (contraste de los botones) se asignaron a las tareas T16 y T17 del Sprint Backlog 2 (Tabla 92). La evaluación se realizó sobre la aplicación Android del Sprint 1, por lo que los problemas restantes (#4 a #16) quedan como oportunidades de mejora que deben revalidarse sobre la aplicación Flutter.
 9. Durante el Sprint 2 el equipo avanzó de forma articulada en la entrega: los analíticos de colaboración de GitHub (sección 4.2.2.9, Tabla 106) registran el desarrollo de la Mobile Application en Flutter y los ajustes de los demás repositorios de producto, y la planificación, la evidencia y las conclusiones del Sprint se documentaron en el informe con aportes de varios integrantes. Como ya señaló la retrospectiva del Sprint 1, existe espacio para distribuir de forma más equilibrada la ejecución de tareas en los repositorios de producto, de acuerdo con la matriz de líderes y colaboradores (Tabla 91), considerando además que los commits no recogen todo el aporte del equipo (diseño, entrevistas, grabación de videos y revisión del informe). Para la entrega TB2 las secciones del informe se repartieron entre los cinco integrantes, cada una en su propia rama de trabajo y con su Pull Request.
 
-**Recomendaciones**
+## Recomendaciones
 
 1. Medir las hipótesis después del lanzamiento. Cuando la aplicación esté disponible para usuarios reales, instrumentar y revisar las métricas de las tres hipótesis del Lean UX Process: la retención semanal y las sesiones por semana con Firebase Analytics, que ya está vinculado a la aplicación (sección 4.2.2.8); las calificaciones de las recomendaciones de la IA con el resumen del endpoint de valoraciones (US26); y la conversión a Premium con los datos de suscripciones. Si los valores observados se alejan de las metas, replantear las hipótesis en lugar de ajustar la métrica.
 2. Ejecutar las pruebas en cada Pull Request. Hoy el flujo de GitHub Actions solo compila y distribuye la aplicación Flutter; conviene que ejecute antes `flutter test`, que el backend ejecute `dotnet test`, que se implementen las *step definitions* de las especificaciones Gherkin de la carpeta `gherkin/` y que se conserven los resultados de cada ejecución.
