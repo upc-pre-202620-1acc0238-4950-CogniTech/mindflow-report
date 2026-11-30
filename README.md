@@ -477,6 +477,7 @@ El trabajo de esta entrega incluyó la planificación del Sprint 2 (Sprint Plann
       - [4.2.3.4. Development Evidence for Sprint Review](#4234-development-evidence-for-sprint-review)
       - [4.2.3.5. Testing Suite Evidence for Sprint Review](#4235-testing-suite-evidence-for-sprint-review)
       - [4.2.3.6. Execution Evidence for Sprint Review](#4236-execution-evidence-for-sprint-review)
+      - [4.2.3.7. Services Documentation Evidence for Sprint Review](#4237-services-documentation-evidence-for-sprint-review)
   - [4.3. Validation Interviews](#43-validation-interviews)
     - [4.3.1. Diseño de Entrevistas](#431-diseño-de-entrevistas)
     - [4.3.2. Registro de Entrevistas](#432-registro-de-entrevistas)
@@ -5701,6 +5702,143 @@ Las capturas corresponden a la rama `develop` de `mindflow-mobile-flutter` (comm
 <img src="assets/img/flutter-execution/Flutter_Recordatorios_Sprint3.png" alt="Configuración de recordatorios en la aplicación Flutter" width="300"/>
 
 *Figura 171.9. Configuración de recordatorios de hábitos e hidratación.*
+
+#### 4.2.3.7. Services Documentation Evidence for Sprint Review
+
+En el Sprint 3 los Web Services sumaron cuatro operaciones a su documentación **OpenAPI (Swagger)**: el resumen semanal generado por IA (`GET /api/v1/analytics/weekly-summary`, US18), la nube de palabras (`GET /api/v1/analytics/word-cloud`, US32) y la eliminación de adjuntos (`DELETE /api/v1/journal/media/{id}`, US15), agregadas en `65c102ded14b`, más la creación de etiquetas (`POST /api/v1/journal/tags`, US14), agregada en la revisión del 17/11/2026 (`484ede67194d`). La documentación se genera a partir de los controladores, por lo que cada endpoint nuevo apareció en Swagger al desplegarse en Railway. Los dos endpoints de analíticas incluyen además un comentario `<summary>` que Swagger muestra como descripción de la operación.
+
+El 30/11/2026 la especificación desplegada respondió `200` y declara **74 operaciones sobre 52 rutas** (73 endpoints de 12 controladores, más `/health`), frente a las 70 operaciones sobre 49 rutas del Sprint 2 (Tabla 105). `GET /health` respondió `{ "status": "ok", "database": "connected" }`.
+
+Esta sección documenta los endpoints que respaldan las User Stories del Sprint 3. Algunos ya existían desde el Sprint 1 (Tablas 78 y 79), como el acceso con Google, la sincronización y las etiquetas, pero la aplicación Flutter empezó a consumirlos en este Sprint. Los demás endpoints se mantienen como se documentan en las secciones 4.2.1.7 y 4.2.2.7.
+
+**Repositorio de Web Services:** [https://github.com/upc-pre-202620-1acc0238-4950-CogniTech/mindflow-backend](https://github.com/upc-pre-202620-1acc0238-4950-CogniTech/mindflow-backend) (rama `develop`)
+
+**Documentación desplegada (Railway):** [https://mindflow-backend-production-898f07da.up.railway.app/swagger/index.html](https://mindflow-backend-production-898f07da.up.railway.app/swagger/index.html)
+
+**Convenciones de las tablas:**
+
+- Todos los endpoints requieren el header `Authorization: Bearer <token>`, salvo `POST /api/v1/users/google-auth`, que es público y tiene límite de solicitudes.
+- Las rutas son relativas al prefijo `https://mindflow-backend-production-898f07da.up.railway.app`.
+
+##### Cambios en el inventario de endpoints
+
+**Tabla 110.8. Services Documentation Evidence for Sprint Review — Operaciones documentadas por grupo, Sprint 2 frente a Sprint 3.**
+
+| Grupo | Controladores | Sprint 2 (12/11/2026) | Sprint 3 (30/11/2026) | Operaciones nuevas |
+|---|---|:---:|:---:|---|
+| IAM: usuarios y autenticación | `Users` | 12 | 12 | — |
+| Journal: diario emocional | `Journal` | 13 | 15 | `POST /api/v1/journal/tags`, `DELETE /api/v1/journal/media/{id}` |
+| AI Assistant: chat y valoración | `Chat`, `AiFeedback` | 8 | 8 | — |
+| Habits & Wellness | `Habits`, `HabitLogs`, `Wellness`, `WellnessExercises` | 19 | 19 | — |
+| Analytics & Reporting | `Analytics` | 3 | 5 | `GET /api/v1/analytics/weekly-summary`, `GET /api/v1/analytics/word-cloud` |
+| Notifications | `Notifications` | 4 | 4 | — |
+| Subscriptions | `Subscriptions` | 5 | 5 | — |
+| Support | `SupportTickets` | 5 | 5 | — |
+| Health check | `MindFlow.Platform` | 1 | 1 | — |
+| **Total** | **12 controladores y `/health`** | **70** | **74** | **4** |
+
+##### Endpoints de las User Stories del Sprint 3
+
+**Tabla 110.9. Services Documentation Evidence for Sprint Review — Acceso con Google y Diario (US01, US14, US15, US30).**
+
+| Verbo | Endpoint | Parámetros / Body | Response |
+|---|---|---|---|
+| POST | `/api/v1/users/google-auth` | Body: `credential` (*ID token* de Google) | `200` con `id`, `email` y `token` (JWT de MindFlow). Si el correo no tiene cuenta, la crea. `401` con `{ "error": ... }` si el token no es válido o el correo de Google no está verificado (US01). |
+| POST | `/api/v1/journal/entries/sync` | Body: lista de hasta 100 entradas, cada una con `client_id` (obligatorio), `date`, `title`, `content`, `sentiment` (`auto`, `positive`, `neutral` o `negative`), `category` y `client_updated_at` | `200` con una lista que indica, para cada `client_id`, la acción aplicada (`created`, `updated` o `deleted`) y la entrada resultante. Con `sentiment` `auto`, el backend clasifica el sentimiento y redacta `ai_response` con Gemini. `400` si el lote supera 100 entradas (US30). |
+| GET | `/api/v1/journal/tags` | — | `200` con las etiquetas del usuario autenticado (US14). |
+| POST | `/api/v1/journal/tags` | Body: `name` | `201` con `id`, `user_id` y `name`, y el header `Location`. Si el usuario ya tiene una etiqueta con ese nombre, responde `200` con la existente. `400` si `name` está vacío (US14). |
+| GET | `/api/v1/journal/entry-tags` | Query: `entryId` (opcional) | `200` con las asignaciones de etiquetas del usuario o de una entrada (US14). |
+| POST | `/api/v1/journal/entry-tags` | Body: `entry_id`, `tag_id` | `200` con la asignación (`id`, `entry_id`, `tag_id`); si ya existía, devuelve la misma. `404` si la entrada o la etiqueta no pertenecen al usuario (US14). |
+| DELETE | `/api/v1/journal/entry-tags/{id}` | Path: `id` | `204` al quitar la etiqueta de la entrada. `404` si no existe o no le pertenece (US14). |
+| DELETE | `/api/v1/journal/media/{id}` | Path: `id` | `204` al eliminar el adjunto. `404` si no existe o pertenece a otro usuario (US15). La aplicación Flutter no lo consume desde `ff96fdd56291` (sección 4.2.3.4). |
+
+**Tabla 110.10. Services Documentation Evidence for Sprint Review — Analíticas con IA (US18, US32).**
+
+| Verbo | Endpoint | Parámetros / Body | Response |
+|---|---|---|---|
+| GET | `/api/v1/analytics/weekly-summary` | — (toma los últimos 7 días) | `200` con `from`, `to`, `journal_entries`, `positive`, `negative`, `neutral`, `wellbeing_score` (de 0 a 100, calculado como 50 + 50 × (positivas − negativas) / total) y `summary`, el resumen redactado por Gemini. `summary` es `null` si no hay entradas en la semana o la IA no responde. El resumen se guarda en caché por 12 horas y se regenera cuando cambian las entradas (US18). |
+| GET | `/api/v1/analytics/word-cloud` | Query: `from`, `to` (`YYYY-MM-DD`; por defecto, los últimos 30 días), `limit` (por defecto 30, entre 1 y 60) | `200` con `from`, `to`, `journal_entries` y `words`, una lista de `{ "word", "count" }` ordenada por frecuencia, calculada sobre el título y el contenido de las entradas. `400` si `from` es posterior a `to` (US32). |
+
+Ejemplo de la sincronización de una entrada escrita sin conexión, con los datos de la Figura 171.13 (Tabla 110.9):
+
+```http
+POST /api/v1/journal/entries/sync
+Authorization: Bearer <token>
+Content-Type: application/json
+
+[{ "client_id": "demo-1", "date": "2026-11-30", "title": "Prueba", "content": "Hoy estudié para el examen final y me sentí tranquilo.", "sentiment": "auto", "category": "Aprendizaje" }]
+```
+
+```json
+[
+  {
+    "client_id": "demo-1",
+    "action": "created",
+    "entry": { "id": 92, "user_id": 31, "date": "2026-11-30", "title": "Prueba", "sentiment": "positive", "category": "Aprendizaje", "ai_response": "Qué alegría leer que te sentiste tranquilo mientras estudiabas para tu examen. ...", "tags": [], "media": [] }
+  }
+]
+```
+
+Ejemplo del resumen semanal de la Figura 171.10 (Tabla 110.10):
+
+```http
+GET /api/v1/analytics/weekly-summary
+Authorization: Bearer <token>
+```
+
+```json
+{ "from": "2026-11-24", "to": "2026-11-30", "journal_entries": 1, "positive": 1, "negative": 0, "neutral": 0, "wellbeing_score": 100, "summary": "Es maravilloso ver que cierras la semana con una sensación de alivio y satisfacción tras el éxito en tu examen de cálculo. ..." }
+```
+
+##### Capturas de la documentación y de la interacción con los servicios
+
+Las capturas se tomaron el 30/11/2026 en la documentación Swagger desplegada en Railway, con una cuenta de prueba (`user_id` 31) creada para el Sprint y autorizada con su token JWT mediante el esquema Bearer (el diálogo de autorización es el mismo de la Figura 161). En el comando `curl` que genera Swagger el token aparece truncado, sin su firma.
+
+**1. Resumen semanal con IA.** `GET /api/v1/analytics/weekly-summary` se ejecutó sin parámetros y respondió `200` con el periodo del 24/11/2026 al 30/11/2026, una entrada positiva, `wellbeing_score` 100 y el `summary` redactado por Gemini a partir de la entrada del examen de cálculo. Es el mismo texto que muestra la aplicación en la Figura 171.8 (Figura 171.10).
+
+<img src="assets/img/swagger/Swagger_06_GET_Weekly_Summary_Sprint3.png" alt="GET analytics weekly-summary con respuesta 200 en Swagger" width="700"/>
+
+*Figura 171.10. `GET /api/v1/analytics/weekly-summary` con respuesta `200` y el resumen semanal generado por IA.*
+
+**2. Nube de palabras.** `GET /api/v1/analytics/word-cloud?limit=30` respondió `200` con el periodo por defecto (del 31/10/2026 al 01/12/2026), una entrada analizada y las palabras «aliviado», «cálculo», «examen», «mejor» y «pensaba», cada una con frecuencia 1. Son las mismas que muestra la nube de la Figura 171.8 (Figura 171.11).
+
+<img src="assets/img/swagger/Swagger_07_GET_Word_Cloud_Sprint3.png" alt="GET analytics word-cloud con respuesta 200 en Swagger" width="700"/>
+
+*Figura 171.11. `GET /api/v1/analytics/word-cloud` con respuesta `200` y las palabras más frecuentes.*
+
+**3. Creación de una etiqueta.** `POST /api/v1/journal/tags` con el body `{ "name": "universidad" }` respondió `201` con la etiqueta creada (`id` 14, `user_id` 31) y el header `location: api/v1/journal/tags/14`. Swagger marca el `201` como *Undocumented* porque la especificación solo declara la respuesta `200` para este endpoint (Figura 171.12).
+
+<img src="assets/img/swagger/Swagger_08_POST_Journal_Tags_Sprint3.png" alt="POST journal tags con respuesta 201 en Swagger" width="700"/>
+
+*Figura 171.12. `POST /api/v1/journal/tags` con respuesta `201` y la etiqueta creada.*
+
+**4. Sincronización de una entrada sin conexión.** `POST /api/v1/journal/entries/sync` recibió una entrada con `client_id` «demo-1» y `sentiment` `auto`, y respondió `200` con `action` `created` y la entrada guardada (`id` 92). El backend asignó el sentimiento `positive` y generó `ai_response`, como ocurre con las entradas que la aplicación envía al recuperar la conexión (Figura 171.13).
+
+<img src="assets/img/swagger/Swagger_09_POST_Entries_Sync_Sprint3.png" alt="POST journal entries sync con respuesta 200 en Swagger" width="700"/>
+
+*Figura 171.13. `POST /api/v1/journal/entries/sync` con respuesta `200` y la entrada creada con su análisis de IA.*
+
+##### Commits relacionados con la documentación
+
+**Tabla 110.11. Services Documentation Evidence for Sprint Review — Commits de `mindflow-backend` que modifican la documentación desplegada.**
+
+| Commit Id | Message | Cambio en la documentación | Date |
+|---|---|---|---|
+| [`484ede67194d`](https://github.com/upc-pre-202620-1acc0238-4950-CogniTech/mindflow-backend/commit/484ede67194d5d9b6e4306e795119ea352094218) | `fix: apply audit findings (contract, validation, account deletion, tests)` | Agrega `POST /api/v1/journal/tags`. Los `DELETE` pasan a responder `204` y los errores se unifican en `{ "error": ... }`. | 2026-11-18 00:22:18 UTC |
+| [`65c102ded14b`](https://github.com/upc-pre-202620-1acc0238-4950-CogniTech/mindflow-backend/commit/65c102ded14b0e36cebca956e704b9fb2768def7) | `feat(ai): analyze sentiment with Gemini and add weekly summary and word cloud` | Agrega `GET /api/v1/analytics/weekly-summary` y `GET /api/v1/analytics/word-cloud`, con su descripción `<summary>`, y `DELETE /api/v1/journal/media/{id}`. Limita la sincronización a 100 entradas por lote. | 2026-11-27 16:01:45 UTC |
+| [`3fc3ca3172f8`](https://github.com/upc-pre-202620-1acc0238-4950-CogniTech/mindflow-backend/commit/3fc3ca3172f83ef79f5900f63e8380ff49f9b656) | `fix(journal): order entries of the same day by creation time` | No cambia rutas ni parámetros: corrige el orden de `GET /api/v1/journal/entries` para entradas del mismo día. | 2026-11-29 03:19:12 UTC |
+
+##### Verificación de la documentación desplegada
+
+**Tabla 110.12. Services Documentation Evidence for Sprint Review — Verificación de la documentación en Railway (30/11/2026).**
+
+| Verificación | Resultado |
+|---|---|
+| `GET /swagger/v1/swagger.json` | `200`; 52 rutas y 74 operaciones. |
+| `GET /health` | `200` con `{ "status": "ok", "database": "connected" }`. |
+| Operaciones nuevas frente al Sprint 2 | 4: `GET /api/v1/analytics/weekly-summary`, `GET /api/v1/analytics/word-cloud`, `POST /api/v1/journal/tags` y `DELETE /api/v1/journal/media/{id}`. |
+| Endpoints de las Tablas 110.9 y 110.10 | 10 de 10 presentes en la especificación desplegada. |
+| Códigos de respuesta declarados | `POST /api/v1/journal/tags` responde `201`, pero la especificación declara solo `200` (Figura 171.12). |
 
 
 ## 4.3. Validation Interviews
