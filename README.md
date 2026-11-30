@@ -522,6 +522,9 @@ En el siguiente cuadro se describe las acciones realizadas y enunciados de concl
       <u>AV2</u><br>
       Actualizó y aplicó sus conocimientos de Strategic-Level Domain-Driven Design al rehacer los Domain Message Flows, los Bounded Context Canvases y el Context Mapping de MindFlow con las plantillas de DDD Crew: un flujo por escenario con Commands, Queries, Events y Policies, canvases completos con Purpose, Assumptions, Verification Metrics y Open Questions, y tres mapas de contexto con los patrones Open Host Service, Published Language, Customer/Supplier, Conformist y Anti-Corruption Layer, contrastando cada relación con el código del backend. Además, aplicó la guía de Scrum.org para redactar el Sprint Goal del Sprint 2 y descompuso sus User Stories en tareas ligadas a los endpoints documentados de los Web Services.
       <br><br>
+      <u>TB2</u><br>
+      Actualizó y aplicó sus conocimientos en control de versiones y aseguramiento de calidad al documentar la evidencia de desarrollo y de pruebas del Sprint 3. Revisó la rama `develop` de los cinco repositorios de la organización, relacionó cada commit con las User Stories del Sprint Backlog 3 y verificó en el código que el commit `ff96fdd` retiró los adjuntos multimedia de la aplicación Flutter (sección 4.2.3.4). Además, inventarió las pruebas automatizadas de la aplicación Flutter y de los Web Services, las relacionó con las User Stories, documentó su ejecución (44 pruebas de Flutter y 47 pruebas xUnit del backend, todas aprobadas) y registró con claridad qué cubren y qué no (sección 4.2.3.5).
+      <br><br>
       <b>Diaz de la Cruz, Sebastian Gabriel</b><br>
       <u>AV1</u><br>
       Participó en la actualización y aplicación de conocimientos relacionados con análisis de requerimientos y arquitectura de software mediante la elaboración y organización de User Stories, Product Backlog, Impact Mapping y diagramas C4 a nivel de Context y Container. Asimismo, trabajó con técnicas de Needfinding como Empathy Mapping y Ubiquitous Language, integrando estos conocimientos en la documentación y diseño de MindFlow.
@@ -591,6 +594,9 @@ En el siguiente cuadro se describe las acciones realizadas y enunciados de concl
       <br><br>
       <u>AV2</u><br>
       Reconoció la necesidad de seguir aprendiendo al comprobar que los diagramas estratégicos entregados en AV1 no reflejaban todas las relaciones reales entre los bounded contexts, lo que la llevó a estudiar por cuenta propia los patrones de integración de DDD Crew y a revisar el código fuente antes de corregirlos. Asimismo, la planificación del Sprint 2 le mostró la importancia de aprender a estimar tareas, definir objetivos medibles y coordinar responsabilidades en un equipo ágil.
+      <br><br>
+      <u>TB2</u><br>
+      Reconoció la necesidad de seguir aprendiendo al comprobar que un archivo de prueba o una tarea marcada como terminada no bastan como evidencia. Al revisar los repositorios encontró que la suite de Flutter no compila si antes no se generan las traducciones con `flutter gen-l10n`, que los adjuntos multimedia del Diario se retiraron de la aplicación después de registrarse como terminados en el Sprint Backlog 3 y que ninguna prueba cubre las etiquetas ni los adjuntos. Esto le mostró que necesita seguir aprendiendo a ejecutar e interpretar suites automatizadas como `flutter test` y `dotnet test` con xUnit, para respaldar cada entrega con resultados verificables y no solo con el estado del tablero.
       <br><br>
       <b>Diaz de la Cruz, Sebastian Gabriel</b><br>
       <u>AV1</u><br>
