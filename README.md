@@ -613,6 +613,9 @@ En el siguiente cuadro se describe las acciones realizadas y enunciados de concl
       <br><br>
       <u>AV2</u><br>
       Actualizó y aplicó sus conocimientos en despliegue continuo e infraestructura cloud al desplegar los Web Services de MindFlow en un nuevo servicio de Railway: conectó el servicio al repositorio `mindflow-backend` para que cada cambio integrado en la rama `develop` genere un nuevo despliegue, configuró la base de datos MySQL con su volumen persistente y publicó la documentación Swagger en la nueva URL pública, a la que se apuntaron las aplicaciones móviles. Además, como líder del aspecto de validación y evidencia del Sprint Review, documentó la evidencia de despliegue del Sprint 2 y contrastó lo implementado con las recomendaciones de la entrega anterior para actualizar las conclusiones y recomendaciones del informe.
+      <br><br>
+      <u>TB2</u><br>
+      Actualizó y aplicó sus conocimientos en desarrollo móvil con Flutter y en documentación de APIs con OpenAPI. Ejecutó la aplicación en un emulador para registrar la evidencia de las funcionalidades del Sprint 3, incluida la sincronización sin conexión (sección 4.2.3.6). Además, probó en Swagger los endpoints nuevos con datos de muestra y verificó la especificación desplegada contra el código del backend (sección 4.2.3.7).
     </td>
     <td>
       <u>AV1</u><br>
@@ -686,6 +689,9 @@ En el siguiente cuadro se describe las acciones realizadas y enunciados de concl
       <br><br>
       <u>AV2</u><br>
       Reconoció la necesidad de seguir aprendiendo al desplegar nuevamente el backend en Railway: configurar el despliegue continuo desde `develop`, la base de datos y la exposición de la documentación Swagger en un entorno de producción le exigió revisar por cuenta propia la configuración de la plataforma y verificar el estado de cada servicio antes de dar el despliegue por correcto. Comprobó también que la evidencia del Sprint 1 ya no describía la infraestructura vigente, lo que le mostró que la documentación de un producto debe actualizarse junto con él, e identificó como siguiente paso aprender a automatizar pruebas e integración continua para que cada despliegue quede respaldado por resultados verificables.
+      <br><br>
+      <u>TB2</u><br>
+      Reconoció la necesidad de seguir aprendiendo al notar que funcionalidades basadas en IA, como el resumen semanal y la nube de palabras, dependen de los datos que registra el usuario: con pocas entradas, sus resultados son limitados. Esto le mostró la importancia de preparar datos de prueba representativos para validar este tipo de funcionalidades, e identificó como siguiente paso profundizar en cómo se evalúa la calidad de las respuestas de un modelo de IA generativa.
     </td>
     <td>
       <u>AV1</u><br>
