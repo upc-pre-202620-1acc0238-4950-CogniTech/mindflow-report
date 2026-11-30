@@ -471,6 +471,9 @@ El trabajo de esta entrega incluyó la planificación del Sprint 2 (Sprint Plann
       - [4.2.2.9. Team Collaboration Insights during Sprint](#4229-team-collaboration-insights-during-sprint)
     - [4.2.3. Sprint 3](#423-sprint-3)
       - [4.2.3.1. Sprint Planning 3](#4231-sprint-planning-3)
+      - [4.2.3.2. Aspect Leaders and Collaborators](#4232-aspect-leaders-and-collaborators)
+      - [4.2.3.3. Sprint Backlog 3](#4233-sprint-backlog-3)
+      - [4.2.3.4. Development Evidence for Sprint Review](#4234-development-evidence-for-sprint-review)
   - [4.3. Validation Interviews](#43-validation-interviews)
     - [4.3.1. Diseño de Entrevistas](#431-diseño-de-entrevistas)
     - [4.3.2. Registro de Entrevistas](#432-registro-de-entrevistas)
@@ -5443,6 +5446,59 @@ Para el seguimiento de las User Stories se utilizó la herramienta Trello, media
 *Figura 171. Tablero de Trello correspondiente al Sprint Backlog 3 de MindFlow.*
 
 Enlace al tablero: [MindFlow Sprint 3](https://trello.com/b/zjbcK5it/mindflow-sprint-3).
+
+#### 4.2.3.4. Development Evidence for Sprint Review
+
+Se revisó la rama `develop` de los cinco repositorios de la organización entre el Sprint Planning 3 (25/11/2026) y el 30/11/2026. Las fechas se expresan en UTC. La aplicación oficial del producto es la de Flutter (`mindflow-mobile-flutter`); la aplicación Android original (`mindflow-frontend`, Kotlin/Jetpack Compose) se registra por separado. Los commits de merge no se contabilizan como una segunda implementación.
+
+El trabajo siguió GitFlow: cada cambio se desarrolló en una rama `feature/*`, `fix/*` o `refactor/*` creada desde `develop` y luego se integró en `develop` (por ejemplo, `feature/sprint3-journal-insights-reminders`, `feature/google-sign-in`, `feature/ai-insights`, `fix/pin-relock-and-refresh`, `fix/tabs-refresh`, `fix/journal-entry-order`, `fix/google-client-id` y `refactor/journal-tags-only`). En los repositorios de código, estas ramas se integraron con `git merge` (mensaje «Merge branch … into develop») y no mediante Pull Request. Los mensajes siguen Conventional Commits (`feat`, `fix`, `refactor`, `docs`), con la excepción de `7842eea8290a` del informe, generado por una carga de archivo desde la web de GitHub.
+
+**Tabla 110.1. Sprint 3 — Development Evidence by Repository.**
+
+| Repository | Branch | Commit Id | Message | Body | Date |
+|---|---|---|---|---|---|
+| [`mindflow-backend`](https://github.com/upc-pre-202620-1acc0238-4950-CogniTech/mindflow-backend/tree/develop) | `develop` | [`65c102ded14b`](https://github.com/upc-pre-202620-1acc0238-4950-CogniTech/mindflow-backend/commit/65c102ded14b0e36cebca956e704b9fb2768def7) | `feat(ai): analyze sentiment with Gemini and add weekly summary and word cloud` | `- Classify sentiment and write the reply in a single Gemini call, with the keyword heuristic as fallback`<br>`- Never store "auto" as sentiment when syncing offline entries`<br>`- Default the entry date to today when it is missing`<br>`- Add weekly summary, word cloud and media deletion endpoints`<br>`- Avoid errors when the same tag is added twice and limit sync batches`<br>`- Add tests for the analysis parser and word frequencies` | 2026-11-27 16:01:45 UTC |
+| [`mindflow-backend`](https://github.com/upc-pre-202620-1acc0238-4950-CogniTech/mindflow-backend/tree/develop) | `develop` | [`3fc3ca3172f8`](https://github.com/upc-pre-202620-1acc0238-4950-CogniTech/mindflow-backend/commit/3fc3ca3172f83ef79f5900f63e8380ff49f9b656) | `fix(journal): order entries of the same day by creation time` | `- Break date ties by creation time and id, in the requested direction`<br>`- Make the recent entries limit return the newest entries of the day`<br>`- Add ordering tests` | 2026-11-29 03:19:12 UTC |
+| [`mindflow-mobile-flutter`](https://github.com/upc-pre-202620-1acc0238-4950-CogniTech/mindflow-mobile-flutter/tree/develop) | `develop` | [`d653849d9cd2`](https://github.com/upc-pre-202620-1acc0238-4950-CogniTech/mindflow-mobile-flutter/commit/d653849d9cd2a9d0d61dd699e81ec29c0b1a5f89) | `fix(app): re-lock with PIN after background and refresh insights` | `- Ask for the PIN again when the app returns after 30 seconds in background`<br>`- Reload the insights dashboard each time its tab is opened`<br>`- Replace the deprecated dropdown value parameter in journal filters` | 2026-11-27 15:09:15 UTC |
+| [`mindflow-mobile-flutter`](https://github.com/upc-pre-202620-1acc0238-4950-CogniTech/mindflow-mobile-flutter/tree/develop) | `develop` | [`19a842504e19`](https://github.com/upc-pre-202620-1acc0238-4950-CogniTech/mindflow-mobile-flutter/commit/19a842504e19db4ab1682a6a6a782dac610e1568) | `feat(app): tags, attachments, offline journal, AI insights and reminders` | `- Add tags and attachments to journal entries`<br>`- Queue entries written offline and sync them when the connection returns`<br>`- Show the weekly AI summary and a word cloud in insights`<br>`- Add local habit and hydration reminders with a user-defined schedule`<br>`- Link terms and privacy policy to the landing page`<br>`- Make the crisis line link on Today actually place the call`<br>`- Add tests for offline sync, reminders and insights` | 2026-11-27 16:01:45 UTC |
+| [`mindflow-mobile-flutter`](https://github.com/upc-pre-202620-1acc0238-4950-CogniTech/mindflow-mobile-flutter/tree/develop) | `develop` | [`1e3029b2840d`](https://github.com/upc-pre-202620-1acc0238-4950-CogniTech/mindflow-mobile-flutter/commit/1e3029b2840d24b6bd563bea9185d8553d14007c) | `fix(reminders): keep the device offset when its time zone is unknown` | `Load the full time zone database, which includes aliases such as GMT, and fall back to a zone with the same UTC offset instead of always using Lima.` | 2026-11-27 16:54:24 UTC |
+| [`mindflow-mobile-flutter`](https://github.com/upc-pre-202620-1acc0238-4950-CogniTech/mindflow-mobile-flutter/tree/develop) | `develop` | [`04e8ca38e8a9`](https://github.com/upc-pre-202620-1acc0238-4950-CogniTech/mindflow-mobile-flutter/commit/04e8ca38e8a91a6740fe7f907aab49d0f252679f) | `feat(auth): sign in with Google` | `- Open the Google account picker and exchange the ID token with the backend`<br>`- Stay on the login screen without errors when the picker is dismissed`<br>`- Forget the chosen account on sign out or when the server rejects it`<br>`- Show the terms and privacy links next to the Google button`<br>`- Add tests for the Google sign-in flow` | 2026-11-28 03:00:48 UTC |
+| [`mindflow-mobile-flutter`](https://github.com/upc-pre-202620-1acc0238-4950-CogniTech/mindflow-mobile-flutter/tree/develop) | `develop` | [`e174f0386e0b`](https://github.com/upc-pre-202620-1acc0238-4950-CogniTech/mindflow-mobile-flutter/commit/e174f0386e0bd9f64d67f0bf8a5585e3dd76760a) | `fix(ui): keep today and journal up to date across tabs` | `- Reload Today and Journal when their tab is opened again`<br>`- Allow pull to refresh on the empty and error states of the journal`<br>`- Keep the list visible while it reloads`<br>`- Add tests for both refresh paths` | 2026-11-29 02:52:33 UTC |
+| [`mindflow-mobile-flutter`](https://github.com/upc-pre-202620-1acc0238-4950-CogniTech/mindflow-mobile-flutter/tree/develop) | `develop` | [`d693251129f6`](https://github.com/upc-pre-202620-1acc0238-4950-CogniTech/mindflow-mobile-flutter/commit/d693251129f65cdbe872b880bdb509e01e41894b) | `fix(ui): use Spanish singular streak and billing period labels` | Sin cuerpo. | 2026-11-29 03:08:04 UTC |
+| [`mindflow-mobile-flutter`](https://github.com/upc-pre-202620-1acc0238-4950-CogniTech/mindflow-mobile-flutter/tree/develop) | `develop` | [`ff96fdd56291`](https://github.com/upc-pre-202620-1acc0238-4950-CogniTech/mindflow-mobile-flutter/commit/ff96fdd5629158e1799204e50c1470e83c2a4468) | `refactor(journal): keep only tags in the entry detail` | Sin cuerpo. El diff retira de la aplicación la carga y eliminación de adjuntos multimedia en el detalle de la entrada. | 2026-11-29 05:53:40 UTC |
+| [`mindflow-mobile-flutter`](https://github.com/upc-pre-202620-1acc0238-4950-CogniTech/mindflow-mobile-flutter/tree/develop) | `develop` | [`75835bc56a48`](https://github.com/upc-pre-202620-1acc0238-4950-CogniTech/mindflow-mobile-flutter/commit/75835bc56a4870097bc99606ec40aa2c28c6637d) | `docs: update setup guide for Windows and macOS [skip ci]` | Sin cuerpo. | 2026-11-29 23:40:03 UTC |
+| [`mindflow-frontend` (Android Kotlin)](https://github.com/upc-pre-202620-1acc0238-4950-CogniTech/mindflow-frontend/tree/develop) | `develop` | [`772489737bd8`](https://github.com/upc-pre-202620-1acc0238-4950-CogniTech/mindflow-frontend/commit/772489737bd8431bfc87f0c5b9b0ef80dcbbabdb) | `fix(android): harden auth, privacy and settings; remove dead code` | `- Disable auto backup and allow cleartext traffic only in debug builds`<br>`- Delete the account on the server before wiping local data`<br>`- Return to login when the session token expires (401)`<br>`- Keep chat conversations scoped to the signed-in user`<br>`- Stop dropping the local database on later schema upgrades`<br>`- Remove PIN and reminder settings that had no effect`<br>`- Show backend error messages and remove unused layers`<br>`- Add unit tests for API error parsing and update the README` | 2026-11-27 14:51:22 UTC |
+| [`mindflow-frontend` (Android Kotlin)](https://github.com/upc-pre-202620-1acc0238-4950-CogniTech/mindflow-frontend/tree/develop) | `develop` | [`1537a79a776b`](https://github.com/upc-pre-202620-1acc0238-4950-CogniTech/mindflow-frontend/commit/1537a79a776b1df55a11d391ef3df209c6051879) | `fix(android): use the shared Google web client and log sign-in errors` | `- Point to the same OAuth web client as the Flutter app, since the backend accepts only one`<br>`- Log the Credential Manager error type to diagnose sign-in failures` | 2026-11-29 06:30:00 UTC |
+| [`mindflow-landingPage`](https://github.com/upc-pre-202620-1acc0238-4950-CogniTech/mindflow-landingPage/tree/develop) | `develop` | — | Sin commits nuevos después del 25/11/2026 | — | — |
+| [`mindflow-report`](https://github.com/upc-pre-202620-1acc0238-4950-CogniTech/mindflow-report/tree/develop) | `develop` | [`7842eea8290a`](https://github.com/upc-pre-202620-1acc0238-4950-CogniTech/mindflow-report/commit/7842eea8290aa8c864b03e75271282eb48fb3d93) | `sprint3-backlog.png` | Sin cuerpo. Añade la captura del tablero del Sprint Backlog 3. | 2026-11-28 21:26:35 UTC |
+| [`mindflow-report`](https://github.com/upc-pre-202620-1acc0238-4950-CogniTech/mindflow-report/tree/develop) | `develop` | [`b62e15c482c3`](https://github.com/upc-pre-202620-1acc0238-4950-CogniTech/mindflow-report/commit/b62e15c482c3d85973197a4e56bb66af44e8ffe3) | `docs(report): add Sprint 3 aspect leaders and sprint backlog` | Sin cuerpo. | 2026-11-28 21:30:36 UTC |
+
+La Tabla 110.2 resume los commits sin merge de la Tabla 110.1 por integrante y repositorio, con corte al 30/11/2026 y antes de integrar esta sección.
+
+**Tabla 110.2. Sprint 3 — Commits por repositorio e integrante.**
+
+| Team Member (Last Name, First Name) | GitHub Username | `mindflow-backend` | `mindflow-mobile-flutter` | `mindflow-frontend` | `mindflow-landingPage` | `mindflow-report` | Total |
+|:---|:---|:---:|:---:|:---:|:---:|:---:|:---:|
+| Cabrera Sotelo, Camila Celeste | whcamm | 0 | 0 | 0 | 0 | 0 | 0 |
+| Díaz De la Cruz, Sebastián Gabriel | tipaso07 | 0 | 0 | 0 | 0 | 2 | 2 |
+| Güere Calero, Fernando Julio | FerG17 | 2 | 8 | 2 | 0 | 0 | 12 |
+| Jáuregui Cerna, Jean Franco | JFranco556 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Limache Coronel, Imanol Fabrizio | ImaLi06 | 0 | 0 | 0 | 0 | 0 | 0 |
+| **Total** | — | **2** | **8** | **2** | **0** | **2** | **14** |
+
+**Trazabilidad.** En Flutter, `19a842504e19` aporta evidencia de etiquetas (US14), adjuntos multimedia (US15), cola de entradas sin conexión (US30), resumen semanal con IA (US18), nube de palabras (US32) y recordatorios de hidratación y hábitos (US27), junto con sus pruebas (US38); `1e3029b2840d` corrige la zona horaria de los recordatorios (US27) y `04e8ca38e8a9` implementa el acceso con Google (US01). En el backend, `65c102ded14b` agrega los endpoints de resumen semanal, nube de palabras y eliminación de adjuntos (US18, US32 y US15), limita los lotes de sincronización (US30) y añade pruebas (US38). En Android, `1537a79a776b` alinea el cliente OAuth de Google con el de Flutter (US01). Los demás commits son correcciones de la aplicación ya entregada. El commit `ff96fdd56291` (29/11/2026) retira de la aplicación Flutter la carga de adjuntos en el detalle de la entrada, por lo que en `develop` la aplicación conserva las etiquetas (US14) y los endpoints de adjuntos permanecen solo en el backend. Esta relación se deriva del contenido verificable de los commits y no demuestra por sí sola el cierre de las User Stories. Los merges de la Figura 171.1 y la Figura 171.2 fueron omitidos de la Tabla 110.1 para no duplicar los commits que integran.
+
+<div align="center">
+  <img src="assets/img/Sprint3_Commits_Flutter.png" alt="Historial de commits de la rama develop de mindflow-mobile-flutter en el Sprint 3" width="800"/>
+</div>
+
+*Figura 171.1. Historial de commits de la rama `develop` de `mindflow-mobile-flutter` entre el 27/11/2026 y el 29/11/2026.*
+
+<div align="center">
+  <img src="assets/img/Sprint3_Commits_Backend.png" alt="Historial de commits de la rama develop de mindflow-backend en el Sprint 3" width="800"/>
+</div>
+
+*Figura 171.2. Historial de commits de la rama `develop` de `mindflow-backend` entre el 27/11/2026 y el 29/11/2026.*
 
 
 ## 4.3. Validation Interviews
