@@ -165,6 +165,7 @@ Proyecto
       Correcciones de la entrega AV2 en el Capítulo IV <br>
       Capítulo IV: Product Implementation & Validation (desarrollo del Sprint 3) <br>
       Conclusiones y recomendaciones, y Student Outcome <br>
+      Actualización de Project Report Collaboration Insights y Team Collaboration Insights del Sprint 3 <br>
       Videos en versión final
     </td>
   </tr>
@@ -297,6 +298,46 @@ El trabajo de esta entrega incluyó la planificación del Sprint 2 (Sprint Plann
 <img src="assets/img/Insights/Insights_Landing_AV2.png" width="500"/>
 
 *Figura 10. Historial de colaboración del repositorio `mindflow-landingPage` durante la tercera entrega (AV2).*
+
+</div>
+
+---
+
+**Cuarta Entrega (TB2)**
+
+Para la cuarta entrega, el trabajo colaborativo se registró en los cinco repositorios que conforman la solución de MindFlow:
+
+- Informe: [`mindflow-report`](https://github.com/upc-pre-202620-1acc0238-4950-CogniTech/mindflow-report)
+- Backend: [`mindflow-backend`](https://github.com/upc-pre-202620-1acc0238-4950-CogniTech/mindflow-backend), documentación interactiva en [Swagger](https://mindflow-backend-production-898f07da.up.railway.app/swagger/index.html)
+- Mobile Application (Android nativo): [`mindflow-frontend`](https://github.com/upc-pre-202620-1acc0238-4950-CogniTech/mindflow-frontend)
+- Mobile Application (Flutter): [`mindflow-mobile-flutter`](https://github.com/upc-pre-202620-1acc0238-4950-CogniTech/mindflow-mobile-flutter)
+- Landing Page: [`mindflow-landingPage`](https://github.com/upc-pre-202620-1acc0238-4950-CogniTech/mindflow-landingPage), desplegado en [GitHub Pages](https://upc-pre-202620-1acc0238-4950-cognitech.github.io/mindflow-landingPage/)
+
+El trabajo de esta entrega incluyó la planificación del Sprint 3 (Sprint Planning, matriz de líderes y colaboradores y Sprint Backlog), la implementación en la aplicación oficial en Flutter de las User Stories que faltaban del Product Backlog (acceso con Google, Diario sin conexión, etiquetas, resumen semanal con IA, nube de palabras y recordatorios), la ampliación de los Web Services con los endpoints del análisis con IA, la ejecución y documentación de las pruebas automatizadas, la distribución de la versión final con Firebase App Distribution, la documentación de la evidencia del Sprint 3 en el informe y el video de navegación de la versión final (Figuras 10.1 a 10.5). La Landing Page no tuvo commits nuevos en esta entrega; su captura se incluye para completar el registro de los cinco repositorios.
+
+Las capturas corresponden al período «Last 3 months» de GitHub (semanas del 29/08/2026 al 28/11/2026, sin contar los commits de merge), por lo que incluyen también los commits de las entregas anteriores.
+
+<div align="center">
+
+<img src="assets/img/Insights/Insights_Report_TB2.png" width="500"/>
+
+*Figura 10.1. Historial de colaboración del repositorio `mindflow-report` durante la cuarta entrega (TB2).*
+
+<img src="assets/img/Insights/Insights_Backend_TB2.png" width="500"/>
+
+*Figura 10.2. Historial de colaboración del repositorio `mindflow-backend` durante la cuarta entrega (TB2).*
+
+<img src="assets/img/Insights/Insights_Android_TB2.png" width="500"/>
+
+*Figura 10.3. Historial de colaboración del repositorio `mindflow-frontend` durante la cuarta entrega (TB2).*
+
+<img src="assets/img/Insights/Insights_Flutter_TB2.png" width="500"/>
+
+*Figura 10.4. Historial de colaboración del repositorio `mindflow-mobile-flutter` durante la cuarta entrega (TB2).*
+
+<img src="assets/img/Insights/Insights_Landing_TB2.png" width="500"/>
+
+*Figura 10.5. Historial de colaboración del repositorio `mindflow-landingPage` durante la cuarta entrega (TB2).*
 
 </div>
 
@@ -478,6 +519,7 @@ El trabajo de esta entrega incluyó la planificación del Sprint 2 (Sprint Plann
       - [4.2.3.5. Testing Suite Evidence for Sprint Review](#4235-testing-suite-evidence-for-sprint-review)
       - [4.2.3.6. Execution Evidence for Sprint Review](#4236-execution-evidence-for-sprint-review)
       - [4.2.3.7. Services Documentation Evidence for Sprint Review](#4237-services-documentation-evidence-for-sprint-review)
+      - [4.2.3.9. Team Collaboration Insights during Sprint](#4239-team-collaboration-insights-during-sprint)
   - [4.3. Validation Interviews](#43-validation-interviews)
     - [4.3.1. Diseño de Entrevistas](#431-diseño-de-entrevistas)
     - [4.3.2. Registro de Entrevistas](#432-registro-de-entrevistas)
@@ -5703,6 +5745,16 @@ Las capturas corresponden a la rama `develop` de `mindflow-mobile-flutter` (comm
 
 *Figura 171.9. Configuración de recordatorios de hábitos e hidratación.*
 
+##### Video de navegación
+
+Este video de navegación recorre la Mobile Application en Flutter en su versión final, con las vistas nuevas o modificadas durante el Sprint 3 (Tabla 110.6). Fue grabado el 30/11/2026.
+
+- **Nombre del archivo:** `upc-pre-202620-1acc0238-4950-mindflow-productnavigation-tb2.mp4`
+- **URL:** [Ver video](https://drive.google.com/file/d/1aWo08Ldrz2KvBUi74tv_qzVM7Ec-5R0n/view?usp=sharing)
+- **Duración total:** 00:02:23
+- **Fecha de grabación:** 30/11/2026
+- **Plataforma:** Google Drive
+
 #### 4.2.3.7. Services Documentation Evidence for Sprint Review
 
 En el Sprint 3 los Web Services sumaron cuatro operaciones a su documentación **OpenAPI (Swagger)**: el resumen semanal generado por IA (`GET /api/v1/analytics/weekly-summary`, US18), la nube de palabras (`GET /api/v1/analytics/word-cloud`, US32) y la eliminación de adjuntos (`DELETE /api/v1/journal/media/{id}`, US15), agregadas en `65c102ded14b`, más la creación de etiquetas (`POST /api/v1/journal/tags`, US14), agregada en la revisión del 17/11/2026 (`484ede67194d`). La documentación se genera a partir de los controladores, por lo que cada endpoint nuevo apareció en Swagger al desplegarse en Railway. Los dos endpoints de analíticas incluyen además un comentario `<summary>` que Swagger muestra como descripción de la operación.
@@ -5839,6 +5891,56 @@ Las capturas se tomaron el 30/11/2026 en la documentación Swagger desplegada en
 | Operaciones nuevas frente al Sprint 2 | 4: `GET /api/v1/analytics/weekly-summary`, `GET /api/v1/analytics/word-cloud`, `POST /api/v1/journal/tags` y `DELETE /api/v1/journal/media/{id}`. |
 | Endpoints de las Tablas 110.9 y 110.10 | 10 de 10 presentes en la especificación desplegada. |
 | Códigos de respuesta declarados | `POST /api/v1/journal/tags` responde `201`, pero la especificación declara solo `200` (Figura 171.12). |
+
+#### 4.2.3.9. Team Collaboration Insights during Sprint
+
+Durante el Sprint 3 el equipo mantuvo el flujo GitFlow sobre la rama `develop` de los repositorios, con ramas `feature/*`, `fix/*` y `refactor/*` (sección 4.2.3.4); en `mindflow-report` las secciones del informe se integraron mediante Pull Requests. Los mensajes de commit siguen la convención Conventional Commits. Los datos provienen de los analíticos de colaboración de GitHub (*Insights → Contributors*) de la rama `develop`, que no cuentan los commits de merge. A diferencia de la Tabla 106, que contó los commits de cada Sprint, la Tabla 110.13 reproduce los acumulados que muestran las capturas en el período «Last 3 months» (semanas del 29/08/2026 al 28/11/2026), por lo que incluye los commits de los Sprints anteriores; los commits del Sprint 3 se listan en la Tabla 110.1.
+
+**Tabla 110.13. Team Collaboration Insights — Commits acumulados por integrante, según los analíticos de GitHub.**
+
+| Team Member | GitHub Username | Landing Page | Web Services | Mobile Application (Android Kotlin) | Mobile Application (Flutter) | Informe (`mindflow-report`) |
+|:---|:---|:---:|:---:|:---:|:---:|:---:|
+| Güere Calero, Fernando Julio | FerG17 | 4 | 23 | 29 | 36 | 68 |
+| Díaz De la Cruz, Sebastián Gabriel | tipaso07 | 1 | 6 | 8 | 1 | 37 |
+| Cabrera Sotelo, Camila Celeste | whcamm | 1 | — | 17 | — | 37 |
+| Limache Coronel, Imanol Fabrizio | ImaLi06 | 1 | — | 2 | — | 28 |
+| Jáuregui Cerna, Jean Franco | JFranco556 | — | — | — | 2 | 25 |
+
+La tabla incluye los commits de los repositorios de los productos y del repositorio del informe (`mindflow-report`, Figura 10.1), cuyo detalle se describe al final de esta sección. Los commits no recogen todo el aporte del equipo: el diseño, las entrevistas, la grabación de videos y la revisión del informe no siempre generan commits.
+
+##### Landing Page
+
+El repositorio [mindflow-landingPage](https://github.com/upc-pre-202620-1acc0238-4950-CogniTech/mindflow-landingPage) no registró commits nuevos durante el Sprint 3: el último commit sin merge de `develop` es del 16/10/2026 (`c4348a751408`). Por ello no se incluye una captura de este repositorio en esta sección; su captura acumulada figura en la sección inicial del informe (Figura 10.5).
+
+##### Web Services
+
+En el repositorio [mindflow-backend](https://github.com/upc-pre-202620-1acc0238-4950-CogniTech/mindflow-backend), Güere Calero incorporó el análisis de sentimiento con Gemini y los endpoints de resumen semanal, nube de palabras y eliminación de adjuntos (`65c102ded14b`, 27/11/2026), y corrigió el orden de las entradas de un mismo día (`3fc3ca3172f8`, 29/11/2026) (Figura 171.14). Los 6 commits de Díaz De la Cruz que muestra la captura corresponden a Sprints anteriores.
+
+<img src="assets/img/Insights/Insights_Backend_TB2.png" alt="Insights del repositorio mindflow-backend" width="800"/>
+
+*Figura 171.14. Team Collaboration Insights del repositorio `mindflow-backend`. La captura corresponde al período «Last 3 months» y también incluye los commits de los Sprints anteriores.*
+
+##### Mobile Application
+
+**Android Kotlin.** En el repositorio [mindflow-frontend](https://github.com/upc-pre-202620-1acc0238-4950-CogniTech/mindflow-frontend), Güere Calero reforzó la autenticación, la privacidad y los ajustes de la aplicación y retiró código sin uso (`772489737bd8`, 27/11/2026), y alineó el cliente OAuth de Google con el de la aplicación Flutter (`1537a79a776b`, 29/11/2026) (Figura 171.15). Los commits de Cabrera Sotelo, Díaz De la Cruz y Limache Coronel que muestra la captura corresponden a Sprints anteriores.
+
+<img src="assets/img/Insights/Insights_Android_TB2.png" alt="Insights del repositorio mindflow-frontend" width="800"/>
+
+*Figura 171.15. Team Collaboration Insights del repositorio `mindflow-frontend`. La captura corresponde al período «Last 3 months» y también incluye los commits de los Sprints anteriores.*
+
+**Flutter.** En el repositorio [mindflow-mobile-flutter](https://github.com/upc-pre-202620-1acc0238-4950-CogniTech/mindflow-mobile-flutter) la captura muestra a tres integrantes (Figura 171.16), pero en el Sprint 3 los commits son de Güere Calero:
+
+- Implementó las User Stories del Sprint: el acceso con Google (`04e8ca38e8a9`), y las etiquetas, el Diario sin conexión, el resumen semanal con IA, la nube de palabras y los recordatorios (`19a842504e19`), con la corrección de la zona horaria de los recordatorios (`1e3029b2840d`).
+- Realizó ajustes sobre la aplicación entregada: volver a pedir el PIN tras estar en segundo plano, recargar Hoy, Diario y Análisis al volver a su pestaña, y dejar solo las etiquetas en el detalle de la entrada (`d653849d9cd2`, `e174f0386e0b` y `ff96fdd56291`).
+- Los 2 commits de Jáuregui Cerna y el de Díaz De la Cruz corresponden al Sprint 2 (sección 4.2.2.9).
+
+<img src="assets/img/Insights/Insights_Flutter_TB2.png" alt="Insights del repositorio mindflow-mobile-flutter" width="800"/>
+
+*Figura 171.16. Team Collaboration Insights del repositorio `mindflow-mobile-flutter`. La captura corresponde al período «Last 3 months» y abarca todo el historial del repositorio, iniciado el 31/10/2026.*
+
+##### Informe
+
+En el repositorio [mindflow-report](https://github.com/upc-pre-202620-1acc0238-4950-CogniTech/mindflow-report) (Figura 10.1), el trabajo del Sprint 3 se distribuyó así: Güere Calero redactó la planificación del Sprint 3, las conclusiones y recomendaciones y las actualizaciones de la entrega (23/11/2026) y ajustó el informe tras la revisión de la entrega anterior (30/11/2026); Díaz De la Cruz subió el tablero del Sprint Backlog 3 y registró los líderes y colaboradores (28/11/2026); Cabrera Sotelo documentó la evidencia de desarrollo y la de pruebas, y redactó sus acciones de Student Outcome (30/11/2026); y Limache Coronel agregó la evidencia de ejecución y la documentación de los servicios (30/11/2026).
 
 
 ## 4.3. Validation Interviews
