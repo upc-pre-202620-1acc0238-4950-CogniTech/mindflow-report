@@ -517,6 +517,7 @@ Las capturas corresponden al período «Last 3 months» de GitHub (semanas del 2
       - [4.2.3.5. Testing Suite Evidence for Sprint Review](#4235-testing-suite-evidence-for-sprint-review)
       - [4.2.3.6. Execution Evidence for Sprint Review](#4236-execution-evidence-for-sprint-review)
       - [4.2.3.7. Services Documentation Evidence for Sprint Review](#4237-services-documentation-evidence-for-sprint-review)
+      - [4.2.3.8. Software Deployment Evidence for Sprint Review](#4238-software-deployment-evidence-for-sprint-review)
       - [4.2.3.9. Team Collaboration Insights during Sprint](#4239-team-collaboration-insights-during-sprint)
   - [4.3. Validation Interviews](#43-validation-interviews)
     - [4.3.1. Diseño de Entrevistas](#431-diseño-de-entrevistas)
@@ -5388,6 +5389,12 @@ El backend se desplegó en un nuevo servicio `mindflow-backend` de Railway, cone
 
 *Figura 167. Resumen de la última versión (1.0.0) de MindFlow Android en Firebase Analytics.*
 
+**3. Distribución a los testers.** La aplicación se distribuyó a los testers con Firebase App Distribution: el flujo `.github/workflows/firebase-distribute.yml` envió el APK de *release* de cada `push` a `develop` al grupo `equipo-curso`, y la consola de *App Distribution* registra cada versión con su número de compilación y el commit de origen en las notas (Figura 167.1).
+
+<img src="assets/img/deployment/07-1-firebase-app-distribution-sprint-2.png" alt="Versiones de MindFlow Android en Firebase App Distribution durante el Sprint 2" width="700"/>
+
+*Figura 167.1. Versiones de MindFlow Android distribuidas con Firebase App Distribution durante el Sprint 2.*
+
 #### 4.2.2.9. Team Collaboration Insights during Sprint
 
 Durante el Sprint 2 el equipo mantuvo el flujo GitFlow sobre la rama `develop` de los repositorios de los productos. En la implementación de la Mobile Application en Flutter, las funcionalidades principales se integraron mediante Pull Requests desde ramas `feature/*` (PR n.º 1 a 11); los ajustes posteriores a ese conjunto y los cambios de los demás repositorios se integraron en `develop` sin Pull Request. Los mensajes de commit siguen la convención Conventional Commits en `mindflow-frontend` y son descriptivos, en inglés, en `mindflow-mobile-flutter`. Los datos provienen de los analíticos de colaboración de GitHub (*Insights → Contributors*) y se verificaron con el historial de la rama `develop` de cada repositorio (`git log --no-merges`) entre el Sprint Planning 2 (12/10/2026) y el 12/11/2026 (UTC), por lo que este análisis incluye commits posteriores al corte del 10/11/2026 de la Tabla 93. No se contabilizan los commits de merge.
@@ -5899,6 +5906,79 @@ Las capturas se tomaron el 30/11/2026 en la documentación Swagger desplegada en
 | Operaciones nuevas frente al Sprint 2 | 4: `GET /api/v1/analytics/weekly-summary`, `GET /api/v1/analytics/word-cloud`, `POST /api/v1/journal/tags` y `DELETE /api/v1/journal/media/{id}`. |
 | Endpoints de las Tablas 110.9 y 110.10 | 10 de 10 presentes en la especificación desplegada. |
 | Códigos de respuesta declarados | `POST /api/v1/journal/tags` responde `201`, pero la especificación declara solo `200` (Figura 171.12). |
+
+#### 4.2.3.8. Software Deployment Evidence for Sprint Review
+
+En el Sprint 3 el equipo no creó nuevos servicios de despliegue: los Web Services siguen en el servicio `mindflow-backend` de **Railway** creado en el Sprint 2, la Landing Page sigue publicada en **GitHub Pages** y la Mobile Application se distribuye con **Firebase App Distribution** mediante el flujo de GitHub Actions descrito en la sección 4.2.3. Lo nuevo del Sprint es la versión final de cada producto desplegada sobre esa misma configuración y la distribución de la versión final de la aplicación Flutter a los testers.
+
+##### Web Services: Railway
+
+Cada cambio integrado en la rama `develop` de [mindflow-backend](https://github.com/upc-pre-202620-1acc0238-4950-CogniTech/mindflow-backend) generó un nuevo despliegue en Railway. Durante el Sprint se desplegaron el análisis de sentimiento con Gemini y los endpoints de resumen semanal y nube de palabras (`65c102ded14b`, 27/11/2026), la corrección del orden de las entradas (`3fc3ca3172f8`, 28/11/2026), el cambio de plan y la exportación de reportes solo para Premium (`fad591f`, 30/11/2026) y el ajuste de la caché (`f693b86`, 30/11/2026). El despliegue activo corresponde al merge del Pull Request #10 (`d5881b2`, `perf(cache): fail fast when Redis is slow or unreachable`) (Figura 171.18).
+
+<img src="assets/img/deployment/09-railway-despliegue-sprint-3.png" alt="Servicios de MindFlow en Railway con el despliegue activo del Sprint 3" width="700"/>
+
+*Figura 171.18. Servicios de MindFlow en Railway con el despliegue activo del backend al cierre del Sprint 3.*
+
+**URL de los Web Services (documentación Swagger):** [https://mindflow-backend-production-898f07da.up.railway.app/swagger/index.html](https://mindflow-backend-production-898f07da.up.railway.app/swagger/index.html). Es la misma URL del Sprint 2 y la que usa la aplicación Flutter como dirección base de la API (`lib/core/network/api_client.dart`). La especificación desplegada expone 52 rutas y 74 operaciones, como se verificó en la sección 4.2.3.7 (Tabla 110.12) (Figura 171.19).
+
+<img src="assets/img/deployment/10-swagger-sprint-3.png" alt="Documentación Swagger de los Web Services desplegados en Railway" width="700"/>
+
+*Figura 171.19. Documentación Swagger de los Web Services desplegados en Railway al cierre del Sprint 3.*
+
+##### Mobile Application: Firebase App Distribution
+
+**1. Compilación y envío automático.** Cada `push` a la rama `develop` de [mindflow-mobile-flutter](https://github.com/upc-pre-202620-1acc0238-4950-CogniTech/mindflow-mobile-flutter) ejecuta el flujo `.github/workflows/firebase-distribute.yml` (*Build and distribute APK*), que compila el APK de *release* firmado y lo envía al grupo de testers `equipo-curso`. Los merges que solo agregan pruebas o documentación llevan `[skip ci]` en el mensaje y no generan una versión. La versión final del Sprint corresponde al merge del Pull Request #15 (`8f84192`, 30/11/2026), que integró los ajustes por los comentarios de los testers (Figura 171.20).
+
+<img src="assets/img/deployment/11-github-actions-firebase-distribute.png" alt="Ejecución exitosa del flujo Build and distribute APK en GitHub Actions" width="700"/>
+
+*Figura 171.20. Ejecución del flujo `Build and distribute APK` en GitHub Actions para la versión final del Sprint 3.*
+
+**2. Versión final distribuida.** En la consola de Firebase, la sección *App Distribution* del proyecto **Mindflow** lista las versiones recibidas desde GitHub Actions. La versión final es la **1.0.0 (compilación [COMPLETAR])**, con el commit `8f84192` en sus notas de versión (Figura 171.21). La versión de la aplicación (`1.0.0` en `pubspec.yaml`) no cambió entre Sprints; lo que distingue a cada versión distribuida es el número de compilación, que el flujo toma del número de ejecución de GitHub Actions.
+
+<img src="assets/img/deployment/12-firebase-app-distribution-releases.png" alt="Versiones de MindFlow Android en Firebase App Distribution" width="700"/>
+
+*Figura 171.21. Versiones de MindFlow Android en Firebase App Distribution, con la versión final del Sprint 3.*
+
+**3. Testers invitados.** La versión se distribuye al grupo `equipo-curso`, que reúne a los [COMPLETAR: número] testers invitados (Figura 171.22). Cada tester recibe un correo con la invitación y descarga la aplicación desde la aplicación *App Tester* de Firebase o desde el enlace del correo.
+
+<img src="assets/img/deployment/13-firebase-app-distribution-testers.png" alt="Grupo de testers equipo-curso en Firebase App Distribution" width="700"/>
+
+*Figura 171.22. Grupo de testers `equipo-curso` en Firebase App Distribution.*
+
+**4. Versión instalada en los dispositivos de prueba.** La versión final se instaló desde Firebase App Distribution en los dispositivos de prueba del equipo, conectada a los Web Services desplegados en Railway (Figura 171.23). Es la versión usada en la evidencia de ejecución de la sección 4.2.3.6.
+
+<img src="assets/img/deployment/14-app-instalada-dispositivo.jpeg" alt="MindFlow instalada desde Firebase App Distribution en un dispositivo de prueba" width="400"/>
+
+*Figura 171.23. MindFlow 1.0.0 instalada desde Firebase App Distribution en un dispositivo de prueba.*
+
+##### Landing Page: GitHub Pages
+
+La Landing Page no tuvo cambios durante el Sprint 3: el último commit sin merge de `develop` en [mindflow-landingPage](https://github.com/upc-pre-202620-1acc0238-4950-CogniTech/mindflow-landingPage) es del 16/10/2026 (`c4348a751408`), por lo que sigue publicada la versión descrita en la sección 4.1.4 (Figura 138). URL pública: [https://upc-pre-202620-1acc0238-4950-cognitech.github.io/mindflow-landingPage/](https://upc-pre-202620-1acc0238-4950-cognitech.github.io/mindflow-landingPage/).
+
+##### Resumen del despliegue y cambios de configuración
+
+La Tabla 110.14 resume el estado de despliegue de cada producto al cierre del Sprint 3.
+
+**Tabla 110.14. Software Deployment Evidence for Sprint Review — Despliegue por producto al cierre del Sprint 3.**
+
+| Producto | Plataforma | Versión desplegada | URL o estado |
+|---|---|---|---|
+| Web Services | Railway | `develop`, commit `d5881b2` (30/11/2026) | https://mindflow-backend-production-898f07da.up.railway.app/swagger/index.html |
+| Mobile Application (Flutter) | GitHub Actions + Firebase App Distribution | 1.0.0 (compilación [COMPLETAR]), commit `8f84192` (30/11/2026) | Distribuida al grupo de testers `equipo-curso` |
+| Landing Page | GitHub Pages | `main`, sin cambios en el Sprint 3 | https://upc-pre-202620-1acc0238-4950-cognitech.github.io/mindflow-landingPage/ |
+
+Los cambios del Sprint 3 que afectan la configuración de despliegue descrita en la sección 4.1.4 se listan en la Tabla 110.15. Ninguno cambia la plataforma, la rama de origen ni el flujo de despliegue de los productos.
+
+**Tabla 110.15. Software Deployment Evidence for Sprint Review — Cambios de configuración de despliegue en el Sprint 3.**
+
+| Producto | Cambio | Commit |
+|---|---|---|
+| Web Services | La sesión (JWT) dura 7 días: `TokenSettings:ExpirationMinutes` pasa de 60 a 10080 en `appsettings.json`. | `484ede6` |
+| Web Services | Las llamadas a Gemini tienen un tiempo máximo de 25 s, por debajo del tiempo de lectura de 90 s de la aplicación Android. | `484ede6` |
+| Web Services | La caché Redis usa tiempos de espera de 1,5 s y falla de inmediato si Redis no responde; un fallo de caché se resuelve leyendo de la base de datos. | `f693b86` |
+| Mobile Application (Flutter) | El APK se compila contra la API 37 de Android, con *core library desugaring*, y declara los permisos `POST_NOTIFICATIONS` y `RECEIVE_BOOT_COMPLETED` para los recordatorios locales. | `19a8425` |
+| Mobile Application (Flutter) | El flujo `firebase-distribute.yml` no cambió desde el Sprint 2 (último cambio: `8154e85`, 05/11/2026). | — |
+| Landing Page | Sin cambios. | — |
 
 #### 4.2.3.9. Team Collaboration Insights during Sprint
 
