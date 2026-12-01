@@ -48,7 +48,7 @@ Proyecto
 
 **Periodo 202620**
 
-**Noviembre 2026**
+**Diciembre 2026**
 
 </div>
 
@@ -167,33 +167,6 @@ Proyecto
       Videos en versión final
     </td>
   </tr>
-
-  <!-- 
-  <tr>
-    <td><b>Primera Entrega (TB1)</b></td>
-    <td>[Fecha]</td>
-    <td>[Autor(es)]</td>
-    <td>[Avance]</td>
-  </tr>
-  <tr>
-    <td><b>Segunda Entrega (TP)</b></td>
-    <td>[Fecha]</td>
-    <td>[Autor(es)]</td>
-    <td>[Avance]</td>
-  </tr>
-  <tr>
-    <td><b>Tercera Entrega (TB2)</b></td>
-    <td>[Fecha]</td>
-    <td>[Autor(es)]</td>
-    <td>[Avance]</td>
-  </tr>
-  <tr>
-    <td><b>Cuarta Entrega (TF)</b></td>
-    <td>[Fecha]</td>
-    <td>[Autor(es)]</td>
-    <td>[Avance]</td>
-  </tr>
-  -->
 </table>
 
 
