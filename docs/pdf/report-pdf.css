@@ -122,6 +122,20 @@ pre.mermaid,
   height: auto;
 }
 
+/* Títulos de tabla y de figura: no quedan separados de su tabla o de su imagen.
+   El título de una tabla va justo encima de ella; el de una figura, justo debajo de la imagen. */
+p:has(+ table),
+p:has(+ div + table) {
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+p:has(> img):has(+ p > em:only-child),
+p:has(> img):has(+ p > strong:only-child) {
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
 /* Títulos: que no queden solos al final de una página */
 h1,
 h2,

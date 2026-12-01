@@ -35,4 +35,5 @@ El PDF generado (`README.pdf`) no se versiona.
 - Quita las líneas de todas las tablas y las ordena con espaciado, cabecera con fondo y filas alternas.
 - Evita que una tabla o una imagen se salga de la hoja A4 y que una fila se parta entre dos páginas.
 - Evita partir identificadores (US01, T01, usuarios de GitHub, estados) y hashes de commit.
+- Mantiene cada título de tabla junto a su tabla y cada título de figura junto a su imagen (requiere un Chromium reciente).
 - La portada usa una tabla HTML propia, sin bordes.
