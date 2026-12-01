@@ -32,10 +32,16 @@ td {
   padding: 4px 7px;
   vertical-align: top;
   text-align: left;
-  /* Las palabras solo se parten si no caben en la hoja; así un identificador no se divide
-     por el simple hecho de que la columna sea angosta. */
-  overflow-wrap: break-word;
+  /* El texto normal no se parte dentro de una palabra: cada columna conserva al menos su palabra
+     más larga. Solo el código (identificadores largos) se parte, ver más abajo. */
+  overflow-wrap: normal;
   word-break: normal;
+}
+
+/* La primera columna (clase, endpoint, US) nunca queda más angosta que ~17 caracteres */
+th:first-child,
+td:first-child {
+  min-width: 17ch;
 }
 
 th {
@@ -70,7 +76,7 @@ th code,
 p code,
 li code {
   white-space: normal;
-  overflow-wrap: break-word;
+  overflow-wrap: anywhere;
   word-break: normal;
   font-size: 0.95em;
 }
