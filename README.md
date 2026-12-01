@@ -143,7 +143,7 @@ Proyecto
 
   <tr>
     <td><b>Cuarta Entrega (TB2)</b></td>
-    <td>29/11/2026</td>
+    <td>01/12/2026</td>
     <td>
       Cabrera Sotelo, Camila Celeste <br>
       <br>
