@@ -5939,7 +5939,7 @@ Cada cambio integrado en la rama `develop` de [mindflow-backend](https://github.
 
 *Figura 171.20. Ejecución del flujo `Build and distribute APK` en GitHub Actions para la versión final del Sprint 3.*
 
-**2. Versión final distribuida.** En la consola de Firebase, la sección *App Distribution* del proyecto **Mindflow** lista las versiones recibidas desde GitHub Actions. La versión final es la **1.0.0 (compilación [COMPLETAR])**, con el commit `8f84192` en sus notas de versión (Figura 171.21). La versión de la aplicación (`1.0.0` en `pubspec.yaml`) no cambió entre Sprints; lo que distingue a cada versión distribuida es el número de compilación, que el flujo toma del número de ejecución de GitHub Actions.
+**2. Versión final distribuida.** En la consola de Firebase, la sección *App Distribution* del proyecto **Mindflow** lista las versiones recibidas desde GitHub Actions. La versión final es la **1.0.0 (compilación 16)**, con el commit `8f84192` en sus notas de versión (Figura 171.21). La versión de la aplicación (`1.0.0` en `pubspec.yaml`) no cambió entre Sprints; lo que distingue a cada versión distribuida es el número de compilación, que el flujo toma del número de ejecución de GitHub Actions.
 
 <img src="assets/img/deployment/12-firebase-app-distribution-releases.png" alt="Versiones de MindFlow Android en Firebase App Distribution" width="700"/>
 
@@ -5970,7 +5970,7 @@ La Tabla 110.14 resume el estado de despliegue de cada producto al cierre del Sp
 | Producto | Plataforma | Versión desplegada | URL o estado |
 |---|---|---|---|
 | Web Services | Railway | `develop`, commit `d5881b2` (30/11/2026) | https://mindflow-backend-production-898f07da.up.railway.app/swagger/index.html |
-| Mobile Application (Flutter) | GitHub Actions + Firebase App Distribution | 1.0.0 (compilación [COMPLETAR]), commit `8f84192` (30/11/2026) | Distribuida al grupo de testers `equipo-curso` |
+| Mobile Application (Flutter) | GitHub Actions + Firebase App Distribution | 1.0.0 (compilación 16), commit `8f84192` (30/11/2026) | Distribuida al grupo de testers `equipo-curso` |
 | Landing Page | GitHub Pages | `main`, sin cambios en el Sprint 3 | https://upc-pre-202620-1acc0238-4950-cognitech.github.io/mindflow-landingPage/ |
 
 Los cambios del Sprint 3 que afectan la configuración de despliegue descrita en la sección 4.1.4 se listan en la Tabla 110.15. Ninguno cambia la plataforma, la rama de origen ni el flujo de despliegue de los productos.
