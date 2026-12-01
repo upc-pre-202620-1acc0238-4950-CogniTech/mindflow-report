@@ -311,7 +311,7 @@ Para la cuarta entrega, el trabajo colaborativo se registró en los cinco reposi
 - Mobile Application (Flutter): [`mindflow-mobile-flutter`](https://github.com/upc-pre-202620-1acc0238-4950-CogniTech/mindflow-mobile-flutter)
 - Landing Page: [`mindflow-landingPage`](https://github.com/upc-pre-202620-1acc0238-4950-CogniTech/mindflow-landingPage), desplegado en [GitHub Pages](https://upc-pre-202620-1acc0238-4950-cognitech.github.io/mindflow-landingPage/)
 
-El trabajo de esta entrega incluyó la planificación del Sprint 3 (Sprint Planning, matriz de líderes y colaboradores y Sprint Backlog), la implementación en la aplicación oficial en Flutter de las User Stories que faltaban del Product Backlog (acceso con Google, Diario sin conexión, etiquetas, resumen semanal con IA, nube de palabras y recordatorios), la ampliación de los Web Services con los endpoints del análisis con IA, la ejecución y documentación de las pruebas automatizadas, la distribución de la versión final con Firebase App Distribution, la documentación de la evidencia del Sprint 3 en el informe y el video de navegación de la versión final (Figuras 10.1 a 10.5). La Landing Page no tuvo commits nuevos en esta entrega; su captura se incluye para completar el registro de los cinco repositorios.
+El trabajo de esta entrega incluyó la planificación del Sprint 3 (Sprint Planning, matriz de líderes y colaboradores y Sprint Backlog), la implementación en la aplicación oficial en Flutter de las User Stories que faltaban del Product Backlog (acceso con Google, Diario sin conexión, etiquetas, resumen semanal con IA, nube de palabras y recordatorios), la ampliación de los Web Services con los endpoints del análisis con IA, la ejecución y documentación de las pruebas automatizadas, la distribución de la versión final con Firebase App Distribution, la documentación de la evidencia del Sprint 3 en el informe y el video de navegación de la versión final (Figuras 11 a 15). La Landing Page no tuvo commits nuevos en esta entrega; su captura se incluye para completar el registro de los cinco repositorios.
 
 Las capturas corresponden al período «Last 3 months» de GitHub (semanas del 29/08/2026 al 28/11/2026, sin contar los commits de merge), por lo que incluyen también los commits de las entregas anteriores.
 
@@ -319,23 +319,23 @@ Las capturas corresponden al período «Last 3 months» de GitHub (semanas del 2
 
 <img src="assets/img/Insights/Insights_Report_TB2.png" width="500"/>
 
-*Figura 10.1. Historial de colaboración del repositorio `mindflow-report` durante la cuarta entrega (TB2).*
+*Figura 11. Historial de colaboración del repositorio `mindflow-report` durante la cuarta entrega (TB2).*
 
 <img src="assets/img/Insights/Insights_Backend_TB2.png" width="500"/>
 
-*Figura 10.2. Historial de colaboración del repositorio `mindflow-backend` durante la cuarta entrega (TB2).*
+*Figura 12. Historial de colaboración del repositorio `mindflow-backend` durante la cuarta entrega (TB2).*
 
 <img src="assets/img/Insights/Insights_Android_TB2.png" width="500"/>
 
-*Figura 10.3. Historial de colaboración del repositorio `mindflow-frontend` durante la cuarta entrega (TB2).*
+*Figura 13. Historial de colaboración del repositorio `mindflow-frontend` durante la cuarta entrega (TB2).*
 
 <img src="assets/img/Insights/Insights_Flutter_TB2.png" width="500"/>
 
-*Figura 10.4. Historial de colaboración del repositorio `mindflow-mobile-flutter` durante la cuarta entrega (TB2).*
+*Figura 14. Historial de colaboración del repositorio `mindflow-mobile-flutter` durante la cuarta entrega (TB2).*
 
 <img src="assets/img/Insights/Insights_Landing_TB2.png" width="500"/>
 
-*Figura 10.5. Historial de colaboración del repositorio `mindflow-landingPage` durante la cuarta entrega (TB2).*
+*Figura 15. Historial de colaboración del repositorio `mindflow-landingPage` durante la cuarta entrega (TB2).*
 
 </div>
 
@@ -981,11 +981,11 @@ Las métricas de las tres hipótesis son resultados esperados: ninguna se ha com
 
 El Lean UX Canvas resume en una sola vista el proceso Lean UX de MindFlow. Integra el problema de negocio y los problem statements (1.2.2.1), los resultados de negocio y de usuario del Assumptions Worksheet (1.2.2.2), los segmentos objetivo (1.3) y las hipótesis planteadas (1.2.2.3). Las ocho cajas siguen el orden propuesto por Jeff Gothelf: primero se define el problema, los resultados esperados y los usuarios, luego las soluciones y las hipótesis que las conectan, y finalmente lo más importante que el equipo necesita aprender y el experimento mínimo para lograrlo.
 
-*(Ver Figura 11.)*
+*(Ver Figura 16.)*
 
 <img src="assets/img/lean_ux/lean_ux_canvas.png" alt="Lean UX Canvas de MindFlow" width="900"/>
 
-*Figura 11. Lean UX Canvas de MindFlow.*
+*Figura 16. Lean UX Canvas de MindFlow.*
 
 ## 1.3. Segmentos objetivo
 
@@ -1524,18 +1524,18 @@ El proceso de needfinding evidencia que los usuarios no solo buscan registrar su
 
 ### 2.3.1. User Personas
 #### Segmento Estudiantes Universitarios:
-*(Ver Figura 12.)*
+*(Ver Figura 17.)*
 
   <img src="assets/img/lean_ux/User Persona1.png" alt="User Persona del segmento Estudiantes Universitarios" width="800">
 
-*Figura 12. User Personas — Segmento Estudiantes Universitarios.*
+*Figura 17. User Personas — Segmento Estudiantes Universitarios.*
   
 #### Segmento Profesionales jóvenes:
-*(Ver Figura 13.)*
+*(Ver Figura 18.)*
 
   <img src="assets/img/lean_ux/User Persona2.png" alt="User Persona del segmento Profesionales jóvenes" width="800">
 
-*Figura 13. User Personas — Segmento Profesionales jóvenes.*
+*Figura 18. User Personas — Segmento Profesionales jóvenes.*
 
 ### 2.3.2. User Task Matrix
 
@@ -1606,18 +1606,18 @@ Esto confirma que el problema ocurre en **micro-momentos diarios**, no como even
 ### 2.3.3. User Journey Mapping
 
 #### Segmento Estudiantes Universitarios:
-*(Ver Figura 14.)*
+*(Ver Figura 19.)*
 
   <img src="assets/img/lean_ux/User Journey Mapping1.png" alt="User Journey Mapping del segmento Estudiantes Universitarios" width="800">
 
-*Figura 14. User Journey Mapping — Segmento Estudiantes Universitarios.*
+*Figura 19. User Journey Mapping — Segmento Estudiantes Universitarios.*
   
 #### Segmento Profesionales jóvenes:
-*(Ver Figura 15.)*
+*(Ver Figura 20.)*
 
   <img src="assets/img/lean_ux/User Journey Mapping2.png" alt="User Journey Mapping del segmento Profesionales jóvenes" width="800">
 
-*Figura 15. User Journey Mapping — Segmento Profesionales jóvenes.*
+*Figura 20. User Journey Mapping — Segmento Profesionales jóvenes.*
 
 ### 2.3.4. Empathy Mapping
 
@@ -1625,11 +1625,11 @@ Esto confirma que el problema ocurre en **micro-momentos diarios**, no como even
 
 <div align="center">
 
-*(Ver Figura 16.)*
+*(Ver Figura 21.)*
 
 ![Empathy Mapping - Estudiantes Universitarios](assets/img/lean_ux/Empathy%20map1.png)
 
-*Figura 16. Empathy Mapping del segmento de estudiantes universitarios.*
+*Figura 21. Empathy Mapping del segmento de estudiantes universitarios.*
 
 </div>
 
@@ -1637,11 +1637,11 @@ Esto confirma que el problema ocurre en **micro-momentos diarios**, no como even
 
 <div align="center">
 
-*(Ver Figura 17.)*
+*(Ver Figura 22.)*
 
 ![Empathy Mapping - Profesionales Jóvenes](assets/img/lean_ux/Empathy%20map2.png)
 
-*Figura 17. Empathy Mapping del segmento de profesionales jóvenes.*
+*Figura 22. Empathy Mapping del segmento de profesionales jóvenes.*
 
 </div>
 
@@ -1651,34 +1651,34 @@ El equipo realizó una sesión colaborativa de Big Picture EventStorming (aproxi
 
 **Paso 1 — Generación de Domain Events**
 
-Cada integrante del equipo escribió de forma independiente los eventos de dominio que identificó en el negocio de MindFlow, en tiempo pasado, sin discutir todavía orden ni relaciones. Este brainstorming sin orden reveló 19 eventos que abarcan todo el producto, desde la creación de la cuenta hasta la cancelación de la suscripción (Figura 18).
+Cada integrante del equipo escribió de forma independiente los eventos de dominio que identificó en el negocio de MindFlow, en tiempo pasado, sin discutir todavía orden ni relaciones. Este brainstorming sin orden reveló 19 eventos que abarcan todo el producto, desde la creación de la cuenta hasta la cancelación de la suscripción (Figura 23).
 
 <div align="center">
 
 ![Big Picture EventStorming - Paso 1: Generación de Domain Events](assets/img/event_storming/BigPicture_Step1.png)
-*Figura 18. Domain Events generados de forma independiente por el equipo.*
+*Figura 23. Domain Events generados de forma independiente por el equipo.*
 
 </div>
 
 **Paso 2 — Ordenamiento cronológico de los Domain Events**
 
-Luego, el equipo organizó esos mismos eventos a lo largo de una sola línea de tiempo, desde el inicio de la relación del usuario con MindFlow (registro) pasando por el uso continuo (diario, hábitos, reportes) hasta eventos comerciales y de soporte (suscripción, tickets) (Figura 19).
+Luego, el equipo organizó esos mismos eventos a lo largo de una sola línea de tiempo, desde el inicio de la relación del usuario con MindFlow (registro) pasando por el uso continuo (diario, hábitos, reportes) hasta eventos comerciales y de soporte (suscripción, tickets) (Figura 24).
 
 <div align="center">
 
 ![Big Picture EventStorming - Paso 2: Ordenamiento cronológico](assets/img/event_storming/BigPicture_Step2.png)
-*Figura 19. Domain Events ordenados cronológicamente en el timeline de negocio.*
+*Figura 24. Domain Events ordenados cronológicamente en el timeline de negocio.*
 
 </div>
 
 **Paso 3 — Agregar Actors y External Systems**
 
-Finalmente, el equipo identificó quién dispara cada evento y qué sistemas externos reales están involucrados en el negocio: el **User** impulsa la mayoría de los eventos directamente, mientras que el **AI Engine**, el **Notification Service** y el **Payment Gateway** aparecen como los sistemas externos de los que ya depende el negocio de MindFlow (Figura 20).
+Finalmente, el equipo identificó quién dispara cada evento y qué sistemas externos reales están involucrados en el negocio: el **User** impulsa la mayoría de los eventos directamente, mientras que el **AI Engine**, el **Notification Service** y el **Payment Gateway** aparecen como los sistemas externos de los que ya depende el negocio de MindFlow (Figura 25).
 
 <div align="center">
 
 ![Big Picture EventStorming - Paso 3: Actors y External Systems](assets/img/event_storming/BigPicture_Step3.png)
-*Figura 20. Actors y External Systems agregados al timeline de eventos.*
+*Figura 25. Actors y External Systems agregados al timeline de eventos.*
 
 </div>
 
@@ -1785,11 +1785,11 @@ El detalle de cada User Story, con su criterio de aceptación, prioridad y Epic 
 
 <div align="center">
 
-*(Ver Figura 21.)*
+*(Ver Figura 26.)*
 
 ![Impact Mapping - MindFlow](assets/img/lean_ux/Impact_mapping.png)
 
-*Figura 21. Impact Mapping de MindFlow.*
+*Figura 26. Impact Mapping de MindFlow.*
 
 </div>
 
@@ -1859,9 +1859,9 @@ La columna **Priority** representa la importancia relativa de cada elemento dent
 | 50 | US27 | Alerta de hidratación | Como usuario, quiero recibir recordatorios para beber agua, para mantener hábitos saludables durante mi rutina diaria. | Low | 2 |
 | 51 | US36 | Exportación en CSV | Como usuario Premium, quiero exportar mi información en formato CSV, para analizar los datos mediante herramientas externas. | Low | 3 |
 
-**Regla de planes vigente.** MindFlow ofrece dos planes. Toda cuenta nueva se crea en **Premium** y el usuario puede pasar a **Freemium** en cualquier momento desde la pantalla Planes, con un aviso de confirmación. Para volver a Premium debe completar el pago con Stripe. La diferencia entre planes se aplica en el servidor (Tabla 14.1).
+**Regla de planes vigente.** MindFlow ofrece dos planes. Toda cuenta nueva se crea en **Premium** y el usuario puede pasar a **Freemium** en cualquier momento desde la pantalla Planes, con un aviso de confirmación. Para volver a Premium debe completar el pago con Stripe. La diferencia entre planes se aplica en el servidor (Tabla 15).
 
-**Tabla 14.1. Requirements Specification — Funcionalidades por plan.**
+**Tabla 15. Requirements Specification — Funcionalidades por plan.**
 
 | Funcionalidad | User Stories | Freemium | Premium |
 |---|---|---|---|
@@ -1886,63 +1886,63 @@ Partiendo del Big Picture explorado en la sección 2.3.5, el equipo realizó una
 
 **Paso 1 — Events**
 
-El equipo retomó la lista de eventos del Big Picture y la amplió con eventos más granulares por cada área funcional, llegando a 25 eventos de dominio en total —expresados todavía en puro lenguaje de negocio, en tiempo pasado (Figura 22).
+El equipo retomó la lista de eventos del Big Picture y la amplió con eventos más granulares por cada área funcional, llegando a 25 eventos de dominio en total —expresados todavía en puro lenguaje de negocio, en tiempo pasado (Figura 27).
 
 <div align="center">
 
 ![EventStorming - Paso 1: Events](assets/img/event_storming/EventStorming_Step1.png)
-*Figura 22. Domain Events ampliados con mayor nivel de detalle por área funcional.*
+*Figura 27. Domain Events ampliados con mayor nivel de detalle por área funcional.*
 
 </div>
 
 **Paso 2 — Commands & Policies**
 
-Para cada evento, el equipo identificó qué lo dispara. La mayoría de los eventos son resultado directo de un **Command** —una acción deliberada realizada por un actor (ej. *Write journal entry* → *Journal entry created*). Sin embargo, 7 de los 25 eventos son reacciones automáticas a un evento anterior, en vez de un comando deliberado, y se modelaron como **Policies** ("Cada vez que... entonces..."): *Insight generated*, *Reminder sent*, *Streak achieved*, *Wellness exercise suggested*, *Risk pattern detected*, *Wellness alert sent*, y *Subscription activated*. Tratar estos casos como policies en vez de inventar comandos artificiales mantiene el modelo fiel a cómo realmente se comporta la automatización de MindFlow (Figura 23).
+Para cada evento, el equipo identificó qué lo dispara. La mayoría de los eventos son resultado directo de un **Command** —una acción deliberada realizada por un actor (ej. *Write journal entry* → *Journal entry created*). Sin embargo, 7 de los 25 eventos son reacciones automáticas a un evento anterior, en vez de un comando deliberado, y se modelaron como **Policies** ("Cada vez que... entonces..."): *Insight generated*, *Reminder sent*, *Streak achieved*, *Wellness exercise suggested*, *Risk pattern detected*, *Wellness alert sent*, y *Subscription activated*. Tratar estos casos como policies en vez de inventar comandos artificiales mantiene el modelo fiel a cómo realmente se comporta la automatización de MindFlow (Figura 28).
 
 <div align="center">
 
 ![EventStorming - Paso 2: Commands y Policies](assets/img/event_storming/EventStorming_Step2.png)
-*Figura 23. Commands y Policies identificados para cada Domain Event.*
+*Figura 28. Commands y Policies identificados para cada Domain Event.*
 
 </div>
 
 **Paso 3 — Actors / Agents**
 
-El equipo identificó luego quién —o qué— emite cada comando o ejecuta cada policy: el **User** para la mayoría de las acciones directas, el **AI Engine** para la generación de insights, evaluación de riesgo y sugerencias de bienestar, el **System** para policies programadas o basadas en umbrales, el **Payment Gateway** para la confirmación de pagos, y un **Support Agent** para la resolución de tickets. Este paso comenzó a revelar costuras naturales en el dominio —grupos de eventos consistentemente impulsados por el mismo tipo de actor y que operan sobre los mismos datos subyacentes (Figura 24).
+El equipo identificó luego quién —o qué— emite cada comando o ejecuta cada policy: el **User** para la mayoría de las acciones directas, el **AI Engine** para la generación de insights, evaluación de riesgo y sugerencias de bienestar, el **System** para policies programadas o basadas en umbrales, el **Payment Gateway** para la confirmación de pagos, y un **Support Agent** para la resolución de tickets. Este paso comenzó a revelar costuras naturales en el dominio —grupos de eventos consistentemente impulsados por el mismo tipo de actor y que operan sobre los mismos datos subyacentes (Figura 29).
 
 <div align="center">
 
 ![EventStorming - Paso 3: Actors y Agents](assets/img/event_storming/EventStorming_Step3.png)
-*Figura 24. Actors y Agents identificados para cada Command y Policy.*
+*Figura 29. Actors y Agents identificados para cada Command y Policy.*
 
 </div>
 
 **Paso 4 — Agrupación en Bounded Contexts**
 
-Finalmente, el equipo reagrupó físicamente las mismas notas —ya no siguiendo la línea de tiempo, sino agrupando eventos, commands, policies y actors que comparten fuerte cohesión y un lenguaje de negocio común. Esto produjo 8 clústeres candidatos: **IAM**, **Journal**, **AI Assistant**, **Habits & Wellness**, **Notifications**, **Analytics & Reporting**, **Subscriptions**, y **Support**. Varias policies cruzan visiblemente entre clústeres (por ejemplo, la policy detrás de *Insight generated* depende de un evento que vive dentro de *Journal*, pero la reacción en sí pertenece a *AI Assistant*) —una señal temprana de las relaciones entre contextos que se formalizarán después en la sección 2.5.2 Context Mapping (Figura 25).
+Finalmente, el equipo reagrupó físicamente las mismas notas —ya no siguiendo la línea de tiempo, sino agrupando eventos, commands, policies y actors que comparten fuerte cohesión y un lenguaje de negocio común. Esto produjo 8 clústeres candidatos: **IAM**, **Journal**, **AI Assistant**, **Habits & Wellness**, **Notifications**, **Analytics & Reporting**, **Subscriptions**, y **Support**. Varias policies cruzan visiblemente entre clústeres (por ejemplo, la policy detrás de *Insight generated* depende de un evento que vive dentro de *Journal*, pero la reacción en sí pertenece a *AI Assistant*) —una señal temprana de las relaciones entre contextos que se formalizarán después en la sección 2.5.2 Context Mapping (Figura 30).
 
 <div align="center">
 
 ![EventStorming - Paso 4: Agrupación en Bounded Contexts](assets/img/event_storming/EventStorming_Step4.png)
-*Figura 25. Reagrupación final de eventos, commands, policies y actors en los 8 Bounded Contexts candidatos.*
+*Figura 30. Reagrupación final de eventos, commands, policies y actors en los 8 Bounded Contexts candidatos.*
 
 </div>
 
 #### 2.5.1.1. Candidate Context Discovery
 
-Partiendo de la sesión de EventStorming documentada en 2.5.1, el equipo realizó una sesión dedicada de Candidate Context Discovery (aproximadamente 1.5 horas, usando Miro) para formalizar los límites naturales dentro del dominio de MindFlow, comparando el estado del tablero antes del reagrupamiento (Paso 3) contra el estado después del reagrupamiento (Paso 4) (Figura 26).
+Partiendo de la sesión de EventStorming documentada en 2.5.1, el equipo realizó una sesión dedicada de Candidate Context Discovery (aproximadamente 1.5 horas, usando Miro) para formalizar los límites naturales dentro del dominio de MindFlow, comparando el estado del tablero antes del reagrupamiento (Paso 3) contra el estado después del reagrupamiento (Paso 4) (Figura 31).
 
 <div align="center">
 
 ![Candidate Context Discovery - Tablero antes del reagrupamiento](assets/img/event_storming/EventStorming_Step3.png)
-*Figura 26. Estado del tablero antes del reagrupamiento (Actors/Agents identificados, aún sobre la línea de tiempo).*
+*Figura 31. Estado del tablero antes del reagrupamiento (Actors/Agents identificados, aún sobre la línea de tiempo).*
 
 ![Candidate Context Discovery - Tablero después del reagrupamiento](assets/img/event_storming/EventStorming_Step4.png)
-*Figura 27. Estado del tablero después del reagrupamiento en los 8 Bounded Contexts candidatos.*
+*Figura 32. Estado del tablero después del reagrupamiento en los 8 Bounded Contexts candidatos.*
 
 </div>
 
-La técnica principal aplicada fue **look-for-pivotal-events**: el equipo recorrió la línea de tiempo producida en el Paso 3 y marcó cada evento que representara un cambio significativo de responsabilidad o capacidad de negocio —un punto donde "empieza a pasar algo distinto." Estos eventos pivote se convirtieron en las costuras a lo largo de las cuales se reagrupó el tablero en el Paso 4 (Figura 27).
+La técnica principal aplicada fue **look-for-pivotal-events**: el equipo recorrió la línea de tiempo producida en el Paso 3 y marcó cada evento que representara un cambio significativo de responsabilidad o capacidad de negocio —un punto donde "empieza a pasar algo distinto." Estos eventos pivote se convirtieron en las costuras a lo largo de las cuales se reagrupó el tablero en el Paso 4 (Figura 32).
 
 Se identificaron los siguientes eventos pivote como marcadores de límite:
 
@@ -1955,9 +1955,9 @@ Se identificaron los siguientes eventos pivote como marcadores de límite:
 - **Support ticket created** → marca el cambio hacia una relación de servicio al cliente, con su propio ciclo de vida (abierto → resuelto) desacoplado del resto del producto. Esto ancla **Support**.
 - **Reminder sent / Wellness alert sent** → estos dos eventos no pertenecen a un único contexto upstream; son disparados por policies que se originan en lugares distintos (un horario, un patrón de riesgo) pero comparten la misma responsabilidad —llegar al usuario fuera de la app. Esto ancla **Notifications** como contexto de soporte transversal.
 
-Complementando esto con un pase rápido de **start-with-value** se confirmó que Journal y Habits & Wellness son los contextos que entregan más directamente la propuesta de valor central de MindFlow (autoconciencia emocional y cambio de comportamiento), mientras que IAM, Notifications, Subscriptions y Support se identificaron consistentemente como contextos de soporte/genéricos (Tabla 15).
+Complementando esto con un pase rápido de **start-with-value** se confirmó que Journal y Habits & Wellness son los contextos que entregan más directamente la propuesta de valor central de MindFlow (autoconciencia emocional y cambio de comportamiento), mientras que IAM, Notifications, Subscriptions y Support se identificaron consistentemente como contextos de soporte/genéricos (Tabla 16).
 
-**Tabla 15. Candidate Bounded Contexts.**
+**Tabla 16. Candidate Bounded Contexts.**
 
 | # | Bounded Context | Evento(s) pivote | Capacidad core |
 |---|---|---|---|
@@ -1989,7 +1989,7 @@ A partir de los eventos y límites identificados en el **EventStorming** y en el
 | 09 | Seguridad de la cuenta (IAM extendido) | IAM, Journal, Habits & Wellness, AI Assistant | SMTP Email Service |
 | 10 | Dashboard emocional (consulta) | Analytics & Reporting, Journal, Habits & Wellness | — |
 
-*Tabla 16. Escenarios modelados en los Domain Message Flows.*
+*Tabla 17. Escenarios modelados en los Domain Message Flows.*
 
 Todos los diagramas usan la misma notación, incluida como leyenda al pie de cada uno, y un único idioma (inglés) para los nombres de mensajes, de modo que coincidan con el lenguaje ubicuo del EventStorming y de los Bounded Context Canvases:
 
@@ -2007,121 +2007,121 @@ Cada fila numerada dentro de un diagrama es un paso del escenario y se lee de iz
 
 **Escenario 01 — Registro y autenticación de usuario**
 
-El usuario se registra o inicia sesión desde la **MindFlow Mobile App** y **IAM** responde con los eventos `User registered` y `User authenticated`. Cuando el usuario elige entrar con Google, IAM consulta a **Google Identity** únicamente para validar la cuenta (`Validate Google ID token`); la identidad que circula por MindFlow sigue siendo la que emite IAM. La actualización del perfil produce `Profile updated` (Figura 28).
+El usuario se registra o inicia sesión desde la **MindFlow Mobile App** y **IAM** responde con los eventos `User registered` y `User authenticated`. Cuando el usuario elige entrar con Google, IAM consulta a **Google Identity** únicamente para validar la cuenta (`Validate Google ID token`); la identidad que circula por MindFlow sigue siendo la que emite IAM. La actualización del perfil produce `Profile updated` (Figura 33).
 
 <div align="center">
 
 ![Domain Message Flow - Escenario 01](assets/img/strategic_ddd/flow-01-registration-authentication.png)
 
-*Figura 28. Domain Message Flow del Escenario 01: registro y autenticación de usuario.*
+*Figura 33. Domain Message Flow del Escenario 01: registro y autenticación de usuario.*
 
 </div>
 
 **Escenario 02 — Registro emocional y diario**
 
-**Journal** atiende los Commands `Log mood`, `Write journal entry` y `Tag journal entry`, que producen `Mood logged`, `Journal entry created` y `Journal entry tagged`. Se incorporan dos Commands que no figuraban en la versión anterior: `Attach media`, que delega el almacenamiento del archivo en **Cloudinary Media Storage**, y `Sync offline entries`, con el que la aplicación envía las entradas escritas sin conexión (Figura 29).
+**Journal** atiende los Commands `Log mood`, `Write journal entry` y `Tag journal entry`, que producen `Mood logged`, `Journal entry created` y `Journal entry tagged`. Se incorporan dos Commands que no figuraban en la versión anterior: `Attach media`, que delega el almacenamiento del archivo en **Cloudinary Media Storage**, y `Sync offline entries`, con el que la aplicación envía las entradas escritas sin conexión (Figura 34).
 
 <div align="center">
 
 ![Domain Message Flow - Escenario 02](assets/img/strategic_ddd/flow-02-mood-journal.png)
 
-*Figura 29. Domain Message Flow del Escenario 02: registro emocional y diario.*
+*Figura 34. Domain Message Flow del Escenario 02: registro emocional y diario.*
 
 </div>
 
 **Escenario 03 — Generación de Insight con IA**
 
-El evento `Journal entry created` activa la Policy `after Journal entry created`, que envía el Command `Generate insight` a **AI Assistant**. Este contexto es el único que se comunica con **Google Gemini API** y devuelve el evento `Insight generated`. El usuario también puede escribirle directamente al asistente (`Submit assistant query` → `Assistant query submitted`) y valorar la respuesta recibida (`Rate assistant response` → `Assistant response rated`) (Figura 30).
+El evento `Journal entry created` activa la Policy `after Journal entry created`, que envía el Command `Generate insight` a **AI Assistant**. Este contexto es el único que se comunica con **Google Gemini API** y devuelve el evento `Insight generated`. El usuario también puede escribirle directamente al asistente (`Submit assistant query` → `Assistant query submitted`) y valorar la respuesta recibida (`Rate assistant response` → `Assistant response rated`) (Figura 35).
 
 <div align="center">
 
 ![Domain Message Flow - Escenario 03](assets/img/strategic_ddd/flow-03-ai-insight.png)
 
-*Figura 30. Domain Message Flow del Escenario 03: generación de Insight con IA.*
+*Figura 35. Domain Message Flow del Escenario 03: generación de Insight con IA.*
 
 </div>
 
 **Escenario 04 — Gestión de hábitos y recordatorios**
 
-**Habits & Wellness** atiende `Create habit` y `Complete habit`. Cada cumplimiento produce `Habit completed` y, cuando se cumple la Policy `streak threshold met`, el evento `Streak achieved`. El recordatorio programado (`check-in time reached` → `Send reminder` → `Reminder sent`) pertenece al modelo de dominio y lo entrega **Notifications**; se muestra con borde punteado porque queda fuera del alcance de la versión final, como trabajo futuro (Figura 31).
+**Habits & Wellness** atiende `Create habit` y `Complete habit`. Cada cumplimiento produce `Habit completed` y, cuando se cumple la Policy `streak threshold met`, el evento `Streak achieved`. El recordatorio programado (`check-in time reached` → `Send reminder` → `Reminder sent`) pertenece al modelo de dominio y lo entrega **Notifications**; se muestra con borde punteado porque queda fuera del alcance de la versión final, como trabajo futuro (Figura 36).
 
 <div align="center">
 
 ![Domain Message Flow - Escenario 04](assets/img/strategic_ddd/flow-04-habits-reminders.png)
 
-*Figura 31. Domain Message Flow del Escenario 04: gestión de hábitos y recordatorios.*
+*Figura 36. Domain Message Flow del Escenario 04: gestión de hábitos y recordatorios.*
 
 </div>
 
 **Escenario 05 — Detección de estrés y bienestar**
 
-Al ejecutar `Run stress check`, **Habits & Wellness** consulta a **Journal** el ánimo reciente del usuario (`Get recent moods`) y produce `Stress check completed`. Si el nivel es alto, la Policy `after high-stress check` pide a **AI Assistant** una recomendación (`Suggest wellness exercise` → `Wellness exercise suggested`). El tercer paso modela la detección de un patrón de riesgo ante ánimo bajo recurrente y la alerta que **Notifications** envía al usuario; es parte del modelo de dominio y queda fuera del alcance de la versión final, como trabajo futuro (Figura 32).
+Al ejecutar `Run stress check`, **Habits & Wellness** consulta a **Journal** el ánimo reciente del usuario (`Get recent moods`) y produce `Stress check completed`. Si el nivel es alto, la Policy `after high-stress check` pide a **AI Assistant** una recomendación (`Suggest wellness exercise` → `Wellness exercise suggested`). El tercer paso modela la detección de un patrón de riesgo ante ánimo bajo recurrente y la alerta que **Notifications** envía al usuario; es parte del modelo de dominio y queda fuera del alcance de la versión final, como trabajo futuro (Figura 37).
 
 <div align="center">
 
 ![Domain Message Flow - Escenario 05](assets/img/strategic_ddd/flow-05-stress-wellbeing.png)
 
-*Figura 32. Domain Message Flow del Escenario 05: detección de estrés y bienestar.*
+*Figura 37. Domain Message Flow del Escenario 05: detección de estrés y bienestar.*
 
 </div>
 
 **Escenario 06 — Generación y exportación de reportes**
 
-**Analytics & Reporting** atiende `Generate progress report`, para lo cual consulta las entradas del usuario a **Journal**, y produce `Progress report generated`. Luego el usuario puede ejecutar `Export report`, que produce `Report exported` (Figura 33).
+**Analytics & Reporting** atiende `Generate progress report`, para lo cual consulta las entradas del usuario a **Journal**, y produce `Progress report generated`. Luego el usuario puede ejecutar `Export report`, que produce `Report exported` (Figura 38).
 
 <div align="center">
 
 ![Domain Message Flow - Escenario 06](assets/img/strategic_ddd/flow-06-reports.png)
 
-*Figura 33. Domain Message Flow del Escenario 06: generación y exportación de reportes.*
+*Figura 38. Domain Message Flow del Escenario 06: generación y exportación de reportes.*
 
 </div>
 
 **Escenario 07 — Suscripción Premium**
 
-El usuario ejecuta `Select premium plan` y **Subscriptions** produce `Premium plan selected`. El cobro se delega en **Stripe** (`Process payment`), que devuelve `Payment processed`; solo entonces la Policy `after payment processed` ejecuta `Activate subscription` y se produce `Subscription activated`. La cancelación (`Cancel subscription` → `Subscription canceled`) forma parte del modelo y ya está implementada: `POST /api/v1/subscriptions/plan` con el plan `freemium` baja el plan y cancela la suscripción en Stripe, y el webhook `customer.subscription.deleted` revoca Premium (Figura 34).
+El usuario ejecuta `Select premium plan` y **Subscriptions** produce `Premium plan selected`. El cobro se delega en **Stripe** (`Process payment`), que devuelve `Payment processed`; solo entonces la Policy `after payment processed` ejecuta `Activate subscription` y se produce `Subscription activated`. La cancelación (`Cancel subscription` → `Subscription canceled`) forma parte del modelo y ya está implementada: `POST /api/v1/subscriptions/plan` con el plan `freemium` baja el plan y cancela la suscripción en Stripe, y el webhook `customer.subscription.deleted` revoca Premium (Figura 39).
 
 <div align="center">
 
 ![Domain Message Flow - Escenario 07](assets/img/strategic_ddd/flow-07-premium-subscription.png)
 
-*Figura 34. Domain Message Flow del Escenario 07: suscripción Premium. La cancelación aparece punteada porque el diagrama se dibujó antes de implementarla.*
+*Figura 39. Domain Message Flow del Escenario 07: suscripción Premium. La cancelación aparece punteada porque el diagrama se dibujó antes de implementarla.*
 
 </div>
 
 **Escenario 08 — Gestión de soporte**
 
-El usuario ejecuta `Create support ticket` y **Support** produce `Support ticket created`. Tanto la creación como cada respuesta del **Support Agent** (`Reply to ticket` → `Support ticket replied`) activan una Policy que pide a **Notifications** avisar al dueño del ticket (`Send notification` → `Notification sent`). El agente cierra el caso con `Resolve support ticket`, que produce `Support ticket resolved` (Figura 35).
+El usuario ejecuta `Create support ticket` y **Support** produce `Support ticket created`. Tanto la creación como cada respuesta del **Support Agent** (`Reply to ticket` → `Support ticket replied`) activan una Policy que pide a **Notifications** avisar al dueño del ticket (`Send notification` → `Notification sent`). El agente cierra el caso con `Resolve support ticket`, que produce `Support ticket resolved` (Figura 40).
 
 <div align="center">
 
 ![Domain Message Flow - Escenario 08](assets/img/strategic_ddd/flow-08-support.png)
 
-*Figura 35. Domain Message Flow del Escenario 08: gestión de soporte.*
+*Figura 40. Domain Message Flow del Escenario 08: gestión de soporte.*
 
 </div>
 
 **Escenario 09 — Seguridad de la cuenta (IAM extendido)**
 
-Este escenario amplía IAM con las capacidades de protección de la cuenta. La recuperación de contraseña (`Request password reset` → `Password reset requested`) envía el enlace mediante el **SMTP Email Service** y se completa con `Reset password`. El bloqueo de la aplicación se modela con `Set PIN` y `Verify PIN`. Finalmente, `Delete account` produce `Account deleted`, evento que activa la Policy `after account deleted` para que **Journal**, **Habits & Wellness** y **AI Assistant** eliminen los datos del usuario (Figura 36).
+Este escenario amplía IAM con las capacidades de protección de la cuenta. La recuperación de contraseña (`Request password reset` → `Password reset requested`) envía el enlace mediante el **SMTP Email Service** y se completa con `Reset password`. El bloqueo de la aplicación se modela con `Set PIN` y `Verify PIN`. Finalmente, `Delete account` produce `Account deleted`, evento que activa la Policy `after account deleted` para que **Journal**, **Habits & Wellness** y **AI Assistant** eliminen los datos del usuario (Figura 41).
 
 <div align="center">
 
 ![Domain Message Flow - Escenario 09](assets/img/strategic_ddd/flow-09-account-security.png)
 
-*Figura 36. Domain Message Flow del Escenario 09: seguridad de la cuenta (IAM extendido).*
+*Figura 41. Domain Message Flow del Escenario 09: seguridad de la cuenta (IAM extendido).*
 
 </div>
 
 **Escenario 10 — Dashboard emocional (consulta)**
 
-A diferencia de los anteriores, este escenario no cambia el estado del sistema. La Query `Get emotional dashboard` es atendida por **Analytics & Reporting**, que consulta a **Journal** (`Get journal entries`) y a **Habits & Wellness** (`Get habits and completions`) y compone el Read Model `Emotional dashboard` que la aplicación muestra al usuario (Figura 37).
+A diferencia de los anteriores, este escenario no cambia el estado del sistema. La Query `Get emotional dashboard` es atendida por **Analytics & Reporting**, que consulta a **Journal** (`Get journal entries`) y a **Habits & Wellness** (`Get habits and completions`) y compone el Read Model `Emotional dashboard` que la aplicación muestra al usuario (Figura 42).
 
 <div align="center">
 
 ![Domain Message Flow - Escenario 10](assets/img/strategic_ddd/flow-10-dashboard-query.png)
 
-*Figura 37. Domain Message Flow del Escenario 10: dashboard emocional (consulta).*
+*Figura 42. Domain Message Flow del Escenario 10: dashboard emocional (consulta).*
 
 </div>
 
@@ -2141,101 +2141,101 @@ Cada canvas sigue la plantilla del **Bounded Context Canvas de DDD Crew (v5)** y
 - **Business Decisions:** reglas de negocio que el contexto hace cumplir.
 - **Assumptions, Verification Metrics y Open Questions:** supuestos sobre los que se diseñó, métricas para verificar que el contexto cumple su propósito y preguntas aún no resueltas por el equipo.
 
-Los mensajes con borde punteado están definidos en el modelo de dominio pero quedan fuera del alcance de la versión final (trabajo futuro), salvo la cancelación de la suscripción, que ya está implementada (Figura 34).
+Los mensajes con borde punteado están definidos en el modelo de dominio pero quedan fuera del alcance de la versión final (trabajo futuro), salvo la cancelación de la suscripción, que ya está implementada (Figura 39).
 
 ### IAM
 
-**IAM (Identity and Access Management)** da a cada persona una identidad verificable y protege el acceso a su información. Es un contexto de soporte del que dependen todos los demás, y el único que se comunica con Google Identity y con el servicio de correo (Figura 38).
+**IAM (Identity and Access Management)** da a cada persona una identidad verificable y protege el acceso a su información. Es un contexto de soporte del que dependen todos los demás, y el único que se comunica con Google Identity y con el servicio de correo (Figura 43).
 
 <div align="center">
 
 ![Bounded Context Canvas - IAM](assets/img/strategic_ddd/canvas-iam.png)
 
-*Figura 38. Bounded Context Canvas correspondiente a IAM.*
+*Figura 43. Bounded Context Canvas correspondiente a IAM.*
 
 </div>
 
 ### Journal
 
-**Journal** administra el diario emocional: entradas, estado de ánimo, etiquetas y adjuntos. Es un contexto core porque origina el dato emocional que alimenta al resto del producto (Figura 39).
+**Journal** administra el diario emocional: entradas, estado de ánimo, etiquetas y adjuntos. Es un contexto core porque origina el dato emocional que alimenta al resto del producto (Figura 44).
 
 <div align="center">
 
 ![Bounded Context Canvas - Journal](assets/img/strategic_ddd/canvas-journal.png)
 
-*Figura 39. Bounded Context Canvas correspondiente a Journal.*
+*Figura 44. Bounded Context Canvas correspondiente a Journal.*
 
 </div>
 
 ### AI Assistant
 
-**AI Assistant** convierte lo que el usuario escribe en acompañamiento empático e insights, y aísla al resto de MindFlow del proveedor de IA. Es el principal diferenciador del producto (Figura 40).
+**AI Assistant** convierte lo que el usuario escribe en acompañamiento empático e insights, y aísla al resto de MindFlow del proveedor de IA. Es el principal diferenciador del producto (Figura 45).
 
 <div align="center">
 
 ![Bounded Context Canvas - AI Assistant](assets/img/strategic_ddd/canvas-ai-assistant.png)
 
-*Figura 40. Bounded Context Canvas correspondiente a AI Assistant.*
+*Figura 45. Bounded Context Canvas correspondiente a AI Assistant.*
 
 </div>
 
 ### Habits & Wellness
 
-**Habits & Wellness** administra los hábitos, sus cumplimientos y rachas, los chequeos de estrés y los ejercicios de bienestar, y aplica la regla que ajusta la carga de hábitos según el nivel de estrés (Figura 41).
+**Habits & Wellness** administra los hábitos, sus cumplimientos y rachas, los chequeos de estrés y los ejercicios de bienestar, y aplica la regla que ajusta la carga de hábitos según el nivel de estrés (Figura 46).
 
 <div align="center">
 
 ![Bounded Context Canvas - Habits and Wellness](assets/img/strategic_ddd/canvas-habits-wellness.png)
 
-*Figura 41. Bounded Context Canvas correspondiente a Habits & Wellness.*
+*Figura 46. Bounded Context Canvas correspondiente a Habits & Wellness.*
 
 </div>
 
 ### Analytics & Reporting
 
-**Analytics & Reporting** transforma los registros de Journal y de Habits & Wellness en indicadores y reportes. Solo lee información: nunca modifica los datos de los contextos de origen (Figura 42).
+**Analytics & Reporting** transforma los registros de Journal y de Habits & Wellness en indicadores y reportes. Solo lee información: nunca modifica los datos de los contextos de origen (Figura 47).
 
 <div align="center">
 
 ![Bounded Context Canvas - Analytics and Reporting](assets/img/strategic_ddd/canvas-analytics-reporting.png)
 
-*Figura 42. Bounded Context Canvas correspondiente a Analytics & Reporting.*
+*Figura 47. Bounded Context Canvas correspondiente a Analytics & Reporting.*
 
 </div>
 
 ### Notifications
 
-**Notifications** entrega al usuario los avisos que otros contextos solicitan. Es un contexto transversal: no decide cuándo notificar, solo se encarga de que el aviso llegue (Figura 43).
+**Notifications** entrega al usuario los avisos que otros contextos solicitan. Es un contexto transversal: no decide cuándo notificar, solo se encarga de que el aviso llegue (Figura 48).
 
 <div align="center">
 
 ![Bounded Context Canvas - Notifications](assets/img/strategic_ddd/canvas-notifications.png)
 
-*Figura 43. Bounded Context Canvas correspondiente a Notifications.*
+*Figura 48. Bounded Context Canvas correspondiente a Notifications.*
 
 </div>
 
 ### Subscriptions
 
-**Subscriptions** administra el plan de cada usuario y el paso a Premium. Es el único contexto que se comunica con la pasarela de pago y mantiene las reglas comerciales separadas del dominio de bienestar (Figura 44).
+**Subscriptions** administra el plan de cada usuario y el paso a Premium. Es el único contexto que se comunica con la pasarela de pago y mantiene las reglas comerciales separadas del dominio de bienestar (Figura 49).
 
 <div align="center">
 
 ![Bounded Context Canvas - Subscriptions](assets/img/strategic_ddd/canvas-subscriptions.png)
 
-*Figura 44. Bounded Context Canvas correspondiente a Subscriptions.*
+*Figura 49. Bounded Context Canvas correspondiente a Subscriptions.*
 
 </div>
 
 ### Support
 
-**Support** gestiona las solicitudes de ayuda mediante tickets, desde su creación hasta su resolución por el equipo de soporte, y mantiene informado al usuario a través de Notifications (Figura 45).
+**Support** gestiona las solicitudes de ayuda mediante tickets, desde su creación hasta su resolución por el equipo de soporte, y mantiene informado al usuario a través de Notifications (Figura 50).
 
 <div align="center">
 
 ![Bounded Context Canvas - Support](assets/img/strategic_ddd/canvas-support.png)
 
-*Figura 45. Bounded Context Canvas correspondiente a Support.*
+*Figura 50. Bounded Context Canvas correspondiente a Support.*
 
 </div>
 
@@ -2255,43 +2255,43 @@ Para mantener la legibilidad, el mapa se dividió en tres vistas pequeñas, cada
 | Conformist | CF | El downstream adopta el modelo del upstream tal cual, sin traducirlo. |
 | Anti-Corruption Layer | ACL | El downstream traduce el modelo de un sistema externo para que no contamine el suyo. |
 
-*Tabla 17. Patrones de Context Mapping utilizados.*
+*Tabla 18. Patrones de Context Mapping utilizados.*
 
 **Decisiones de diseño.** Tres decisiones explican la forma del mapa. (1) La identidad no se modela como un **Shared Kernel** entre contextos, porque obligaría a coordinar cada cambio del modelo de usuario con los ocho contextos; en su lugar, IAM la publica y los demás la adoptan. (2) Ningún contexto consume directamente al proveedor de IA: AI Assistant concentra esa relación, de modo que un cambio de proveedor afecta a un solo contexto. (3) Analytics & Reporting lee los datos de los contextos de origen en lugar de mantener una copia propia alimentada por eventos, porque el volumen actual no lo justifica; la alternativa queda registrada como pregunta abierta en su canvas.
 
 **Context Map 1 — Identidad y acceso**
 
-**IAM** es **Upstream** de todos los demás contextos. Publica la identidad autenticada (identificador del usuario y rol) como **Open Host Service** con **Published Language**, y los siete contextos restantes la adoptan sin traducirla, por lo que su relación es **Conformist**. **Notifications** es además cliente de IAM (**Customer / Supplier**), porque le solicita el contacto del usuario y el envío de correos. Hacia afuera, IAM protege su modelo con un **Anti-Corruption Layer** frente a **Google Identity** y frente al **SMTP Email Service** (Figura 46).
+**IAM** es **Upstream** de todos los demás contextos. Publica la identidad autenticada (identificador del usuario y rol) como **Open Host Service** con **Published Language**, y los siete contextos restantes la adoptan sin traducirla, por lo que su relación es **Conformist**. **Notifications** es además cliente de IAM (**Customer / Supplier**), porque le solicita el contacto del usuario y el envío de correos. Hacia afuera, IAM protege su modelo con un **Anti-Corruption Layer** frente a **Google Identity** y frente al **SMTP Email Service** (Figura 51).
 
 <div align="center">
 
 ![Context Map 1 - Identidad y acceso](assets/img/strategic_ddd/context-map-01-identity-access.png)
 
-*Figura 46. Context Map 1: identidad y acceso.*
+*Figura 51. Context Map 1: identidad y acceso.*
 
 </div>
 
 **Context Map 2 — Dominio core de bienestar**
 
-**AI Assistant** actúa como **Upstream** y expone sus capacidades como **Open Host Service**; **Journal** y **Habits & Wellness** son sus clientes (**Customer / Supplier**): el primero le pide un insight por cada entrada y el segundo, sugerencias de hábitos y ejercicios de bienestar. A su vez, **Journal** es **Upstream** de **Habits & Wellness**, que lee el ánimo reciente para calcular el nivel de estrés, y tanto **Journal** como **Habits & Wellness** son **Upstream** de **Analytics & Reporting**; en los tres casos el downstream lee el modelo del upstream tal cual (**Conformist**). Adicionalmente, AI Assistant consulta a Journal y a Habits & Wellness para comprobar que existe el contenido que el usuario valora. Los sistemas externos quedan aislados mediante **Anti-Corruption Layer**: **Google Gemini API** detrás de AI Assistant y **Cloudinary Media Storage** detrás de Journal (Figura 47).
+**AI Assistant** actúa como **Upstream** y expone sus capacidades como **Open Host Service**; **Journal** y **Habits & Wellness** son sus clientes (**Customer / Supplier**): el primero le pide un insight por cada entrada y el segundo, sugerencias de hábitos y ejercicios de bienestar. A su vez, **Journal** es **Upstream** de **Habits & Wellness**, que lee el ánimo reciente para calcular el nivel de estrés, y tanto **Journal** como **Habits & Wellness** son **Upstream** de **Analytics & Reporting**; en los tres casos el downstream lee el modelo del upstream tal cual (**Conformist**). Adicionalmente, AI Assistant consulta a Journal y a Habits & Wellness para comprobar que existe el contenido que el usuario valora. Los sistemas externos quedan aislados mediante **Anti-Corruption Layer**: **Google Gemini API** detrás de AI Assistant y **Cloudinary Media Storage** detrás de Journal (Figura 52).
 
 <div align="center">
 
 ![Context Map 2 - Dominio core de bienestar](assets/img/strategic_ddd/context-map-02-core-wellbeing.png)
 
-*Figura 47. Context Map 2: dominio core de bienestar.*
+*Figura 52. Context Map 2: dominio core de bienestar.*
 
 </div>
 
 **Context Map 3 — Engagement, servicio y monetización**
 
-**Notifications** ofrece el envío de avisos como **Open Host Service**. **Support** es su cliente (**Customer / Supplier**) y lo utiliza al crear un ticket y en cada respuesta del equipo. Las relaciones con **Habits & Wellness** (recordatorios) y con **AI Assistant** (alertas de bienestar) siguen el mismo patrón y se dibujan con línea punteada porque están definidas en el modelo pero quedan fuera del alcance de la versión final (trabajo futuro). **Subscriptions** no depende de ningún otro contexto del dominio, salvo de la identidad de IAM, y adopta el modelo de **Stripe** como **Conformist** (Figura 48).
+**Notifications** ofrece el envío de avisos como **Open Host Service**. **Support** es su cliente (**Customer / Supplier**) y lo utiliza al crear un ticket y en cada respuesta del equipo. Las relaciones con **Habits & Wellness** (recordatorios) y con **AI Assistant** (alertas de bienestar) siguen el mismo patrón y se dibujan con línea punteada porque están definidas en el modelo pero quedan fuera del alcance de la versión final (trabajo futuro). **Subscriptions** no depende de ningún otro contexto del dominio, salvo de la identidad de IAM, y adopta el modelo de **Stripe** como **Conformist** (Figura 53).
 
 <div align="center">
 
 ![Context Map 3 - Engagement, servicio y monetización](assets/img/strategic_ddd/context-map-03-engagement-service-monetization.png)
 
-*Figura 48. Context Map 3: engagement, servicio y monetización.*
+*Figura 53. Context Map 3: engagement, servicio y monetización.*
 
 </div>
 
@@ -2319,7 +2319,7 @@ La siguiente tabla resume todas las relaciones representadas en los tres mapas.
 | Cloudinary Media Storage | Journal | Anti-Corruption Layer | Almacenamiento de adjuntos |
 | Stripe | Subscriptions | Conformist | Sesión de pago y confirmación del cobro |
 
-*Tabla 18. Relaciones entre los Bounded Contexts de MindFlow y con sistemas externos.*
+*Tabla 19. Relaciones entre los Bounded Contexts de MindFlow y con sistemas externos.*
 
 En conjunto, el Context Mapping muestra que **IAM** es el proveedor transversal de identidad; que **Journal** y **Habits & Wellness** generan la información de dominio que consumen **AI Assistant** y **Analytics & Reporting**; que **AI Assistant** y **Notifications** funcionan como servicios compartidos por varios contextos; y que toda integración con un sistema externo tiene un único contexto dueño.
 
@@ -2329,13 +2329,13 @@ En conjunto, el Context Mapping muestra que **IAM** es el proveedor transversal 
 
 El **Software Architecture Context Level Diagram** representa a MindFlow como un único sistema y muestra su interacción con los usuarios y los servicios externos necesarios para su funcionamiento.
 
-En este nivel del modelo C4 no se detallan los componentes internos de MindFlow, sino únicamente los actores y sistemas externos con los que se relaciona (Figura 49).
+En este nivel del modelo C4 no se detallan los componentes internos de MindFlow, sino únicamente los actores y sistemas externos con los que se relaciona (Figura 54).
 
 <div align="center">
 
 ![Diagrama de Contexto MindFlow](assets/diagrams/Diagrama%20de%20Contexto%20Mindflow.png)
 
-*Figura 49. Software Architecture Context Level Diagram de MindFlow.*
+*Figura 54. Software Architecture Context Level Diagram de MindFlow.*
 
 </div>
 
@@ -2359,13 +2359,13 @@ Este diagrama permite visualizar el límite del sistema MindFlow y las principal
 
 El **Software Architecture Container Level Diagram** representa la estructura interna de MindFlow a nivel de contenedores, mostrando las principales aplicaciones, servicios y mecanismos de persistencia que componen la solución.
 
-A diferencia del Context Level Diagram, en este nivel del modelo C4 se detalla cómo MindFlow se divide internamente y cómo sus contenedores se comunican entre sí y con los servicios externos (Figura 50).
+A diferencia del Context Level Diagram, en este nivel del modelo C4 se detalla cómo MindFlow se divide internamente y cómo sus contenedores se comunican entre sí y con los servicios externos (Figura 55).
 
 <div align="center">
 
 ![Diagrama de Contenedores MindFlow](assets/diagrams/Diagrama%20de%20Contenedores%20Mindflow.png)
 
-*Figura 50. Software Architecture Container Level Diagram de MindFlow.*
+*Figura 55. Software Architecture Container Level Diagram de MindFlow.*
 
 </div>
 
@@ -2375,7 +2375,7 @@ MindFlow se compone de seis contenedores. El usuario interactúa con la **aplica
 
 La aplicación móvil obtiene el token de Google con Credential Manager y abre la página de pago de Stripe en una Chrome Custom Tab; la API valida el token de Google, crea las sesiones de pago y recibe los webhooks firmados de Stripe.
 
-**Nota de actualización (TB2).** Desde el Sprint 2 la aplicación móvil oficial del producto es la implementada en Flutter y Dart (`mindflow-mobile-flutter`), que ocupa en este diagrama el lugar del contenedor «aplicación móvil Android»: se comunica con la misma Web Services API mediante HTTPS/JSON con autenticación JWT y usa las mismas integraciones externas. Se diferencia de la aplicación Android original en el almacenamiento local: la aplicación Flutter conserva en el dispositivo el token de sesión y las preferencias (con `flutter_secure_storage`) y obtiene el diario, los hábitos y las demás entidades del backend, mientras que la copia local de las entradas del Diario y su sincronización forman parte del Sprint 3 (US30, sección 4.2.3.1). El acceso con Google en Flutter también forma parte del Sprint 3 (US01). Los diagramas de componentes y de base de datos local de esta sección (Figuras 51 y 52) corresponden a la aplicación Android original.
+**Nota de actualización (TB2).** Desde el Sprint 2 la aplicación móvil oficial del producto es la implementada en Flutter y Dart (`mindflow-mobile-flutter`), que ocupa en este diagrama el lugar del contenedor «aplicación móvil Android»: se comunica con la misma Web Services API mediante HTTPS/JSON con autenticación JWT y usa las mismas integraciones externas. Se diferencia de la aplicación Android original en el almacenamiento local: la aplicación Flutter conserva en el dispositivo el token de sesión y las preferencias (con `flutter_secure_storage`) y obtiene el diario, los hábitos y las demás entidades del backend, mientras que la copia local de las entradas del Diario y su sincronización forman parte del Sprint 3 (US30, sección 4.2.3.1). El acceso con Google en Flutter también forma parte del Sprint 3 (US01). Los diagramas de componentes y de base de datos local de esta sección (Figuras 56 y 57) corresponden a la aplicación Android original.
 
 La Web Services API también mantiene integraciones con diferentes servicios externos:
 
@@ -2393,7 +2393,7 @@ Este nivel del modelo C4 permite comprender cómo se distribuyen las responsabil
 
 ![Component Diagram de la aplicación móvil Android](assets/img/software_architecture/mobile_component_diagram.png)
 
-*Figura 51. Component Diagram de la aplicación móvil Android (implementación original).*
+*Figura 56. Component Diagram de la aplicación móvil Android (implementación original).*
 
 </div>
 
@@ -2403,7 +2403,7 @@ La aplicación sigue un patrón MVVM: las pantallas de Compose observan a los Vi
 
 ![Database Diagram de la base local SQLite de la aplicación Android](assets/img/software_architecture/mobile_database_diagram.png)
 
-*Figura 52. Database Diagram de la base local SQLite de la aplicación Android (implementación original).*
+*Figura 57. Database Diagram de la base local SQLite de la aplicación Android (implementación original).*
 
 </div>
 
@@ -2411,12 +2411,12 @@ La base local (versión 2) tiene cuatro tablas: `users`, `journal_entries`, `hab
 
 #### 2.5.3.3. Software Architecture Deployment Diagrams
 
-Se elaboró el Deployment Diagram siguiendo el C4 Model, con el objetivo de representar la distribución física de la solución MindFlow: los nodos de hardware e infraestructura sobre los que se despliega cada contenedor de software, así como las relaciones y dependencias entre ellos (Figura 53).
+Se elaboró el Deployment Diagram siguiendo el C4 Model, con el objetivo de representar la distribución física de la solución MindFlow: los nodos de hardware e infraestructura sobre los que se despliega cada contenedor de software, así como las relaciones y dependencias entre ellos (Figura 58).
 
 <div align="center">
 
 ![MindFlow Deployment Diagram](assets/img/software_architecture/deployment_diagram.png)
-*Figura 53. Deployment Diagram (C4 Model) de la solución MindFlow en producción.*
+*Figura 58. Deployment Diagram (C4 Model) de la solución MindFlow en producción.*
 
 </div>
 
@@ -2447,9 +2447,9 @@ El bounded context **IAM (Identity & Access Management)** es responsable de la i
 
 #### 2.6.1.1. Domain Layer
 
-El Domain Layer concentra el agregado raíz `User`, la entidad `PasswordResetToken` y la abstracción `IUserRepository`, que encapsulan las reglas de negocio de identidad (hashing de contraseña y PIN, promoción a administrador, vínculo con Google) independientemente de cómo se exponen o se persisten (Tabla 19).
+El Domain Layer concentra el agregado raíz `User`, la entidad `PasswordResetToken` y la abstracción `IUserRepository`, que encapsulan las reglas de negocio de identidad (hashing de contraseña y PIN, promoción a administrador, vínculo con Google) independientemente de cómo se exponen o se persisten (Tabla 20).
 
-**Tabla 19. Bounded Context: IAM — Domain Layer.**
+**Tabla 20. Bounded Context: IAM — Domain Layer.**
 
 | Clase | Tipo | Propósito | Atributos | Métodos | Relaciones |
 |---|---|---|---|---|---|
@@ -2457,9 +2457,9 @@ El Domain Layer concentra el agregado raíz `User`, la entidad `PasswordResetTok
 | `PasswordResetToken` | Entity | Representa un token de un solo uso, con expiración, para el flujo de recuperación de contraseña. Solo se persiste el hash del token; el valor crudo viaja únicamente en el correo enviado al usuario. | `Id: int`, `UserId: int`, `Token: string` (hash SHA-256), `ExpiresAt: DateTime`, `Used: bool` | *(entidad anémica, sin comportamiento propio — el ciclo de vida lo gestiona `UserCommandService`)* | Referencia lógica a `User` por `UserId` (0..* a 1, sin constraint físico en BD) |
 | `IUserRepository` | Repository Interface (extiende `IBaseRepository<User>`) | Abstrae el acceso a datos de `User` para que el Domain/Application Layer no dependa de la tecnología de persistencia. | — | `FindByEmailAsync(email): Task<User?>`, `FindByGoogleIdAsync(googleId): Task<User?>`, `ExistsByEmailAsync(email): Task<bool>` + heredados de `IBaseRepository<User>` (`AddAsync`, `FindByIdAsync`, `Update`, `Remove`, `ListAsync`) | Implementada por `UserRepository` (Infrastructure Layer); consumida por `UserCommandService` (Application Layer) |
 
-El Aggregate Design Canvas de `User` resume sus reglas de identidad y cómo se coordina con el resto de contextos al eliminar una cuenta (Tabla 20).
+El Aggregate Design Canvas de `User` resume sus reglas de identidad y cómo se coordina con el resto de contextos al eliminar una cuenta (Tabla 21).
 
-**Tabla 20. Bounded Context: IAM — Aggregate Design Canvas de `User`.**
+**Tabla 21. Bounded Context: IAM — Aggregate Design Canvas de `User`.**
 
 | Sección | Contenido |
 |---|---|
@@ -2475,9 +2475,9 @@ El Aggregate Design Canvas de `User` resume sus reglas de identidad y cómo se c
 
 #### 2.6.1.2. Interface Layer
 
-El Interface Layer expone las capacidades de IAM como una API REST, y traduce entre el contrato HTTP (Resources) y los Commands del Application Layer (Tabla 21).
+El Interface Layer expone las capacidades de IAM como una API REST, y traduce entre el contrato HTTP (Resources) y los Commands del Application Layer (Tabla 22).
 
-**Tabla 21. Bounded Context: IAM — Interface Layer.**
+**Tabla 22. Bounded Context: IAM — Interface Layer.**
 
 | Clase | Tipo | Propósito | Atributos / Métodos | Relaciones |
 |---|---|---|---|---|
@@ -2489,9 +2489,9 @@ El Interface Layer expone las capacidades de IAM como una API REST, y traduce en
 
 #### 2.6.1.3. Application Layer
 
-El Application Layer orquesta los flujos de negocio de IAM a través de Commands y del servicio `UserCommandService`, que actúa como Command Handler unificado para todos los casos de uso de identidad (Tabla 22).
+El Application Layer orquesta los flujos de negocio de IAM a través de Commands y del servicio `UserCommandService`, que actúa como Command Handler unificado para todos los casos de uso de identidad (Tabla 23).
 
-**Tabla 22. Bounded Context: IAM — Application Layer.**
+**Tabla 23. Bounded Context: IAM — Application Layer.**
 
 | Clase | Tipo | Propósito | Atributos / Métodos | Relaciones |
 |---|---|---|---|---|
@@ -2505,9 +2505,9 @@ El Application Layer orquesta los flujos de negocio de IAM a través de Commands
 
 #### 2.6.1.4. Infrastructure Layer
 
-El Infrastructure Layer contiene las implementaciones concretas de los puertos definidos en Domain/Application Layer: persistencia con EF Core, emisión de JWT, envío de correo por SMTP, y validación de credenciales de Google (Tabla 23).
+El Infrastructure Layer contiene las implementaciones concretas de los puertos definidos en Domain/Application Layer: persistencia con EF Core, emisión de JWT, envío de correo por SMTP, y validación de credenciales de Google (Tabla 24).
 
-**Tabla 23. Bounded Context: IAM — Infrastructure Layer.**
+**Tabla 24. Bounded Context: IAM — Infrastructure Layer.**
 
 | Clase | Tipo | Propósito | Atributos / Métodos | Relaciones |
 |---|---|---|---|---|
@@ -2525,11 +2525,11 @@ El JWT emitido no tiene mecanismo de renovación (no hay *refresh token*): al ex
 <div align="center">
 
 ![IAM Component Diagram](assets/img/software_architecture/iam_component_diagram.png)
-*Figura 54. Component Diagram (C4 Model) del bounded context IAM dentro del container Web Services API.*
+*Figura 59. Component Diagram (C4 Model) del bounded context IAM dentro del container Web Services API.*
 
 </div>
 
-El diagrama descompone el container **Web Services API** en los componentes que implementan IAM: un middleware de autenticación JWT valida el token en cada petición antes de llegar a `UsersController`, que delega en `UserCommandService`, y este a su vez coordina `UserRepository` (persistencia), `TokenService` (emisión de JWT), `EmailService` (correo de recuperación vía SMTP) y `GoogleAuthService` (validación de credenciales contra Google OAuth). Cada componente de infraestructura encapsula la comunicación con su dependencia externa correspondiente, de modo que `UserCommandService` permanece desacoplado de los detalles técnicos (hashing JWT, protocolo SMTP, SDK de Google). Al eliminar una cuenta, `UserCommandService` también escribe directamente sobre las tablas de Journal, Habits & Wellness y AI Assistant para borrar en cascada sus datos, cruzando el límite del bounded context (Figura 54).
+El diagrama descompone el container **Web Services API** en los componentes que implementan IAM: un middleware de autenticación JWT valida el token en cada petición antes de llegar a `UsersController`, que delega en `UserCommandService`, y este a su vez coordina `UserRepository` (persistencia), `TokenService` (emisión de JWT), `EmailService` (correo de recuperación vía SMTP) y `GoogleAuthService` (validación de credenciales contra Google OAuth). Cada componente de infraestructura encapsula la comunicación con su dependencia externa correspondiente, de modo que `UserCommandService` permanece desacoplado de los detalles técnicos (hashing JWT, protocolo SMTP, SDK de Google). Al eliminar una cuenta, `UserCommandService` también escribe directamente sobre las tablas de Journal, Habits & Wellness y AI Assistant para borrar en cascada sus datos, cruzando el límite del bounded context (Figura 59).
 
 #### 2.6.1.6. Bounded Context Software Architecture Code Level Diagrams
 
@@ -2538,11 +2538,11 @@ El diagrama descompone el container **Web Services API** en los componentes que 
 <div align="center">
 
 ![IAM Domain Layer Class Diagram](assets/img/software_architecture/iam_class_diagram.png)
-*Figura 55. Class Diagram (UML) del Domain Layer del bounded context IAM.*
+*Figura 60. Class Diagram (UML) del Domain Layer del bounded context IAM.*
 
 </div>
 
-El diagrama muestra el agregado `User` (que implementa `IAuditableEntity`), la entidad `PasswordResetToken` y la interfaz `IUserRepository` (que extiende `IBaseRepository`) (Figura 55).
+El diagrama muestra el agregado `User` (que implementa `IAuditableEntity`), la entidad `PasswordResetToken` y la interfaz `IUserRepository` (que extiende `IBaseRepository`) (Figura 60).
 
 ##### 2.6.1.6.2. Bounded Context Database Design Diagram
 
@@ -2550,11 +2550,11 @@ El diagrama muestra el agregado `User` (que implementa `IAuditableEntity`), la e
 
 ![IAM Database Diagram](assets/img/software_architecture/iam_database_diagram.png)
 
-*Figura 56. Database Diagram del bounded context IAM.*
+*Figura 61. Database Diagram del bounded context IAM.*
 
 </div>
 
-El bounded context IAM persiste en dos tablas: `users` (con índices únicos sobre `email` y `google_id`) y `password_reset_tokens` (con índice único sobre `token` y un índice simple sobre `user_id`) (Figura 56).
+El bounded context IAM persiste en dos tablas: `users` (con índices únicos sobre `email` y `google_id`) y `password_reset_tokens` (con índice único sobre `token` y un índice simple sobre `user_id`) (Figura 61).
 
 ---
 
@@ -2566,9 +2566,9 @@ A diferencia de IAM, Journal **no define un repository interface propio**: los C
 
 #### 2.6.2.1. Domain Layer
 
-El Domain Layer concentra el agregado raíz `JournalEntry`, las entidades `Tag`, `EntryTag`, `Media` y `JournalSearchToken`, y el servicio de dominio `JournalSearchTokenizer` que normaliza el texto para la búsqueda cifrada (Tabla 24).
+El Domain Layer concentra el agregado raíz `JournalEntry`, las entidades `Tag`, `EntryTag`, `Media` y `JournalSearchToken`, y el servicio de dominio `JournalSearchTokenizer` que normaliza el texto para la búsqueda cifrada (Tabla 25).
 
-**Tabla 24. Bounded Context: Journal — Domain Layer.**
+**Tabla 25. Bounded Context: Journal — Domain Layer.**
 
 | Clase | Tipo | Propósito | Atributos | Métodos | Relaciones |
 |---|---|---|---|---|---|
@@ -2580,9 +2580,9 @@ El Domain Layer concentra el agregado raíz `JournalEntry`, las entidades `Tag`,
 | `JournalError` | Domain Error Enum | Códigos de error de dominio para resultados fallidos. | — | `JournalEntryNotFound`, `EntryTagNotFound` | Usado por los Handlers al construir `Result.Failure(...)` |
 | `JournalSearchTokenizer` | Domain Service (estático) | Normaliza texto libre en un conjunto de palabras indexables: minúsculas, sin tildes, separadas por límites no alfanuméricos, deduplicadas. Se usa idénticamente al indexar una entrada y al parsear una query de búsqueda, para que ambos lados hasheen igual. | — | `{static} Tokenize(text: string?): IReadOnlySet<string>` | Consumida por `JournalSearchIndexer` (Infrastructure) y por `GetJournalEntriesHandler` (Application) |
 
-El Aggregate Design Canvas de `JournalEntry` documenta su ciclo de vida, que incluye la sincronización offline-first de la aplicación móvil (Tabla 25).
+El Aggregate Design Canvas de `JournalEntry` documenta su ciclo de vida, que incluye la sincronización offline-first de la aplicación móvil (Tabla 26).
 
-**Tabla 25. Bounded Context: Journal — Aggregate Design Canvas de `JournalEntry`.**
+**Tabla 26. Bounded Context: Journal — Aggregate Design Canvas de `JournalEntry`.**
 
 | Sección | Contenido |
 |---|---|
@@ -2598,9 +2598,9 @@ El Aggregate Design Canvas de `JournalEntry` documenta su ciclo de vida, que inc
 
 #### 2.6.2.2. Interface Layer
 
-El Interface Layer expone las trece operaciones REST de Journal a través de `JournalController`, que resuelve el usuario autenticado desde el JWT y valida la propiedad de cada recurso antes de delegar en el Application Layer (Tabla 26).
+El Interface Layer expone las trece operaciones REST de Journal a través de `JournalController`, que resuelve el usuario autenticado desde el JWT y valida la propiedad de cada recurso antes de delegar en el Application Layer (Tabla 27).
 
-**Tabla 26. Bounded Context: Journal — Interface Layer.**
+**Tabla 27. Bounded Context: Journal — Interface Layer.**
 
 | Clase | Tipo | Propósito | Endpoints / Métodos | Relaciones |
 |---|---|---|---|---|
@@ -2608,9 +2608,9 @@ El Interface Layer expone las trece operaciones REST de Journal a través de `Jo
 
 #### 2.6.2.3. Application Layer
 
-El Application Layer implementa un patrón CQRS explícito con Commands y Queries despachados vía `IMediator`: los Command Handlers escriben a través de `IBaseRepository` y disparan el reindexado de búsqueda y la invalidación de caché de Analytics, mientras que los Query Handlers leen directamente de `AppDbContext` (Tabla 27).
+El Application Layer implementa un patrón CQRS explícito con Commands y Queries despachados vía `IMediator`: los Command Handlers escriben a través de `IBaseRepository` y disparan el reindexado de búsqueda y la invalidación de caché de Analytics, mientras que los Query Handlers leen directamente de `AppDbContext` (Tabla 28).
 
-**Tabla 27. Bounded Context: Journal — Application Layer.**
+**Tabla 28. Bounded Context: Journal — Application Layer.**
 
 | Clase | Tipo | Propósito | Atributos / Métodos | Relaciones |
 |---|---|---|---|---|
@@ -2627,9 +2627,9 @@ El Application Layer implementa un patrón CQRS explícito con Commands y Querie
 
 #### 2.6.2.4. Infrastructure Layer
 
-El Infrastructure Layer implementa el almacenamiento de archivos multimedia, el hashing determinístico de los tokens de búsqueda y el job en segundo plano `JournalSearchBackfillService`, que reindexa las entradas creadas antes de existir la búsqueda (Tabla 28).
+El Infrastructure Layer implementa el almacenamiento de archivos multimedia, el hashing determinístico de los tokens de búsqueda y el job en segundo plano `JournalSearchBackfillService`, que reindexa las entradas creadas antes de existir la búsqueda (Tabla 29).
 
-**Tabla 28. Bounded Context: Journal — Infrastructure Layer.**
+**Tabla 29. Bounded Context: Journal — Infrastructure Layer.**
 
 | Clase | Tipo | Propósito | Atributos / Métodos | Relaciones |
 |---|---|---|---|---|
@@ -2646,11 +2646,11 @@ El Infrastructure Layer implementa el almacenamiento de archivos multimedia, el 
 <div align="center">
 
 ![Journal Component Diagram](assets/img/software_architecture/journal_component_diagram.png)
-*Figura 57. Component Diagram (C4 Model) del bounded context Journal dentro del container Web Services API.*
+*Figura 62. Component Diagram (C4 Model) del bounded context Journal dentro del container Web Services API.*
 
 </div>
 
-El diagrama refleja la separación CQRS: `JournalController` despacha hacia dos grupos de componentes vía `IMediator` — los **Journal Command Handlers** (escritura, vía `IBaseRepository<T>` + Unit of Work) y los **Journal Query Handlers** (lectura, directo contra la base de datos con joins). Los Command Handlers disparan además el reindexado de búsqueda (`JournalSearchIndexer`), llaman a `GeminiService` (AI Assistant) para generar la respuesta empática de cada entrada, y declaran una invalidación de caché de Analytics que hoy es un stub sin efecto. La subida de archivos pasa por `FileStorageService` hacia Cloudinary; la alternativa local existe en el código pero no está registrada (Figura 57).
+El diagrama refleja la separación CQRS: `JournalController` despacha hacia dos grupos de componentes vía `IMediator` — los **Journal Command Handlers** (escritura, vía `IBaseRepository<T>` + Unit of Work) y los **Journal Query Handlers** (lectura, directo contra la base de datos con joins). Los Command Handlers disparan además el reindexado de búsqueda (`JournalSearchIndexer`), llaman a `GeminiService` (AI Assistant) para generar la respuesta empática de cada entrada, y declaran una invalidación de caché de Analytics que hoy es un stub sin efecto. La subida de archivos pasa por `FileStorageService` hacia Cloudinary; la alternativa local existe en el código pero no está registrada (Figura 62).
 
 #### 2.6.2.6. Bounded Context Software Architecture Code Level Diagrams
 
@@ -2659,22 +2659,22 @@ El diagrama refleja la separación CQRS: `JournalController` despacha hacia dos 
 <div align="center">
 
 ![Journal Domain Layer Class Diagram](assets/img/software_architecture/journal_class_diagram.png)
-*Figura 58. Class Diagram (UML) del Domain Layer del bounded context Journal.*
+*Figura 63. Class Diagram (UML) del Domain Layer del bounded context Journal.*
 
 </div>
 
-`JournalEntry` es el agregado raíz, con colecciones navegables hacia `EntryTag` y `Media` (ambas con Foreign Key enforced y `DeleteBehavior.Cascade`). `EntryTag` es la tabla de asociación many-to-many hacia `Tag`. `JournalSearchToken` referencia a `JournalEntry` con FK enforced pero **sin colección inversa navegable** desde el agregado (se consulta directamente vía `AppDbContext.Set<JournalSearchToken>()`). `JournalSearchTokenizer` es un Domain Service estático sin estado (Figura 58).
+`JournalEntry` es el agregado raíz, con colecciones navegables hacia `EntryTag` y `Media` (ambas con Foreign Key enforced y `DeleteBehavior.Cascade`). `EntryTag` es la tabla de asociación many-to-many hacia `Tag`. `JournalSearchToken` referencia a `JournalEntry` con FK enforced pero **sin colección inversa navegable** desde el agregado (se consulta directamente vía `AppDbContext.Set<JournalSearchToken>()`). `JournalSearchTokenizer` es un Domain Service estático sin estado (Figura 63).
 
 ##### 2.6.2.6.2. Bounded Context Database Design Diagram
 
 <div align="center">
 
 ![Journal Database Diagram](assets/img/software_architecture/journal_database_diagram.png)
-*Figura 59. Database Diagram del bounded context Journal.*
+*Figura 64. Database Diagram del bounded context Journal.*
 
 </div>
 
-Las tablas `entry_tags`, `media` y `journal_search_tokens` tienen **Foreign Key física enforced** hacia `journal_entries.id`, todas con `ON DELETE CASCADE`. `entry_tags` además tiene FK enforced hacia `tags.id` y un índice único compuesto `(entry_id, tag_id)` que impide duplicar la misma etiqueta en la misma entrada. La columna `tags.user_id` **no tiene Foreign Key declarada** hacia `users.id` (relación lógica, nullable — permite tags globales del sistema cuando es `NULL`). `journal_entries.content` se almacena cifrado en reposo (AES) a nivel de aplicación, transparente para el esquema de base de datos (Figura 59).
+Las tablas `entry_tags`, `media` y `journal_search_tokens` tienen **Foreign Key física enforced** hacia `journal_entries.id`, todas con `ON DELETE CASCADE`. `entry_tags` además tiene FK enforced hacia `tags.id` y un índice único compuesto `(entry_id, tag_id)` que impide duplicar la misma etiqueta en la misma entrada. La columna `tags.user_id` **no tiene Foreign Key declarada** hacia `users.id` (relación lógica, nullable — permite tags globales del sistema cuando es `NULL`). `journal_entries.content` se almacena cifrado en reposo (AES) a nivel de aplicación, transparente para el esquema de base de datos (Figura 64).
 
 ---
 
@@ -2688,9 +2688,9 @@ Se identificaron además dos dependencias cruzadas reales hacia otros bounded co
 
 #### 2.6.3.1. Domain Layer
 
-El Domain Layer concentra el agregado raíz `Conversation` con sus `ChatMessage`, la entidad `AiFeedbackRating` para calificar contenido generado por IA, y `AiMetricLog`, que registra la telemetría de cada llamada al proveedor de IA (Tabla 29).
+El Domain Layer concentra el agregado raíz `Conversation` con sus `ChatMessage`, la entidad `AiFeedbackRating` para calificar contenido generado por IA, y `AiMetricLog`, que registra la telemetría de cada llamada al proveedor de IA (Tabla 30).
 
-**Tabla 29. Bounded Context: AI Assistant — Domain Layer.**
+**Tabla 30. Bounded Context: AI Assistant — Domain Layer.**
 
 | Clase | Tipo | Propósito | Atributos | Métodos | Relaciones |
 |---|---|---|---|---|---|
@@ -2699,9 +2699,9 @@ El Domain Layer concentra el agregado raíz `Conversation` con sus `ChatMessage`
 | `AiFeedbackRating` | Entity (implementa `IAuditableEntity`) | Representa la calificación (1-5) que un usuario da a una pieza de contenido generado por IA (insight de journal o sugerencia de hábito). | `Id: int`, `UserId: int`, `ContentId: int`, `ContentType: string` (`"journal"` / `"habit"`), `Rating: int`, `Comment: string?`, `CreatedAt/UpdatedAt: DateTimeOffset?` | *(anémica)* | Única por `(UserId, ContentId, ContentType)`; `ContentId` referencia lógicamente (sin FK) a `JournalEntry` o `Habit` según `ContentType` |
 | `AiMetricLog` | Entity | Registra telemetría operacional de cada llamada al proveedor de IA (latencia, éxito, longitudes de prompt/respuesta, error). **No está asociada a un usuario** — es un log de sistema, no de dominio de negocio. | `Id: int`, `Operation: string`, `LatencyMs: int`, `Success: bool`, `PromptLength: int`, `ResponseLength: int`, `ErrorMessage: string?`, `CreatedAt: DateTimeOffset` (default `UtcNow`, no nullable) | *(anémica)* | Escrita exclusivamente por `GeminiService` tras cada llamada a Gemini |
 
-El Aggregate Design Canvas de `Conversation` muestra cómo el agregado mantiene un intercambio coherente entre el usuario y el asistente aun cuando el proveedor de IA falla (Tabla 30).
+El Aggregate Design Canvas de `Conversation` muestra cómo el agregado mantiene un intercambio coherente entre el usuario y el asistente aun cuando el proveedor de IA falla (Tabla 31).
 
-**Tabla 30. Bounded Context: AI Assistant — Aggregate Design Canvas de `Conversation`.**
+**Tabla 31. Bounded Context: AI Assistant — Aggregate Design Canvas de `Conversation`.**
 
 | Sección | Contenido |
 |---|---|
@@ -2717,9 +2717,9 @@ El Aggregate Design Canvas de `Conversation` muestra cómo el agregado mantiene 
 
 #### 2.6.3.2. Interface Layer
 
-El Interface Layer expone el chat y la valoración de respuestas mediante `ChatController` y `AiFeedbackController`, que validan la longitud del mensaje y el contenido de la calificación antes de delegar en el Application Layer (Tabla 31).
+El Interface Layer expone el chat y la valoración de respuestas mediante `ChatController` y `AiFeedbackController`, que validan la longitud del mensaje y el contenido de la calificación antes de delegar en el Application Layer (Tabla 32).
 
-**Tabla 31. Bounded Context: AI Assistant — Interface Layer.**
+**Tabla 32. Bounded Context: AI Assistant — Interface Layer.**
 
 | Clase | Tipo | Propósito | Endpoints / Métodos | Relaciones |
 |---|---|---|---|---|
@@ -2730,9 +2730,9 @@ El Interface Layer expone el chat y la valoración de respuestas mediante `ChatC
 
 #### 2.6.3.3. Application Layer
 
-El Application Layer usa Application Services planos en lugar de Commands/Queries: `ChatService` orquesta la conversación con el asistente, `AiFeedbackService` gestiona las calificaciones, e `IAiService` abstrae al proveedor de IA generativa, consumido también por Journal (respuesta empática) y por Habits & Wellness (consejo de estrés y sugerencias de hábitos) (Tabla 32).
+El Application Layer usa Application Services planos en lugar de Commands/Queries: `ChatService` orquesta la conversación con el asistente, `AiFeedbackService` gestiona las calificaciones, e `IAiService` abstrae al proveedor de IA generativa, consumido también por Journal (respuesta empática) y por Habits & Wellness (consejo de estrés y sugerencias de hábitos) (Tabla 33).
 
-**Tabla 32. Bounded Context: AI Assistant — Application Layer.**
+**Tabla 33. Bounded Context: AI Assistant — Application Layer.**
 
 | Clase | Tipo | Propósito | Atributos / Métodos | Relaciones |
 |---|---|---|---|---|
@@ -2744,9 +2744,9 @@ El Application Layer usa Application Services planos en lugar de Commands/Querie
 
 #### 2.6.3.4. Infrastructure Layer
 
-El Infrastructure Layer implementa `ChatService` y `AiFeedbackService` directamente sobre `AppDbContext`, y `GeminiService`, que construye los prompts por caso de uso y llama a la API de Google Gemini, registrando cada llamada en `AiMetricLog` (Tabla 33).
+El Infrastructure Layer implementa `ChatService` y `AiFeedbackService` directamente sobre `AppDbContext`, y `GeminiService`, que construye los prompts por caso de uso y llama a la API de Google Gemini, registrando cada llamada en `AiMetricLog` (Tabla 34).
 
-**Tabla 33. Bounded Context: AI Assistant — Infrastructure Layer.**
+**Tabla 34. Bounded Context: AI Assistant — Infrastructure Layer.**
 
 | Clase | Tipo | Propósito | Atributos / Métodos | Relaciones |
 |---|---|---|---|---|
@@ -2761,11 +2761,11 @@ El Infrastructure Layer implementa `ChatService` y `AiFeedbackService` directame
 <div align="center">
 
 ![AI Assistant Component Diagram](assets/img/software_architecture/assistant_component_diagram.png)
-*Figura 60. Component Diagram (C4 Model) del bounded context AI Assistant dentro del container Web Services API.*
+*Figura 65. Component Diagram (C4 Model) del bounded context AI Assistant dentro del container Web Services API.*
 
 </div>
 
-El diagrama muestra `ChatController` y `AiFeedbackController` delegando directamente en sus respectivos Application Services (sin Mediator). `GeminiService` aparece como un componente central consumido no solo por `ChatService`, sino también desde Journal y desde Habits & Wellness, reflejando su rol de servicio transversal de IA; la relación con ambos es en los dos sentidos, ya que `AiFeedbackService` también cruza el límite del bounded context para validar, leyendo directamente sus tablas, que el contenido calificado existe en Journal o en Habits & Wellness (Figura 60).
+El diagrama muestra `ChatController` y `AiFeedbackController` delegando directamente en sus respectivos Application Services (sin Mediator). `GeminiService` aparece como un componente central consumido no solo por `ChatService`, sino también desde Journal y desde Habits & Wellness, reflejando su rol de servicio transversal de IA; la relación con ambos es en los dos sentidos, ya que `AiFeedbackService` también cruza el límite del bounded context para validar, leyendo directamente sus tablas, que el contenido calificado existe en Journal o en Habits & Wellness (Figura 65).
 
 #### 2.6.3.6. Bounded Context Software Architecture Code Level Diagrams
 
@@ -2774,22 +2774,22 @@ El diagrama muestra `ChatController` y `AiFeedbackController` delegando directam
 <div align="center">
 
 ![AI Assistant Domain Layer Class Diagram](assets/img/software_architecture/assistant_class_diagram.png)
-*Figura 61. Class Diagram (UML) del Domain Layer del bounded context AI Assistant.*
+*Figura 66. Class Diagram (UML) del Domain Layer del bounded context AI Assistant.*
 
 </div>
 
-`Conversation` es el agregado raíz del módulo Chat, con una colección navegable de `ChatMessage` (FK enforced, cascade). `AiFeedbackRating` y `AiMetricLog` son entidades independientes, sin relaciones de asociación declaradas hacia el resto del modelo — sus referencias a contenido de otros bounded contexts (`ContentId`, y en `AiFeedbackRating` implícitamente `UserId`) son lógicas, no navegables (Figura 61).
+`Conversation` es el agregado raíz del módulo Chat, con una colección navegable de `ChatMessage` (FK enforced, cascade). `AiFeedbackRating` y `AiMetricLog` son entidades independientes, sin relaciones de asociación declaradas hacia el resto del modelo — sus referencias a contenido de otros bounded contexts (`ContentId`, y en `AiFeedbackRating` implícitamente `UserId`) son lógicas, no navegables (Figura 66).
 
 ##### 2.6.3.6.2. Bounded Context Database Design Diagram
 
 <div align="center">
 
 ![AI Assistant Database Diagram](assets/img/software_architecture/assistant_database_diagram.png)
-*Figura 62. Database Diagram del bounded context AI Assistant.*
+*Figura 67. Database Diagram del bounded context AI Assistant.*
 
 </div>
 
-`chat_messages` tiene **Foreign Key física enforced** hacia `conversations.id` con `ON DELETE CASCADE`. `conversations`, `ai_feedback_ratings` y `ai_metric_logs` **no tienen ninguna Foreign Key declarada** hacia `users.id` (relación lógica vía columna `user_id`) — y `ai_metric_logs` ni siquiera tiene columna `user_id`, al ser un log de sistema. `ai_feedback_ratings` tiene un índice único compuesto `(user_id, content_id, content_type)` que garantiza una sola calificación por usuario y contenido (Figura 62).
+`chat_messages` tiene **Foreign Key física enforced** hacia `conversations.id` con `ON DELETE CASCADE`. `conversations`, `ai_feedback_ratings` y `ai_metric_logs` **no tienen ninguna Foreign Key declarada** hacia `users.id` (relación lógica vía columna `user_id`) — y `ai_metric_logs` ni siquiera tiene columna `user_id`, al ser un log de sistema. `ai_feedback_ratings` tiene un índice único compuesto `(user_id, content_id, content_type)` que garantiza una sola calificación por usuario y contenido (Figura 67).
 
 ---
 
@@ -2803,7 +2803,7 @@ También destaca un patrón de **consistencia perezosa** (*lazy consistency*): `
 
 #### 2.6.4.1. Domain Layer
 
-**Tabla 34. Bounded Context: Habits & Wellness — Domain Layer.**
+**Tabla 35. Bounded Context: Habits & Wellness — Domain Layer.**
 
 | Clase | Tipo | Propósito | Atributos | Métodos | Relaciones |
 |---|---|---|---|---|---|
@@ -2818,11 +2818,11 @@ También destaca un patrón de **consistencia perezosa** (*lazy consistency*): `
 | `WellnessExercise` | Entity (implementa `IAuditableEntity`) | Representa un ejercicio de bienestar (respiración o meditación) editable sin necesidad de release del cliente. Campos de respiración (`InhaleSeconds`, `HoldSeconds`, etc.) y de meditación (`AudioUrl`) son mutuamente excluyentes según `Type`. | `Id: int`, `Type: string` (`"breathing"`/`"meditation"`), `Name/Description: string`, `DurationSeconds: int`, `InhaleSeconds/HoldSeconds/ExhaleSeconds/HoldAfterExhaleSeconds/Cycles: int?`, `AudioUrl: string?`, `IsActive: bool`, `SortOrder: int`, `CreatedAt/UpdatedAt` | *(anémica)* | Sin relaciones hacia otras entidades |
 | `WellnessContentError` | Domain Error Enum | Códigos de error para el catálogo de ejercicios. | — | `ExerciseNotFound`, `InvalidType` | Usado por los Handlers de `WellnessContent` |
 
-**Nota:** `WellnessEngine` no define entidades ni Value Objects propios — opera exclusivamente sobre `Habit` (mismo bounded context) y `JournalEntry` (Journal, dependencia cruzada) (Tabla 34).
+**Nota:** `WellnessEngine` no define entidades ni Value Objects propios — opera exclusivamente sobre `Habit` (mismo bounded context) y `JournalEntry` (Journal, dependencia cruzada) (Tabla 35).
 
-El Aggregate Design Canvas de `Habit` explica cómo se mantiene la racha y quién puede pausar un hábito, incluido el ajuste automático por nivel de estrés (Tabla 35).
+El Aggregate Design Canvas de `Habit` explica cómo se mantiene la racha y quién puede pausar un hábito, incluido el ajuste automático por nivel de estrés (Tabla 36).
 
-**Tabla 35. Bounded Context: Habits & Wellness — Aggregate Design Canvas de `Habit`.**
+**Tabla 36. Bounded Context: Habits & Wellness — Aggregate Design Canvas de `Habit`.**
 
 | Sección | Contenido |
 |---|---|
@@ -2838,9 +2838,9 @@ El Aggregate Design Canvas de `Habit` explica cómo se mantiene la racha y quié
 
 #### 2.6.4.2. Interface Layer
 
-El Interface Layer expone hábitos, registros de cumplimiento, el chequeo de estrés y el catálogo de ejercicios de bienestar mediante `HabitsController`, `HabitLogsController`, `WellnessController` y `WellnessExercisesController` —este último con administración restringida a roles de IAM— (Tabla 36).
+El Interface Layer expone hábitos, registros de cumplimiento, el chequeo de estrés y el catálogo de ejercicios de bienestar mediante `HabitsController`, `HabitLogsController`, `WellnessController` y `WellnessExercisesController` —este último con administración restringida a roles de IAM— (Tabla 37).
 
-**Tabla 36. Bounded Context: Habits & Wellness — Interface Layer.**
+**Tabla 37. Bounded Context: Habits & Wellness — Interface Layer.**
 
 | Clase | Tipo | Propósito | Endpoints / Métodos | Relaciones |
 |---|---|---|---|---|
@@ -2854,9 +2854,9 @@ El Interface Layer expone hábitos, registros de cumplimiento, el chequeo de est
 
 #### 2.6.4.3. Application Layer
 
-El Application Layer combina Application Services para hábitos, logs y el chequeo de estrés —`WellnessService` lee entradas del diario para calcular el nivel de estrés y pausar o reanudar hábitos— con Commands/Queries vía Mediator para el catálogo de ejercicios de bienestar (Tabla 37).
+El Application Layer combina Application Services para hábitos, logs y el chequeo de estrés —`WellnessService` lee entradas del diario para calcular el nivel de estrés y pausar o reanudar hábitos— con Commands/Queries vía Mediator para el catálogo de ejercicios de bienestar (Tabla 38).
 
-**Tabla 37. Bounded Context: Habits & Wellness — Application Layer.**
+**Tabla 38. Bounded Context: Habits & Wellness — Application Layer.**
 
 | Clase | Tipo | Propósito | Atributos / Métodos | Relaciones |
 |---|---|---|---|---|
@@ -2875,14 +2875,14 @@ El Application Layer combina Application Services para hábitos, logs y el chequ
 
 #### 2.6.4.4. Infrastructure Layer
 
-**Tabla 38. Bounded Context: Habits & Wellness — Infrastructure Layer.**
+**Tabla 39. Bounded Context: Habits & Wellness — Infrastructure Layer.**
 
 | Clase | Tipo | Propósito | Atributos / Métodos | Relaciones |
 |---|---|---|---|---|
 | `HabitRepository` | Repository (EF Core) | Implementa `IHabitRepository` sobre `AppDbContext`, extendiendo `BaseRepository<Habit>`. | `FindByUserIdAsync(userId)`, `FindByIdAndUserIdAsync(id, userId)` | Implementa `IHabitRepository`; hereda de `BaseRepository<Habit>` |
 | `HabitCompletionLogRepository` | Repository (EF Core) | Implementa `IHabitCompletionLogRepository` sobre `AppDbContext`, extendiendo `BaseRepository<HabitCompletionLog>`. `FindByUserIdAsync` resuelve primero los `HabitId` del usuario y luego filtra los logs por esos IDs (no hay FK directa `UserId` en la tabla de logs). | `FindByHabitIdAsync(habitId)`, `FindByUserIdAsync(userId)` | Implementa `IHabitCompletionLogRepository`; hereda de `BaseRepository<HabitCompletionLog>` |
 
-**Nota:** `WellnessEngine` y `WellnessContent` no tienen clases de Infrastructure propias — `WellnessService` y los Handlers de `WellnessContent` acceden a `AppDbContext` directamente desde el Application Layer, sin una capa de Repository intermedia (Tabla 38).
+**Nota:** `WellnessEngine` y `WellnessContent` no tienen clases de Infrastructure propias — `WellnessService` y los Handlers de `WellnessContent` acceden a `AppDbContext` directamente desde el Application Layer, sin una capa de Repository intermedia (Tabla 39).
 
 ---
 
@@ -2891,11 +2891,11 @@ El Application Layer combina Application Services para hábitos, logs y el chequ
 <div align="center">
 
 ![Habits & Wellness Component Diagram](assets/img/software_architecture/wellness_component_diagram.png)
-*Figura 63. Component Diagram (C4 Model) del bounded context Habits & Wellness dentro del container Web Services API.*
+*Figura 68. Component Diagram (C4 Model) del bounded context Habits & Wellness dentro del container Web Services API.*
 
 </div>
 
-El diagrama muestra los tres módulos como grupos de componentes diferenciados: `HabitsController`/`HabitLogsController` delegando en sus Command/Query Services (con `IHabitRepository`/`IHabitCompletionLogRepository` de por medio), `WellnessController` delegando en `WellnessService` (que cruza hacia Journal y hacia `GeminiService`), y `WellnessExercisesController` delegando en sus Handlers vía Mediator. Se muestran explícitamente las tres dependencias cruzadas: hacia AI Assistant (sugerencias y consejos) y hacia Journal (lectura de entradas para estimar estrés) (Figura 63).
+El diagrama muestra los tres módulos como grupos de componentes diferenciados: `HabitsController`/`HabitLogsController` delegando en sus Command/Query Services (con `IHabitRepository`/`IHabitCompletionLogRepository` de por medio), `WellnessController` delegando en `WellnessService` (que cruza hacia Journal y hacia `GeminiService`), y `WellnessExercisesController` delegando en sus Handlers vía Mediator. Se muestran explícitamente las tres dependencias cruzadas: hacia AI Assistant (sugerencias y consejos) y hacia Journal (lectura de entradas para estimar estrés) (Figura 68).
 
 #### 2.6.4.6. Bounded Context Software Architecture Code Level Diagrams
 
@@ -2904,22 +2904,22 @@ El diagrama muestra los tres módulos como grupos de componentes diferenciados: 
 <div align="center">
 
 ![Habits & Wellness Domain Layer Class Diagram](assets/img/software_architecture/wellness_class_diagram.png)
-*Figura 64. Class Diagram (UML) del Domain Layer del bounded context Habits & Wellness.*
+*Figura 69. Class Diagram (UML) del Domain Layer del bounded context Habits & Wellness.*
 
 </div>
 
-`Habit` es el agregado raíz con una colección de `HabitCompletionLog` sin navegación inversa (la FK existe en base de datos, pero el modelo de objetos solo navega en un sentido). `CachedHabitSuggestion` y `WellnessExercise` son entidades independientes sin relaciones declaradas. `IHabitRepository` e `IHabitCompletionLogRepository` extienden el repositorio genérico del Shared Kernel (Figura 64).
+`Habit` es el agregado raíz con una colección de `HabitCompletionLog` sin navegación inversa (la FK existe en base de datos, pero el modelo de objetos solo navega en un sentido). `CachedHabitSuggestion` y `WellnessExercise` son entidades independientes sin relaciones declaradas. `IHabitRepository` e `IHabitCompletionLogRepository` extienden el repositorio genérico del Shared Kernel (Figura 69).
 
 ##### 2.6.4.6.2. Bounded Context Database Design Diagram
 
 <div align="center">
 
 ![Habits & Wellness Database Diagram](assets/img/software_architecture/wellness_database_diagram.png)
-*Figura 65. Database Diagram del bounded context Habits & Wellness.*
+*Figura 70. Database Diagram del bounded context Habits & Wellness.*
 
 </div>
 
-`habit_completion_logs` tiene **Foreign Key física enforced** hacia `habits.id` con `ON DELETE CASCADE`. `habits` y `cached_habit_suggestions` **no tienen Foreign Key declarada** hacia `users.id` (relación lógica). `cached_habit_suggestions` tiene índice único por `user_id` (una sola caché vigente por usuario). `wellness_exercises` no tiene relación con ninguna otra tabla de este bounded context — es un catálogo independiente (Figura 65).
+`habit_completion_logs` tiene **Foreign Key física enforced** hacia `habits.id` con `ON DELETE CASCADE`. `habits` y `cached_habit_suggestions` **no tienen Foreign Key declarada** hacia `users.id` (relación lógica). `cached_habit_suggestions` tiene índice único por `user_id` (una sola caché vigente por usuario). `wellness_exercises` no tiene relación con ninguna otra tabla de este bounded context — es un catálogo independiente (Figura 70).
 
 ---
 
@@ -2927,7 +2927,7 @@ El diagrama muestra los tres módulos como grupos de componentes diferenciados: 
 
 El bounded context **Analytics & Reporting** no tiene capas Domain, Application ni Infrastructure propias. Está formado por una sola clase, `AnalyticsController`, que lee directamente las entidades de Journal (`JournalEntry`) y de Habits & Wellness (`Habit`, `HabitCompletionLog`) y calcula todo en cada petición, sin caché ni tablas propias.
 
-**Tabla 39. Bounded Context: Analytics & Reporting.**
+**Tabla 40. Bounded Context: Analytics & Reporting.**
 
 | Clase | Tipo | Propósito | Detalle |
 |---|---|---|---|
@@ -2942,11 +2942,11 @@ No existen `AnalyticsCache`, `WordCloud`, handlers CQRS, caché Redis ni un `Ana
 <div align="center">
 
 ![Analytics & Reporting Component Diagram](assets/img/software_architecture/analytics_reporting_component_diagram.png)
-*Figura 66. Component Diagram (C4 Model) del bounded context Analytics & Reporting dentro del container Web Services API.*
+*Figura 71. Component Diagram (C4 Model) del bounded context Analytics & Reporting dentro del container Web Services API.*
 
 </div>
 
-El diagrama muestra un único componente, `AnalyticsController`, que lee directamente las tablas de Journal y de Habits & Wellness (sin pasar por un repositorio ni por Cortex.Mediator) y usa la librería QuestPDF para generar el reporte en PDF. No hay invalidador de caché activo ni dependencia hacia AI Assistant (Figura 66).
+El diagrama muestra un único componente, `AnalyticsController`, que lee directamente las tablas de Journal y de Habits & Wellness (sin pasar por un repositorio ni por Cortex.Mediator) y usa la librería QuestPDF para generar el reporte en PDF. No hay invalidador de caché activo ni dependencia hacia AI Assistant (Figura 71).
 
 #### 2.6.5.6. Bounded Context Software Architecture Code Level Diagrams
 
@@ -2955,22 +2955,22 @@ El diagrama muestra un único componente, `AnalyticsController`, que lee directa
 <div align="center">
 
 ![Analytics & Reporting Domain Layer Class Diagram](assets/img/software_architecture/analytics_reporting_class_diagram.png)
-*Figura 67. Class Diagram (UML) del Domain Layer del bounded context Analytics & Reporting.*
+*Figura 72. Class Diagram (UML) del Domain Layer del bounded context Analytics & Reporting.*
 
 </div>
 
-El contexto no tiene Domain Layer propio: el diagrama muestra `AnalyticsController` y, en gris, las clases externas que lee directamente (`JournalEntry`, `Habit`, `HabitCompletionLog`) para construir el dashboard y los reportes (Figura 67).
+El contexto no tiene Domain Layer propio: el diagrama muestra `AnalyticsController` y, en gris, las clases externas que lee directamente (`JournalEntry`, `Habit`, `HabitCompletionLog`) para construir el dashboard y los reportes (Figura 72).
 
 ##### 2.6.5.6.2. Bounded Context Database Design Diagram
 
 <div align="center">
 
 ![Analytics & Reporting Database Diagram](assets/img/software_architecture/analytics_reporting_database_diagram.png)
-*Figura 68. Database Diagram del bounded context Analytics & Reporting.*
+*Figura 73. Database Diagram del bounded context Analytics & Reporting.*
 
 </div>
 
-El bounded context Analytics & Reporting no tiene tablas propias: el dashboard, el CSV y el PDF se calculan en cada petición a partir de `journal_entries`, `habits` y `habit_completion_logs`, tablas que pertenecen a Journal y a Habits & Wellness. Las tablas `analytics_caches` y `word_clouds` no existen en la base de datos (Figura 68).
+El bounded context Analytics & Reporting no tiene tablas propias: el dashboard, el CSV y el PDF se calculan en cada petición a partir de `journal_entries`, `habits` y `habit_completion_logs`, tablas que pertenecen a Journal y a Habits & Wellness. Las tablas `analytics_caches` y `word_clouds` no existen en la base de datos (Figura 73).
 
 ---
 
@@ -2980,9 +2980,9 @@ El bounded context **Notifications** es responsable únicamente de la bandeja in
 
 #### 2.6.6.1. Domain Layer
 
-El Domain Layer concentra la única entidad del bounded context. No define un repository interface propio: al ser operaciones simples de consulta/escritura, el Interface Layer y la implementación del puerto de notificación acceden directamente a `AppDbContext`, sin una capa de repositorio intermedia (Tabla 40).
+El Domain Layer concentra la única entidad del bounded context. No define un repository interface propio: al ser operaciones simples de consulta/escritura, el Interface Layer y la implementación del puerto de notificación acceden directamente a `AppDbContext`, sin una capa de repositorio intermedia (Tabla 41).
 
-**Tabla 40. Bounded Context: Notifications — Domain Layer.**
+**Tabla 41. Bounded Context: Notifications — Domain Layer.**
 
 | Clase | Tipo | Propósito | Atributos | Métodos | Relaciones |
 |---|---|---|---|---|---|
@@ -2990,9 +2990,9 @@ El Domain Layer concentra la única entidad del bounded context. No define un re
 
 #### 2.6.6.2. Interface Layer
 
-El Interface Layer expone la bandeja de notificaciones como un único controlador REST, que para las operaciones de consulta/escritura simple actúa también como su propio orquestador (sin pasar por un Application Service intermedio) (Tabla 41).
+El Interface Layer expone la bandeja de notificaciones como un único controlador REST, que para las operaciones de consulta/escritura simple actúa también como su propio orquestador (sin pasar por un Application Service intermedio) (Tabla 42).
 
-**Tabla 41. Bounded Context: Notifications — Interface Layer.**
+**Tabla 42. Bounded Context: Notifications — Interface Layer.**
 
 | Clase | Tipo | Propósito | Endpoints / Métodos | Relaciones |
 |---|---|---|---|---|
@@ -3000,9 +3000,9 @@ El Interface Layer expone la bandeja de notificaciones como un único controlado
 
 #### 2.6.6.3. Application Layer
 
-El Application Layer de este bounded context se reduce, por diseño, a un único puerto y su implementación directa (ambos viven en `Application/`, sin una clase de Infrastructure separada): la lógica de negocio real de Notifications —crear una notificación y, si corresponde, su envío por correo— vive en `NotificationService`, detrás del puerto `INotificationService`, mientras que las operaciones de simple consulta/escritura del inbox quedan resueltas en el Interface Layer, tal como se explica en la introducción de esta sección (Tabla 42).
+El Application Layer de este bounded context se reduce, por diseño, a un único puerto y su implementación directa (ambos viven en `Application/`, sin una clase de Infrastructure separada): la lógica de negocio real de Notifications —crear una notificación y, si corresponde, su envío por correo— vive en `NotificationService`, detrás del puerto `INotificationService`, mientras que las operaciones de simple consulta/escritura del inbox quedan resueltas en el Interface Layer, tal como se explica en la introducción de esta sección (Tabla 43).
 
-**Tabla 42. Bounded Context: Notifications — Application Layer.**
+**Tabla 43. Bounded Context: Notifications — Application Layer.**
 
 | Clase | Tipo | Propósito | Atributos / Métodos | Relaciones |
 |---|---|---|---|---|
@@ -3011,11 +3011,11 @@ El Application Layer de este bounded context se reduce, por diseño, a un único
 
 #### 2.6.6.4. Infrastructure Layer
 
-**Tabla 43. Bounded Context: Notifications — Infrastructure Layer.**
+**Tabla 44. Bounded Context: Notifications — Infrastructure Layer.**
 
 | Clase | Tipo | Observación |
 |---|---|---|
-| — | — | No existe una clase de Infrastructure propia: `NotificationService`, la implementación concreta de `INotificationService`, vive en `Application/Services/` (Tabla 42). |
+| — | — | No existe una clase de Infrastructure propia: `NotificationService`, la implementación concreta de `INotificationService`, vive en `Application/Services/` (Tabla 43). |
 
 ---
 
@@ -3024,11 +3024,11 @@ El Application Layer de este bounded context se reduce, por diseño, a un único
 <div align="center">
 
 ![Notifications Component Diagram](assets/img/software_architecture/notifications_component_diagram.png)
-*Figura 69. Component Diagram (C4 Model) del bounded context Notifications dentro del container Web Services API.*
+*Figura 74. Component Diagram (C4 Model) del bounded context Notifications dentro del container Web Services API.*
 
 </div>
 
-El diagrama muestra `NotificationsController` accediendo directamente a la base de datos para las operaciones de bandeja, y `NotificationService` como el único componente que crea una `Notification`, consumido hoy solo desde Support. FCM, `DeviceToken` y el job de recordatorios aparecen en gris y punteado como planificados (Figura 69).
+El diagrama muestra `NotificationsController` accediendo directamente a la base de datos para las operaciones de bandeja, y `NotificationService` como el único componente que crea una `Notification`, consumido hoy solo desde Support. FCM, `DeviceToken` y el job de recordatorios aparecen en gris y punteado como planificados (Figura 74).
 
 #### 2.6.6.6. Bounded Context Software Architecture Code Level Diagrams
 
@@ -3037,22 +3037,22 @@ El diagrama muestra `NotificationsController` accediendo directamente a la base 
 <div align="center">
 
 ![Notifications Domain Layer Class Diagram](assets/img/software_architecture/notifications_class_diagram.png)
-*Figura 70. Class Diagram (UML) del Domain Layer del bounded context Notifications.*
+*Figura 75. Class Diagram (UML) del Domain Layer del bounded context Notifications.*
 
 </div>
 
-El diagrama muestra la única entidad del bounded context, `Notification` (que implementa `IAuditableEntity`), y el puerto `INotificationService` que la crea. `DeviceToken` aparece en gris como clase planificada, sin contraparte real en el código (Figura 70).
+El diagrama muestra la única entidad del bounded context, `Notification` (que implementa `IAuditableEntity`), y el puerto `INotificationService` que la crea. `DeviceToken` aparece en gris como clase planificada, sin contraparte real en el código (Figura 75).
 
 ##### 2.6.6.6.2. Bounded Context Database Design Diagram
 
 <div align="center">
 
 ![Notifications Database Diagram](assets/img/software_architecture/notifications_database_diagram.png)
-*Figura 71. Database Diagram del bounded context Notifications.*
+*Figura 76. Database Diagram del bounded context Notifications.*
 
 </div>
 
-El bounded context Notifications persiste en una única tabla, `notifications`, sin Foreign Key física hacia `users` (`user_id` es una referencia lógica al bounded context IAM). La tabla `device_tokens` no existe en la base de datos: aparece en gris como planificada (Figura 71).
+El bounded context Notifications persiste en una única tabla, `notifications`, sin Foreign Key física hacia `users` (`user_id` es una referencia lógica al bounded context IAM). La tabla `device_tokens` no existe en la base de datos: aparece en gris como planificada (Figura 76).
 
 ---
 
@@ -3062,17 +3062,17 @@ El bounded context **Subscriptions** es responsable del plan de suscripción del
 
 #### 2.6.7.1. Domain Layer
 
-El Domain Layer se reduce a un único agregado anémico, sin repository interface propio: al tener una única suscripción por usuario y operaciones acotadas, `SubscriptionsController` accede directamente a `AppDbContext`, sin una capa de repositorio intermedia (Tabla 44).
+El Domain Layer se reduce a un único agregado anémico, sin repository interface propio: al tener una única suscripción por usuario y operaciones acotadas, `SubscriptionsController` accede directamente a `AppDbContext`, sin una capa de repositorio intermedia (Tabla 45).
 
-**Tabla 44. Bounded Context: Subscriptions — Domain Layer.**
+**Tabla 45. Bounded Context: Subscriptions — Domain Layer.**
 
 | Clase | Tipo | Propósito | Atributos | Métodos | Relaciones |
 |---|---|---|---|---|---|
 | `Subscription` | Aggregate Root (implementa `IAuditableEntity`) | Representa el estado de facturación de un usuario. Se decidió modelar un único agregado plano —sin una entidad separada de "transacción de pago"— porque el estado que MindFlow necesita conocer (plan, estado, identificadores del proveedor de pagos) cabe en un solo registro; el historial detallado de cobros queda delegado por completo al proveedor externo. | `Id: int`, `UserId: int` (único), `Plan: string` (`freemium` por defecto, o `premium`), `Status: string`, `StripeCustomerId: string?`, `StripeSubscriptionId: string?`, `CurrentPeriodEnd: DateTimeOffset?`, `CreatedAt/UpdatedAt: DateTimeOffset?` | *(entidad anémica — no tiene `Cancel()` ni `MarkPastDue()`; toda la lógica vive en `SubscriptionsController`)* | `UserId` es una referencia lógica al agregado `User` del bounded context IAM (sin FK física); único registro por usuario |
 
-El Aggregate Design Canvas de `Subscription` describe cómo cambia el plan del usuario y qué garantiza que solo un pago confirmado lo active (Tabla 45).
+El Aggregate Design Canvas de `Subscription` describe cómo cambia el plan del usuario y qué garantiza que solo un pago confirmado lo active (Tabla 46).
 
-**Tabla 45. Bounded Context: Subscriptions — Aggregate Design Canvas de `Subscription`.**
+**Tabla 46. Bounded Context: Subscriptions — Aggregate Design Canvas de `Subscription`.**
 
 | Sección | Contenido |
 |---|---|
@@ -3088,9 +3088,9 @@ El Aggregate Design Canvas de `Subscription` describe cómo cambia el plan del u
 
 #### 2.6.7.2. Interface Layer
 
-El Interface Layer expone los planes, la suscripción del usuario, el cambio de plan, el checkout, el webhook del proveedor de pagos y el plan de demostración como un único controlador REST, que contiene toda la lógica de negocio directamente (Tabla 46).
+El Interface Layer expone los planes, la suscripción del usuario, el cambio de plan, el checkout, el webhook del proveedor de pagos y el plan de demostración como un único controlador REST, que contiene toda la lógica de negocio directamente (Tabla 47).
 
-**Tabla 46. Bounded Context: Subscriptions — Interface Layer.**
+**Tabla 47. Bounded Context: Subscriptions — Interface Layer.**
 
 | Clase | Tipo | Propósito | Endpoints / Métodos | Relaciones |
 |---|---|---|---|---|
@@ -3098,15 +3098,15 @@ El Interface Layer expone los planes, la suscripción del usuario, el cambio de 
 
 #### 2.6.7.3. Application Layer
 
-**Tabla 47. Bounded Context: Subscriptions — Application Layer.**
+**Tabla 48. Bounded Context: Subscriptions — Application Layer.**
 
 | Clase | Tipo | Observación |
 |---|---|---|
-| — | — | No existe un Application Service ni un puerto (`ISubscriptionService`) propio para este bounded context: toda la lógica de facturación vive directamente en `SubscriptionsController` (Tabla 46). |
+| — | — | No existe un Application Service ni un puerto (`ISubscriptionService`) propio para este bounded context: toda la lógica de facturación vive directamente en `SubscriptionsController` (Tabla 47). |
 
 #### 2.6.7.4. Infrastructure Layer
 
-**Tabla 48. Bounded Context: Subscriptions — Infrastructure Layer.**
+**Tabla 49. Bounded Context: Subscriptions — Infrastructure Layer.**
 
 | Clase | Tipo | Observación |
 |---|---|---|
@@ -3119,11 +3119,11 @@ El Interface Layer expone los planes, la suscripción del usuario, el cambio de 
 <div align="center">
 
 ![Subscriptions Component Diagram](assets/img/software_architecture/subscriptions_component_diagram.png)
-*Figura 72. Component Diagram (C4 Model) del bounded context Subscriptions dentro del container Web Services API.*
+*Figura 77. Component Diagram (C4 Model) del bounded context Subscriptions dentro del container Web Services API.*
 
 </div>
 
-El diagrama muestra el flujo bidireccional con el proveedor de pagos: `SubscriptionsController` recibe tanto las peticiones del usuario como el webhook entrante del proveedor, y es el único componente de lógica de negocio del bounded context — no hay Application Service ni Infrastructure Service separados. Ningún otro contexto consulta el plan del usuario hoy (Figura 72).
+El diagrama muestra el flujo bidireccional con el proveedor de pagos: `SubscriptionsController` recibe tanto las peticiones del usuario como el webhook entrante del proveedor, y es el único componente de lógica de negocio del bounded context — no hay Application Service ni Infrastructure Service separados. Ningún otro contexto consulta el plan del usuario hoy (Figura 77).
 
 #### 2.6.7.6. Bounded Context Software Architecture Code Level Diagrams
 
@@ -3132,22 +3132,22 @@ El diagrama muestra el flujo bidireccional con el proveedor de pagos: `Subscript
 <div align="center">
 
 ![Subscriptions Domain Layer Class Diagram](assets/img/software_architecture/subscriptions_class_diagram.png)
-*Figura 73. Class Diagram (UML) del Domain Layer del bounded context Subscriptions.*
+*Figura 78. Class Diagram (UML) del Domain Layer del bounded context Subscriptions.*
 
 </div>
 
-El diagrama muestra el agregado anémico `Subscription` (que implementa `IAuditableEntity`), sin métodos de transición de estado propios, y `SubscriptionsController` como la única clase que lo modifica (Figura 73).
+El diagrama muestra el agregado anémico `Subscription` (que implementa `IAuditableEntity`), sin métodos de transición de estado propios, y `SubscriptionsController` como la única clase que lo modifica (Figura 78).
 
 ##### 2.6.7.6.2. Bounded Context Database Design Diagram
 
 <div align="center">
 
 ![Subscriptions Database Diagram](assets/img/software_architecture/subscriptions_database_diagram.png)
-*Figura 74. Database Diagram del bounded context Subscriptions.*
+*Figura 79. Database Diagram del bounded context Subscriptions.*
 
 </div>
 
-El bounded context Subscriptions persiste en una única tabla, `subscriptions`, sin Foreign Key física hacia `users` (`user_id` es una referencia lógica al bounded context IAM), con `current_period_end` como columna de vigencia del plan. El único índice real es el único sobre `user_id` (una suscripción por usuario); no existe índice sobre `stripe_customer_id`, columna que se guarda como dato derivado pero no se usa para buscar: el webhook localiza la suscripción únicamente por el `client_reference_id` de la sesión de checkout (Figura 74).
+El bounded context Subscriptions persiste en una única tabla, `subscriptions`, sin Foreign Key física hacia `users` (`user_id` es una referencia lógica al bounded context IAM), con `current_period_end` como columna de vigencia del plan. El único índice real es el único sobre `user_id` (una suscripción por usuario); no existe índice sobre `stripe_customer_id`, columna que se guarda como dato derivado pero no se usa para buscar: el webhook localiza la suscripción únicamente por el `client_reference_id` de la sesión de checkout (Figura 79).
 
 ---
 
@@ -3157,18 +3157,18 @@ El bounded context **Support** es responsable de los tickets de soporte que un u
 
 #### 2.6.8.1. Domain Layer
 
-El Domain Layer concentra las dos entidades del bounded context, sin repository interface propio: `SupportTicketsController` accede directamente a `AppDbContext`, sin una capa de repositorio intermedia (Tabla 49).
+El Domain Layer concentra las dos entidades del bounded context, sin repository interface propio: `SupportTicketsController` accede directamente a `AppDbContext`, sin una capa de repositorio intermedia (Tabla 50).
 
-**Tabla 49. Bounded Context: Support — Domain Layer.**
+**Tabla 50. Bounded Context: Support — Domain Layer.**
 
 | Clase | Tipo | Propósito | Atributos | Métodos | Relaciones |
 |---|---|---|---|---|---|
 | `SupportTicket` | Aggregate Root (implementa `IAuditableEntity`) | Representa un ticket de soporte levantado por un usuario. | `Id: int`, `OwnerId: int`, `AssigneeId: int?`, `Subject: string`, `Category: string` (por defecto `general`), `Priority: string` (por defecto `normal`), `Status: string` (por defecto `open`; texto libre, sin lista cerrada de valores), `CreatedAt/UpdatedAt: DateTimeOffset?` | *(entidad anémica; el ciclo de vida lo gestiona `SupportTicketsController`)* | `OwnerId`/`AssigneeId` son referencias lógicas al agregado `User` del bounded context IAM (sin FK física); colección de `SupportMessage` |
 | `SupportMessage` | Entity (implementa `IAuditableEntity`) | Representa un mensaje del hilo de un ticket. | `Id: int`, `TicketId: int`, `AuthorId: int`, `IsStaff: bool`, `Body: string`, `CreatedAt/UpdatedAt: DateTimeOffset?` | *(anémica)* | FK física hacia `SupportTicket` con `ON DELETE CASCADE`: se borra junto con su ticket |
 
-El Aggregate Design Canvas de `SupportTicket` describe la conversación entre el usuario y el equipo de soporte, y quién puede actuar sobre cada ticket (Tabla 50).
+El Aggregate Design Canvas de `SupportTicket` describe la conversación entre el usuario y el equipo de soporte, y quién puede actuar sobre cada ticket (Tabla 51).
 
-**Tabla 50. Bounded Context: Support — Aggregate Design Canvas de `SupportTicket`.**
+**Tabla 51. Bounded Context: Support — Aggregate Design Canvas de `SupportTicket`.**
 
 | Sección | Contenido |
 |---|---|
@@ -3184,9 +3184,9 @@ El Aggregate Design Canvas de `SupportTicket` describe la conversación entre el
 
 #### 2.6.8.2. Interface Layer
 
-El Interface Layer expone la creación, consulta, respuesta y gestión de tickets como un único controlador REST, que contiene toda la lógica directamente (Tabla 51).
+El Interface Layer expone la creación, consulta, respuesta y gestión de tickets como un único controlador REST, que contiene toda la lógica directamente (Tabla 52).
 
-**Tabla 51. Bounded Context: Support — Interface Layer.**
+**Tabla 52. Bounded Context: Support — Interface Layer.**
 
 | Clase | Tipo | Propósito | Endpoints / Métodos | Relaciones |
 |---|---|---|---|---|
@@ -3194,15 +3194,15 @@ El Interface Layer expone la creación, consulta, respuesta y gestión de ticket
 
 #### 2.6.8.3. Application Layer
 
-**Tabla 52. Bounded Context: Support — Application Layer.**
+**Tabla 53. Bounded Context: Support — Application Layer.**
 
 | Clase | Tipo | Observación |
 |---|---|---|
-| — | — | No existe un Application Service ni un puerto (`ISupportService`) propio: toda la lógica vive directamente en `SupportTicketsController` (Tabla 51). |
+| — | — | No existe un Application Service ni un puerto (`ISupportService`) propio: toda la lógica vive directamente en `SupportTicketsController` (Tabla 52). |
 
 #### 2.6.8.4. Infrastructure Layer
 
-**Tabla 53. Bounded Context: Support — Infrastructure Layer.**
+**Tabla 54. Bounded Context: Support — Infrastructure Layer.**
 
 | Clase | Tipo | Observación |
 |---|---|---|
@@ -3215,11 +3215,11 @@ El Interface Layer expone la creación, consulta, respuesta y gestión de ticket
 <div align="center">
 
 ![Support Component Diagram](assets/img/software_architecture/support_component_diagram.png)
-*Figura 75. Component Diagram (C4 Model) del bounded context Support dentro del container Web Services API.*
+*Figura 80. Component Diagram (C4 Model) del bounded context Support dentro del container Web Services API.*
 
 </div>
 
-El diagrama muestra `SupportTicketsController` como único componente del bounded context: persiste el ticket y sus mensajes directamente sobre `AppDbContext`, y llama a `INotificationService` (Notifications) al crear un ticket y al responder el staff. No hay `SupportService` ni correo de confirmación (Figura 75).
+El diagrama muestra `SupportTicketsController` como único componente del bounded context: persiste el ticket y sus mensajes directamente sobre `AppDbContext`, y llama a `INotificationService` (Notifications) al crear un ticket y al responder el staff. No hay `SupportService` ni correo de confirmación (Figura 80).
 
 #### 2.6.8.6. Bounded Context Software Architecture Code Level Diagrams
 
@@ -3228,22 +3228,22 @@ El diagrama muestra `SupportTicketsController` como único componente del bounde
 <div align="center">
 
 ![Support Domain Layer Class Diagram](assets/img/software_architecture/support_class_diagram.png)
-*Figura 76. Class Diagram (UML) del Domain Layer del bounded context Support.*
+*Figura 81. Class Diagram (UML) del Domain Layer del bounded context Support.*
 
 </div>
 
-El diagrama muestra las dos entidades del bounded context, `SupportTicket` (que implementa `IAuditableEntity`) y `SupportMessage`, ambas anémicas y sin métodos de transición de estado propios (Figura 76).
+El diagrama muestra las dos entidades del bounded context, `SupportTicket` (que implementa `IAuditableEntity`) y `SupportMessage`, ambas anémicas y sin métodos de transición de estado propios (Figura 81).
 
 ##### 2.6.8.6.2. Bounded Context Database Design Diagram
 
 <div align="center">
 
 ![Support Database Diagram](assets/img/software_architecture/support_database_diagram.png)
-*Figura 77. Database Diagram del bounded context Support.*
+*Figura 82. Database Diagram del bounded context Support.*
 
 </div>
 
-El bounded context Support persiste en dos tablas: `support_tickets`, sin Foreign Key física hacia `users` (`owner_id`/`assignee_id` son referencias lógicas al bounded context IAM); y `support_messages`, con Foreign Key física `ON DELETE CASCADE` hacia `support_tickets.id` (Figura 77).
+El bounded context Support persiste en dos tablas: `support_tickets`, sin Foreign Key física hacia `users` (`owner_id`/`assignee_id` son referencias lógicas al bounded context IAM); y `support_messages`, con Foreign Key física `ON DELETE CASCADE` hacia `support_tickets.id` (Figura 82).
 
 ---
 
@@ -3271,9 +3271,9 @@ La identidad visual de MindFlow busca transmitir calma emocional, confianza tecn
 - **Tipo:** Sans-serif humanista
 - **Uso:** Títulos, subtítulos, botones e interfaz general
 
-Se seleccionó por su alta legibilidad en pantallas pequeñas (crítico para el contexto móvil del proyecto), su trazo redondeado que transmite cercanía sin perder seriedad, y su amplia disponibilidad de pesos (Regular, Medium, SemiBold, Bold) que permite construir jerarquía tipográfica sin depender de una segunda familia tipográfica (Tabla 54).
+Se seleccionó por su alta legibilidad en pantallas pequeñas (crítico para el contexto móvil del proyecto), su trazo redondeado que transmite cercanía sin perder seriedad, y su amplia disponibilidad de pesos (Regular, Medium, SemiBold, Bold) que permite construir jerarquía tipográfica sin depender de una segunda familia tipográfica (Tabla 55).
 
-**Tabla 54. Style Guidelines — General Style Guidelines.**
+**Tabla 55. Style Guidelines — General Style Guidelines.**
 
 | Estilo | Peso | Uso |
 |---|---|---|
@@ -3285,18 +3285,18 @@ Se seleccionó por su alta legibilidad en pantallas pequeñas (crítico para el 
 
 **Colors**
 
-*Colores primarios* — representan calma emocional y confianza; se usan en botones principales, elementos interactivos y estados positivos (Tabla 55).
+*Colores primarios* — representan calma emocional y confianza; se usan en botones principales, elementos interactivos y estados positivos (Tabla 56).
 
-**Tabla 55. Style Guidelines — General Style Guidelines — Colores primarios.**
+**Tabla 56. Style Guidelines — General Style Guidelines — Colores primarios.**
 
 | Nombre | Hex | Uso |
 |---|---|---|
 | Calm Indigo | `#4C5FD5` | Acción principal, elementos activos, branding |
 | Serene Teal | `#45C7A3` | Estados positivos, progreso, hábitos completados |
 
-*Colores secundarios* — dan soporte y jerarquía visual sin competir con los primarios (Tabla 56).
+*Colores secundarios* — dan soporte y jerarquía visual sin competir con los primarios (Tabla 57).
 
-**Tabla 56. Style Guidelines — General Style Guidelines — Colores secundarios.**
+**Tabla 57. Style Guidelines — General Style Guidelines — Colores secundarios.**
 
 | Nombre | Hex | Uso |
 |---|---|---|
@@ -3304,9 +3304,9 @@ Se seleccionó por su alta legibilidad en pantallas pequeñas (crítico para el 
 | Neutral Fog | `#F4F6FA` | Fondos de sección, tarjetas |
 | Ink Gray | `#2B2D33` | Texto principal |
 
-*Colores de estado* — reservados exclusivamente para retroalimentación funcional, no decorativa (Tabla 57).
+*Colores de estado* — reservados exclusivamente para retroalimentación funcional, no decorativa (Tabla 58).
 
-**Tabla 57. Style Guidelines — General Style Guidelines — Colores de estado.**
+**Tabla 58. Style Guidelines — General Style Guidelines — Colores de estado.**
 
 | Nombre | Hex | Uso |
 |---|---|---|
@@ -3314,9 +3314,9 @@ Se seleccionó por su alta legibilidad en pantallas pequeñas (crítico para el 
 | Alert Amber | `#E0A73B` | Advertencias no críticas (p. ej. suscripción por vencer) |
 | Error Red | `#E5484D` | Errores de validación, fallos de red |
 
-*Colores de wireframe* — usados exclusivamente durante la etapa de baja fidelidad, para mantener el foco en estructura y no en estética final (Tabla 58).
+*Colores de wireframe* — usados exclusivamente durante la etapa de baja fidelidad, para mantener el foco en estructura y no en estética final (Tabla 59).
 
-**Tabla 58. Style Guidelines — General Style Guidelines — Colores de wireframe.**
+**Tabla 59. Style Guidelines — General Style Guidelines — Colores de wireframe.**
 
 | Nombre | Hex |
 |---|---|
@@ -3337,9 +3337,9 @@ Sistema de espaciado basado en múltiplos de 8px, consistente entre Landing Page
 
 **Communication Tone**
 
-El tono de comunicación de MindFlow se posiciona en cuatro dimensiones (Tabla 59).
+El tono de comunicación de MindFlow se posiciona en cuatro dimensiones (Tabla 60).
 
-**Tabla 59. Style Guidelines — General Style Guidelines — Communication Tone.**
+**Tabla 60. Style Guidelines — General Style Guidelines — Communication Tone.**
 
 | Dimensión | Posición de MindFlow |
 |---|---|
@@ -3371,9 +3371,9 @@ MindFlow combina tres tipos de organización visual, aplicados según el context
 - **Organización secuencial:** aplicada en flujos donde el usuario debe completar una serie de pasos, como el registro (Onboarding → Registro → Configuración de perfil) o la creación de una nueva entrada de diario (Selección de estado de ánimo → Redacción → Confirmación).
 - **Organización matricial:** utilizada en la sección de Analíticas, donde se cruzan distintas variables (estado de ánimo, fecha, hábitos completados) dentro de una misma vista para facilitar la comparación y el análisis de patrones.
 
-A nivel de categorización de contenido, se aplican los siguientes esquemas (Tabla 60):
+A nivel de categorización de contenido, se aplican los siguientes esquemas (Tabla 61):
 
-**Tabla 60. Information Architecture — Organization Systems.**
+**Tabla 61. Information Architecture — Organization Systems.**
 
 | Esquema | Dónde se aplica |
 |---|---|
@@ -3384,9 +3384,9 @@ A nivel de categorización de contenido, se aplican los siguientes esquemas (Tab
 
 #### 3.1.2.2. Labelling Systems
 
-Las etiquetas de MindFlow se definieron priorizando claridad y el menor número de palabras posible, manteniendo consistencia entre el Landing Page, la Mobile Application y el propio lenguaje ubicuo definido en el Capítulo II (Tabla 61).
+Las etiquetas de MindFlow se definieron priorizando claridad y el menor número de palabras posible, manteniendo consistencia entre el Landing Page, la Mobile Application y el propio lenguaje ubicuo definido en el Capítulo II (Tabla 62).
 
-**Tabla 61. Information Architecture — Labelling Systems.**
+**Tabla 62. Information Architecture — Labelling Systems.**
 
 | Etiqueta | Módulo asociado |
 |---|---|
@@ -3404,9 +3404,9 @@ Estas etiquetas se mantienen idénticas en todos los puntos de contacto (menú d
 
 #### 3.1.2.3. SEO Tags and Meta Tags
 
-Para el **Landing Page**, se definen las siguientes meta tags principales (Tabla 62):
+Para el **Landing Page**, se definen las siguientes meta tags principales (Tabla 63):
 
-**Tabla 62. Information Architecture — SEO Tags and Meta Tags.**
+**Tabla 63. Information Architecture — SEO Tags and Meta Tags.**
 
 | Tag | Valor |
 |---|---|
@@ -3416,9 +3416,9 @@ Para el **Landing Page**, se definen las siguientes meta tags principales (Tabla
 | Author | CogniTech |
 | Charset | UTF-8 |
 
-Para las **Mobile Applications**, al distribuirse a través de una app store, se definen adicionalmente los elementos de ASO (App Store Optimization) (Tabla 63):
+Para las **Mobile Applications**, al distribuirse a través de una app store, se definen adicionalmente los elementos de ASO (App Store Optimization) (Tabla 64):
 
-**Tabla 63. Information Architecture — SEO Tags and Meta Tags (2).**
+**Tabla 64. Information Architecture — SEO Tags and Meta Tags (2).**
 
 | Elemento ASO | Valor |
 |---|---|
@@ -3454,41 +3454,41 @@ Los wireframes representan la versión de baja fidelidad del Landing Page, enfoc
 
 **Página de inicio (index)**
 
-El recorrido de la página de inicio cubre el encabezado, la propuesta de valor, el problema que resuelve MindFlow, el funcionamiento del producto, las capturas de la aplicación, los beneficios, las analíticas, los planes y el pie de página (Figuras 78 a 81).
+El recorrido de la página de inicio cubre el encabezado, la propuesta de valor, el problema que resuelve MindFlow, el funcionamiento del producto, las capturas de la aplicación, los beneficios, las analíticas, los planes y el pie de página (Figuras 83 a 86).
 
 <div align="center">
 
 <img src="assets/img/landing_mockup/landing-wireframe-index-01.png" width="400"/>
 
-*Figura 78. Landing Page Wireframe (index): encabezado, Hero y El problema.*
+*Figura 83. Landing Page Wireframe (index): encabezado, Hero y El problema.*
 
 <img src="assets/img/landing_mockup/landing-wireframe-index-02.png" width="400"/>
 
-*Figura 79. Landing Page Wireframe (index): Cómo funciona, Capturas y Por qué MindFlow.*
+*Figura 84. Landing Page Wireframe (index): Cómo funciona, Capturas y Por qué MindFlow.*
 
 <img src="assets/img/landing_mockup/landing-wireframe-index-03.png" width="400"/>
 
-*Figura 80. Landing Page Wireframe (index): Beneficios y Analíticas.*
+*Figura 85. Landing Page Wireframe (index): Beneficios y Analíticas.*
 
 <img src="assets/img/landing_mockup/landing-wireframe-index-04.png" width="400"/>
 
-*Figura 81. Landing Page Wireframe (index): Planes, llamada a la acción y pie de página.*
+*Figura 86. Landing Page Wireframe (index): Planes, llamada a la acción y pie de página.*
 
 </div>
 
 **Página Nosotros**
 
-La página Nosotros presenta a CogniTech, su misión y visión, y la presentación de sus cinco integrantes (Figuras 82 y 83).
+La página Nosotros presenta a CogniTech, su misión y visión, y la presentación de sus cinco integrantes (Figuras 87 y 88).
 
 <div align="center">
 
 <img src="assets/img/landing_mockup/landing-wireframe-nosotros-01.png" width="400"/>
 
-*Figura 82. Landing Page Wireframe (Nosotros): encabezado, Misión, Visión y El equipo.*
+*Figura 87. Landing Page Wireframe (Nosotros): encabezado, Misión, Visión y El equipo.*
 
 <img src="assets/img/landing_mockup/landing-wireframe-nosotros-02.png" width="400"/>
 
-*Figura 83. Landing Page Wireframe (Nosotros): tarjetas del equipo, llamada a la acción y pie de página.*
+*Figura 88. Landing Page Wireframe (Nosotros): tarjetas del equipo, llamada a la acción y pie de página.*
 
 </div>
 
@@ -3499,41 +3499,41 @@ Los mock-ups representan la versión de alta fidelidad del Landing Page, aplican
 
 **Página de inicio (index)**
 
-La versión de alta fidelidad conserva la misma estructura validada en el wireframe (Figuras 84 a 87).
+La versión de alta fidelidad conserva la misma estructura validada en el wireframe (Figuras 89 a 92).
 
 <div align="center">
 
 <img src="assets/img/landing_mockup/landing-mockup-index-01.png" width="400"/>
 
-*Figura 84. Landing Page Mock-up (index): encabezado, Hero y El problema.*
+*Figura 89. Landing Page Mock-up (index): encabezado, Hero y El problema.*
 
 <img src="assets/img/landing_mockup/landing-mockup-index-02.png" width="400"/>
 
-*Figura 85. Landing Page Mock-up (index): Cómo funciona, Capturas y Por qué MindFlow.*
+*Figura 90. Landing Page Mock-up (index): Cómo funciona, Capturas y Por qué MindFlow.*
 
 <img src="assets/img/landing_mockup/landing-mockup-index-03.png" width="400"/>
 
-*Figura 86. Landing Page Mock-up (index): Beneficios y Analíticas.*
+*Figura 91. Landing Page Mock-up (index): Beneficios y Analíticas.*
 
 <img src="assets/img/landing_mockup/landing-mockup-index-04.png" width="400"/>
 
-*Figura 87. Landing Page Mock-up (index): Planes, llamada a la acción y pie de página.*
+*Figura 92. Landing Page Mock-up (index): Planes, llamada a la acción y pie de página.*
 
 </div>
 
 **Página Nosotros**
 
-La página Nosotros en alta fidelidad conserva la misma estructura validada en su wireframe (Figuras 88 y 89).
+La página Nosotros en alta fidelidad conserva la misma estructura validada en su wireframe (Figuras 93 y 94).
 
 <div align="center">
 
 <img src="assets/img/landing_mockup/landing-mockup-nosotros-01.png" width="400"/>
 
-*Figura 88. Landing Page Mock-up (Nosotros): encabezado, Misión, Visión y El equipo.*
+*Figura 93. Landing Page Mock-up (Nosotros): encabezado, Misión, Visión y El equipo.*
 
 <img src="assets/img/landing_mockup/landing-mockup-nosotros-02.png" width="400"/>
 
-*Figura 89. Landing Page Mock-up (Nosotros): tarjetas del equipo, llamada a la acción y pie de página.*
+*Figura 94. Landing Page Mock-up (Nosotros): tarjetas del equipo, llamada a la acción y pie de página.*
 
 </div>
 
@@ -3541,57 +3541,57 @@ La página Nosotros en alta fidelidad conserva la misma estructura validada en s
 
 #### 3.1.4.1. Mobile Applications Wireframes
 
-Los wireframes representan la versión de baja fidelidad de las pantallas de la Mobile Application de MindFlow. Fueron elaborados en Figma sobre el mismo frame de 360 × 800 px que los mock-ups de la sección 3.1.4.3, sin color ni contenido de marca, para validar la jerarquía de información y la disposición de cada pantalla antes de aplicar el sistema de diseño. Se presentan en el mismo orden de recorrido que los mock-ups (Figuras 90 a 101).
+Los wireframes representan la versión de baja fidelidad de las pantallas de la Mobile Application de MindFlow. Fueron elaborados en Figma sobre el mismo frame de 360 × 800 px que los mock-ups de la sección 3.1.4.3, sin color ni contenido de marca, para validar la jerarquía de información y la disposición de cada pantalla antes de aplicar el sistema de diseño. Se presentan en el mismo orden de recorrido que los mock-ups (Figuras 95 a 106).
 
 <div align="center">
 
 <img src="assets/img/movil_wireframes/App — 01 Login.png" alt="Wireframe - Login" width="220"/>
 
-*Figura 90. Wireframe - Login.*
+*Figura 95. Wireframe - Login.*
 
 <img src="assets/img/movil_wireframes/App — 02 Registro.png" alt="Wireframe - Registro" width="220"/>
 
-*Figura 91. Wireframe - Registro.*
+*Figura 96. Wireframe - Registro.*
 
 <img src="assets/img/movil_wireframes/App — 03 Inicio (Dashboard).png" alt="Wireframe - Inicio (Dashboard)" width="220"/>
 
-*Figura 92. Wireframe - Inicio (Dashboard).*
+*Figura 97. Wireframe - Inicio (Dashboard).*
 
 <img src="assets/img/movil_wireframes/App — 04 Diario (Historial emocional).png" alt="Wireframe - Diario (Historial emocional)" width="220"/>
 
-*Figura 93. Wireframe - Diario (Historial emocional).*
+*Figura 98. Wireframe - Diario (Historial emocional).*
 
 <img src="assets/img/movil_wireframes/App — 05 Hábitos · Mis Rutinas.png" alt="Wireframe - Hábitos: Mis Rutinas" width="220"/>
 
-*Figura 94. Wireframe - Hábitos: Mis Rutinas.*
+*Figura 99. Wireframe - Hábitos: Mis Rutinas.*
 
 <img src="assets/img/movil_wireframes/App — 06 Hábitos · Sugerencias de IA.png" alt="Wireframe - Hábitos: Sugerencias de IA" width="220"/>
 
-*Figura 95. Wireframe - Hábitos: Sugerencias de IA.*
+*Figura 100. Wireframe - Hábitos: Sugerencias de IA.*
 
 <img src="assets/img/movil_wireframes/App — 07 Analíticas · Resumen.png" alt="Wireframe - Analíticas: Resumen" width="220"/>
 
-*Figura 96. Wireframe - Analíticas: Resumen.*
+*Figura 101. Wireframe - Analíticas: Resumen.*
 
 <img src="assets/img/movil_wireframes/App — 08 Analíticas · Nube, tendencias y exportación.png" alt="Wireframe - Analíticas: Nube, tendencias y exportación" width="220"/>
 
-*Figura 97. Wireframe - Analíticas: Nube, tendencias y exportación.*
+*Figura 102. Wireframe - Analíticas: Nube, tendencias y exportación.*
 
 <img src="assets/img/movil_wireframes/App — 09 Ajustes · Perfil.png" alt="Wireframe - Ajustes: Perfil" width="220"/>
 
-*Figura 98. Wireframe - Ajustes: Perfil.*
+*Figura 103. Wireframe - Ajustes: Perfil.*
 
 <img src="assets/img/movil_wireframes/App — 10 Ajustes · Privacidad y experiencia.png" alt="Wireframe - Ajustes: Privacidad y experiencia" width="220"/>
 
-*Figura 99. Wireframe - Ajustes: Privacidad y experiencia.*
+*Figura 104. Wireframe - Ajustes: Privacidad y experiencia.*
 
 <img src="assets/img/movil_wireframes/App — 11 Ajustes · Suscripción, soporte y cuenta.png" alt="Wireframe - Ajustes: Suscripción, soporte y cuenta" width="220"/>
 
-*Figura 100. Wireframe - Ajustes: Suscripción, soporte y cuenta.*
+*Figura 105. Wireframe - Ajustes: Suscripción, soporte y cuenta.*
 
 <img src="assets/img/movil_wireframes/App — 12 Chat con MindFlow AI.png" alt="Wireframe - Chat con MindFlow AI" width="220"/>
 
-*Figura 101. Wireframe - Chat con MindFlow AI.*
+*Figura 106. Wireframe - Chat con MindFlow AI.*
 
 </div>
 
@@ -3599,76 +3599,76 @@ Los wireframes representan la versión de baja fidelidad de las pantallas de la 
 
 Un wireflow combina los wireframes de la sección 3.1.4.1 con el orden de navegación que sigue el usuario, mostrando en una sola fila las pantallas de baja fidelidad que recorre para cumplir un objetivo. A diferencia del diagrama de flujo abstracto de la sección 3.1.4.4 (que incluye decisiones del sistema y mensajes de error), el wireflow se queda solo en la secuencia de pantallas, en el mismo orden que cada User Flow.
 
-**User Flow 1: Acceder a MindFlow (Figura 102).**
+**User Flow 1: Acceder a MindFlow (Figura 107).**
 
 <p align="center">
 <img src="assets/img/movil_wireframes/App — 01 Login.png" alt="Wireframe - Login" width="160"/>
 <img src="assets/img/movil_wireframes/App — 02 Registro.png" alt="Wireframe - Registro" width="160"/>
 <img src="assets/img/movil_wireframes/App — 03 Inicio (Dashboard).png" alt="Wireframe - Inicio (Dashboard)" width="160"/>
 
-*Figura 102. Wireflow — User Flow 1: Acceder a MindFlow (Login → Registro → Inicio).*
+*Figura 107. Wireflow — User Flow 1: Acceder a MindFlow (Login → Registro → Inicio).*
 </p>
 
-**User Flow 2: Registrar cómo me siento y recibir apoyo de la IA (Figura 103).**
+**User Flow 2: Registrar cómo me siento y recibir apoyo de la IA (Figura 108).**
 
 <p align="center">
 <img src="assets/img/movil_wireframes/App — 03 Inicio (Dashboard).png" alt="Wireframe - Inicio (Dashboard)" width="160"/>
 <img src="assets/img/movil_wireframes/App — 12 Chat con MindFlow AI.png" alt="Wireframe - Chat con MindFlow AI" width="160"/>
 
-*Figura 103. Wireflow — User Flow 2: Registrar cómo me siento y recibir apoyo de la IA (Inicio → Chat con MindFlow AI).*
+*Figura 108. Wireflow — User Flow 2: Registrar cómo me siento y recibir apoyo de la IA (Inicio → Chat con MindFlow AI).*
 </p>
 
-**User Flow 3: Revisar mi historial emocional (Figura 104).**
+**User Flow 3: Revisar mi historial emocional (Figura 109).**
 
 <p align="center">
 <img src="assets/img/movil_wireframes/App — 03 Inicio (Dashboard).png" alt="Wireframe - Inicio (Dashboard)" width="160"/>
 <img src="assets/img/movil_wireframes/App — 04 Diario (Historial emocional).png" alt="Wireframe - Diario (Historial emocional)" width="160"/>
 
-*Figura 104. Wireflow — User Flow 3: Revisar mi historial emocional (Inicio → Diario).*
+*Figura 109. Wireflow — User Flow 3: Revisar mi historial emocional (Inicio → Diario).*
 </p>
 
-**User Flow 4: Gestionar mis hábitos según mi nivel de estrés (Figura 105).**
+**User Flow 4: Gestionar mis hábitos según mi nivel de estrés (Figura 110).**
 
 <p align="center">
 <img src="assets/img/movil_wireframes/App — 05 Hábitos · Mis Rutinas.png" alt="Wireframe - Hábitos: Mis Rutinas" width="160"/>
 <img src="assets/img/movil_wireframes/App — 06 Hábitos · Sugerencias de IA.png" alt="Wireframe - Hábitos: Sugerencias de IA" width="160"/>
 
-*Figura 105. Wireflow — User Flow 4: Gestionar mis hábitos según mi nivel de estrés (Mis Rutinas → Sugerencias de IA).*
+*Figura 110. Wireflow — User Flow 4: Gestionar mis hábitos según mi nivel de estrés (Mis Rutinas → Sugerencias de IA).*
 </p>
 
-**User Flow 5: Revisar mis analíticas y exportar un reporte (Figura 106).**
+**User Flow 5: Revisar mis analíticas y exportar un reporte (Figura 111).**
 
 <p align="center">
 <img src="assets/img/movil_wireframes/App — 07 Analíticas · Resumen.png" alt="Wireframe - Analíticas: Resumen" width="160"/>
 <img src="assets/img/movil_wireframes/App — 08 Analíticas · Nube, tendencias y exportación.png" alt="Wireframe - Analíticas: Nube, tendencias y exportación" width="160"/>
 <img src="assets/img/movil_wireframes/App — 11 Ajustes · Suscripción, soporte y cuenta.png" alt="Wireframe - Ajustes: Suscripción, soporte y cuenta" width="160"/>
 
-*Figura 106. Wireflow — User Flow 5: Revisar mis analíticas y exportar un reporte (Analíticas: Resumen → Analíticas: Nube, tendencias y exportación → Suscripción, al requerir Premium).*
+*Figura 111. Wireflow — User Flow 5: Revisar mis analíticas y exportar un reporte (Analíticas: Resumen → Analíticas: Nube, tendencias y exportación → Suscripción, al requerir Premium).*
 </p>
 
-**User Flow 6: Mejorar a MindFlow Premium (Figura 107).**
+**User Flow 6: Mejorar a MindFlow Premium (Figura 112).**
 
 <p align="center">
 <img src="assets/img/movil_wireframes/App — 11 Ajustes · Suscripción, soporte y cuenta.png" alt="Wireframe - Ajustes: Suscripción, soporte y cuenta" width="180"/>
 
-*Figura 107. Wireflow — User Flow 6: Mejorar a MindFlow Premium (Suscripción, soporte y cuenta).*
+*Figura 112. Wireflow — User Flow 6: Mejorar a MindFlow Premium (Suscripción, soporte y cuenta).*
 </p>
 
-**User Flow 7: Proteger mi privacidad y personalizar la aplicación (Figura 108).**
+**User Flow 7: Proteger mi privacidad y personalizar la aplicación (Figura 113).**
 
 <p align="center">
 <img src="assets/img/movil_wireframes/App — 09 Ajustes · Perfil.png" alt="Wireframe - Ajustes: Perfil" width="160"/>
 <img src="assets/img/movil_wireframes/App — 10 Ajustes · Privacidad y experiencia.png" alt="Wireframe - Ajustes: Privacidad y experiencia" width="160"/>
 
-*Figura 108. Wireflow — User Flow 7: Proteger mi privacidad y personalizar la aplicación (Perfil → Privacidad y experiencia).*
+*Figura 113. Wireflow — User Flow 7: Proteger mi privacidad y personalizar la aplicación (Perfil → Privacidad y experiencia).*
 </p>
 
-**User Flow 8: Pedir ayuda al soporte técnico (Figura 109).**
+**User Flow 8: Pedir ayuda al soporte técnico (Figura 114).**
 
 <p align="center">
 <img src="assets/img/movil_wireframes/App — 11 Ajustes · Suscripción, soporte y cuenta.png" alt="Wireframe - Ajustes: Suscripción, soporte y cuenta" width="180"/>
 
-*Figura 109. Wireflow — User Flow 8: Pedir ayuda al soporte técnico (Suscripción, soporte y cuenta).*
+*Figura 114. Wireflow — User Flow 8: Pedir ayuda al soporte técnico (Suscripción, soporte y cuenta).*
 </p>
 
 #### 3.1.4.3. Mobile Applications Mock-ups
@@ -3677,103 +3677,103 @@ Los mock-ups representan la versión de alta fidelidad de las pantallas de la Mo
 
 **Acceso a la aplicación**
 
-**El usuario inicia sesión con su cuenta de Google o con su correo electrónico y contraseña; desde esta pantalla también puede recuperar su contraseña o ir al registro (US01, US02, US03) (Figura 110)**
+**El usuario inicia sesión con su cuenta de Google o con su correo electrónico y contraseña; desde esta pantalla también puede recuperar su contraseña o ir al registro (US01, US02, US03) (Figura 115)**
 
 <p align="center">
 <img src="assets/img/mobile_mockups/login-mockup.png" alt="Mockup - Login" width="300"/>
 
-*Figura 110. Mockup - Login.*
+*Figura 115. Mockup - Login.*
 </p>
 
-**El usuario nuevo crea su cuenta con Google o completando su nombre, correo electrónico y contraseña, y acepta los Términos de Servicio y la Política de Privacidad (US01) (Figura 111)**
+**El usuario nuevo crea su cuenta con Google o completando su nombre, correo electrónico y contraseña, y acepta los Términos de Servicio y la Política de Privacidad (US01) (Figura 116)**
 
 <p align="center">
 <img src="assets/img/mobile_mockups/register-mockup.png" alt="Mockup - Registro" width="300"/>
 
-*Figura 111. Mockup - Registro.*
+*Figura 116. Mockup - Registro.*
 </p>
 
 **Registro emocional y navegación**
 
-**El usuario entra al Dashboard, escribe cómo se siente, elige una etiqueta de contexto y guarda el registro; MindFlow AI le responde con retroalimentación empática y debajo aparecen sus conversaciones recientes (US11, US12, US13, US14) (Figura 112)**
+**El usuario entra al Dashboard, escribe cómo se siente, elige una etiqueta de contexto y guarda el registro; MindFlow AI le responde con retroalimentación empática y debajo aparecen sus conversaciones recientes (US11, US12, US13, US14) (Figura 117)**
 
 <p align="center">
 <img src="assets/img/mobile_mockups/home-mockup.png" alt="Mockup - Home" width="300"/>
 
-*Figura 112. Mockup - Home.*
+*Figura 117. Mockup - Home.*
 </p>
 
-**El usuario conversa con MindFlow AI desde la pantalla de Chat para profundizar en cómo se siente; la IA responde con preguntas de seguimiento y sugerencias de autocuidado dentro de un mismo hilo de conversación (US12, US13) (Figura 113)**
+**El usuario conversa con MindFlow AI desde la pantalla de Chat para profundizar en cómo se siente; la IA responde con preguntas de seguimiento y sugerencias de autocuidado dentro de un mismo hilo de conversación (US12, US13) (Figura 118)**
 
 <p align="center">
 <img src="assets/img/mobile_mockups/chat-mockup.png" alt="Mockup - Chat con MindFlow AI" width="300"/>
 
-*Figura 113. Mockup - Chat con MindFlow AI.*
+*Figura 118. Mockup - Chat con MindFlow AI.*
 </p>
 
-**El usuario abre el menú lateral desde el ícono superior izquierdo para moverse entre Dashboard, Diario, Hábitos, Analíticas, Configuración y Planes (Figura 114)**
+**El usuario abre el menú lateral desde el ícono superior izquierdo para moverse entre Dashboard, Diario, Hábitos, Analíticas, Configuración y Planes (Figura 119)**
 
 <p align="center">
 <img src="assets/img/mobile_mockups/menu-mockup.png" alt="Mockup - Menú móvil" width="300"/>
 
-*Figura 114. Mockup - Menú móvil.*
+*Figura 119. Mockup - Menú móvil.*
 </p>
 
 **Diario y hábitos**
 
-**El usuario revisa su historial emocional: busca entradas por palabra clave, filtra por etiqueta, estado y fecha, y ve en el calendario el estado de ánimo de cada día según su color (US14, US16, US17) (Figura 115)**
+**El usuario revisa su historial emocional: busca entradas por palabra clave, filtra por etiqueta, estado y fecha, y ve en el calendario el estado de ánimo de cada día según su color (US14, US16, US17) (Figura 120)**
 
 <p align="center">
 <img src="assets/img/mobile_mockups/journal-mockup.png" alt="Mockup - Diario" width="300"/>
 
-*Figura 115. Mockup - Diario.*
+*Figura 120. Mockup - Diario.*
 </p>
 
-**El usuario consulta sus rutinas, ve el progreso del día y añade un nuevo hábito con su frecuencia; cuando MindFlow AI detecta un nivel alto de estrés, muestra un aviso y ajusta las tareas (US21, US22, US23) (Figura 116)**
+**El usuario consulta sus rutinas, ve el progreso del día y añade un nuevo hábito con su frecuencia; cuando MindFlow AI detecta un nivel alto de estrés, muestra un aviso y ajusta las tareas (US21, US22, US23) (Figura 121)**
 
 <p align="center">
 <img src="assets/img/mobile_mockups/habits-mockup.png" alt="Mockup - Hábitos" width="300"/>
 
-*Figura 116. Mockup - Hábitos.*
+*Figura 121. Mockup - Hábitos.*
 </p>
 
-**Cuando MindFlow AI detecta un nivel de estrés elevado en los registros recientes, sugiere ajustes a la rutina de hábitos del usuario —pausar, reducir la frecuencia o reemplazar un hábito por uno más ligero— y el usuario decide si aplicarlos (US22, US23) (Figura 117)**
+**Cuando MindFlow AI detecta un nivel de estrés elevado en los registros recientes, sugiere ajustes a la rutina de hábitos del usuario —pausar, reducir la frecuencia o reemplazar un hábito por uno más ligero— y el usuario decide si aplicarlos (US22, US23) (Figura 122)**
 
 <p align="center">
 <img src="assets/img/mobile_mockups/habits-ai-mockup.png" alt="Mockup - Sugerencias de IA" width="300"/>
 
-*Figura 117. Mockup - Sugerencias de IA.*
+*Figura 122. Mockup - Sugerencias de IA.*
 </p>
 
 **Analíticas**
 
-**El usuario revisa su resumen semanal generado por IA, sus indicadores del mes, la fluctuación emocional de la última semana, la nube de palabras frecuentes y la tendencia de ánimo; al final puede exportar sus reportes en PDF o CSV (US18, US28, US31, US32, US35, US36) (Figura 118)**
+**El usuario revisa su resumen semanal generado por IA, sus indicadores del mes, la fluctuación emocional de la última semana, la nube de palabras frecuentes y la tendencia de ánimo; al final puede exportar sus reportes en PDF o CSV (US18, US28, US31, US32, US35, US36) (Figura 123)**
 
 <p align="center">
 <img src="assets/img/mobile_mockups/analytics-mockup.png" alt="Mockup - Analíticas" width="300"/>
 
-*Figura 118. Mockup - Analíticas.*
+*Figura 123. Mockup - Analíticas.*
 </p>
 
 **Perfil y privacidad**
 
-**El usuario edita sus datos personales, activa el bloqueo por PIN y cambia al modo oscuro desde Ajustes y Privacidad (US04, US05, US06) (Figura 119)**
+**El usuario edita sus datos personales, activa el bloqueo por PIN y cambia al modo oscuro desde Ajustes y Privacidad (US04, US05, US06) (Figura 124)**
 
 <p align="center">
 <img src="assets/img/mobile_mockups/settings-mockup.png" alt="Mockup - Configuración" width="300"/>
 
-*Figura 119. Mockup - Configuración.*
+*Figura 124. Mockup - Configuración.*
 </p>
 
 
 **Planes y suscripción**
 
-**El usuario compara el plan Freemium con MindFlow Premium, revisa qué funcionalidades incluye cada uno y puede actualizar a Premium con pago seguro (US33, US34) (Figura 120)**
+**El usuario compara el plan Freemium con MindFlow Premium, revisa qué funcionalidades incluye cada uno y puede actualizar a Premium con pago seguro (US33, US34) (Figura 125)**
 
 <p align="center">
 <img src="assets/img/mobile_mockups/plans-mockup.png" alt="Mockup - Planes" width="600"/>
 
-*Figura 120. Mockup - Planes.*
+*Figura 125. Mockup - Planes.*
 </p>
 
 #### 3.1.4.4. Mobile Applications User Flow Diagrams
@@ -3793,17 +3793,17 @@ Las pantallas aparecen como rectángulos, las decisiones del sistema o del usuar
 
 **User goal:** Como Jimena, quiero crear mi cuenta o iniciar sesión de forma rápida para empezar a registrar cómo me siento sin pasos innecesarios.
 
-**User Persona:** Jimena Luna, aunque el flujo es el mismo para Nordie Sanabria. **User Stories:** US01, US02, US03 (Figura 121).
+**User Persona:** Jimena Luna, aunque el flujo es el mismo para Nordie Sanabria. **User Stories:** US01, US02, US03 (Figura 126).
 
 <p>
 <img src="assets/img/mobile_mockups/login-mockup.png" alt="Mockup - Login" width="200"/>
 <img src="assets/img/mobile_mockups/register-mockup.png" alt="Mockup - Registro" width="200"/>
 <img src="assets/img/mobile_mockups/home-mockup.png" alt="Mockup - Dashboard" width="200"/>
 
-*Figura 121. User Flow 1: Acceder a MindFlow: Mockup - Login, Mockup - Registro, Mockup - Dashboard.*
+*Figura 126. User Flow 1: Acceder a MindFlow: Mockup - Login, Mockup - Registro, Mockup - Dashboard.*
 </p>
 
-*(Ver Figura 122.)*
+*(Ver Figura 127.)*
 
 ```mermaid
 flowchart TD
@@ -3840,7 +3840,7 @@ flowchart TD
     class G1,H1,L1,M,N,N1,X unhappy
 ```
 
-*Figura 122. Diagrama de flujo (flowchart) — User Flow 1: Acceder a MindFlow.*
+*Figura 127. Diagrama de flujo (flowchart) — User Flow 1: Acceder a MindFlow.*
 
 **Explicación del flujo:**
 
@@ -3857,16 +3857,16 @@ flowchart TD
 
 **User goal:** Como Jimena, quiero escribir cómo me siento en un momento de estrés académico y recibir una respuesta empática inmediata para sentirme acompañada y entender mejor mi estado.
 
-**User Persona:** Jimena Luna. **User Stories:** US11, US12, US13, US14 (Figura 123).
+**User Persona:** Jimena Luna. **User Stories:** US11, US12, US13, US14 (Figura 128).
 
 <p>
 <img src="assets/img/mobile_mockups/home-mockup.png" alt="Mockup - Dashboard" width="200"/>
 <img src="assets/img/mobile_mockups/journal-mockup.png" alt="Mockup - Diario" width="200"/>
 
-*Figura 123. User Flow 2: Registrar cómo me siento y recibir apoyo de la IA: Mockup - Dashboard, Mockup - Diario.*
+*Figura 128. User Flow 2: Registrar cómo me siento y recibir apoyo de la IA: Mockup - Dashboard, Mockup - Diario.*
 </p>
 
-*(Ver Figura 124.)*
+*(Ver Figura 129.)*
 
 ```mermaid
 flowchart TD
@@ -3892,7 +3892,7 @@ flowchart TD
     class D1,G1 unhappy
 ```
 
-*Figura 124. Diagrama de flujo (flowchart) — User Flow 2: Registrar cómo me siento y recibir apoyo de la IA.*
+*Figura 129. Diagrama de flujo (flowchart) — User Flow 2: Registrar cómo me siento y recibir apoyo de la IA.*
 
 **Explicación del flujo:**
 
@@ -3908,16 +3908,16 @@ flowchart TD
 
 **User goal:** Como Nordie, quiero encontrar rápidamente registros anteriores y ver en un calendario cómo ha variado mi ánimo para identificar qué situaciones del trabajo me afectan más.
 
-**User Persona:** Nordie Sanabria. **User Stories:** US14, US16, US17 (Figura 125).
+**User Persona:** Nordie Sanabria. **User Stories:** US14, US16, US17 (Figura 130).
 
 <p>
 <img src="assets/img/mobile_mockups/menu-mockup.png" alt="Mockup - Menú" width="200"/>
 <img src="assets/img/mobile_mockups/journal-mockup.png" alt="Mockup - Diario" width="200"/>
 
-*Figura 125. User Flow 3: Revisar mi historial emocional: Mockup - Menú, Mockup - Diario.*
+*Figura 130. User Flow 3: Revisar mi historial emocional: Mockup - Menú, Mockup - Diario.*
 </p>
 
-*(Ver Figura 126.)*
+*(Ver Figura 131.)*
 
 ```mermaid
 flowchart TD
@@ -3945,7 +3945,7 @@ flowchart TD
     class D1,I1,H1 unhappy
 ```
 
-*Figura 126. Diagrama de flujo (flowchart) — User Flow 3: Revisar mi historial emocional.*
+*Figura 131. Diagrama de flujo (flowchart) — User Flow 3: Revisar mi historial emocional.*
 
 **Explicación del flujo:**
 
@@ -3961,15 +3961,15 @@ flowchart TD
 
 **User goal:** Como Jimena, quiero crear y cumplir hábitos de bienestar que se adapten a mi nivel de estrés para no sentir que la aplicación es una tarea más en semana de exámenes.
 
-**User Persona:** Jimena Luna. **User Stories:** US21, US22, US23, US28 (Figura 127).
+**User Persona:** Jimena Luna. **User Stories:** US21, US22, US23, US28 (Figura 132).
 
 <p>
 <img src="assets/img/mobile_mockups/habits-mockup.png" alt="Mockup - Hábitos" width="200"/>
 
-*Figura 127. Mockup - Hábitos (2).*
+*Figura 132. Mockup - Hábitos (2).*
 </p>
 
-*(Ver Figura 128.)*
+*(Ver Figura 133.)*
 
 ```mermaid
 flowchart TD
@@ -3996,7 +3996,7 @@ flowchart TD
     class B1,B2,H1,E1 unhappy
 ```
 
-*Figura 128. Diagrama de flujo (flowchart) — User Flow 4: Gestionar mis hábitos según mi nivel de estrés.*
+*Figura 133. Diagrama de flujo (flowchart) — User Flow 4: Gestionar mis hábitos según mi nivel de estrés.*
 
 **Explicación del flujo:**
 
@@ -4010,16 +4010,16 @@ flowchart TD
 
 **User goal:** Como Nordie, quiero ver cómo ha evolucionado mi bienestar y descargar un reporte para compartirlo con mi psicólogo, sin dedicarle tiempo extra.
 
-**User Persona:** Nordie Sanabria. **User Stories:** US18, US31, US32, US35, US36 (Figura 129).
+**User Persona:** Nordie Sanabria. **User Stories:** US18, US31, US32, US35, US36 (Figura 134).
 
 <p>
 <img src="assets/img/mobile_mockups/analytics-mockup.png" alt="Mockup - Analíticas" width="200"/>
 <img src="assets/img/mobile_mockups/plans-mockup.png" alt="Mockup - Planes" width="300"/>
 
-*Figura 129. User Flow 5: Revisar mis analíticas y exportar un reporte: Mockup - Analíticas, Mockup - Planes.*
+*Figura 134. User Flow 5: Revisar mis analíticas y exportar un reporte: Mockup - Analíticas, Mockup - Planes.*
 </p>
 
-*(Ver Figura 130.)*
+*(Ver Figura 135.)*
 
 ```mermaid
 flowchart TD
@@ -4043,7 +4043,7 @@ flowchart TD
     class D1,J,K unhappy
 ```
 
-*Figura 130. Diagrama de flujo (flowchart) — User Flow 5: Revisar mis analíticas y exportar un reporte.*
+*Figura 135. Diagrama de flujo (flowchart) — User Flow 5: Revisar mis analíticas y exportar un reporte.*
 
 **Explicación del flujo:**
 
@@ -4056,15 +4056,15 @@ flowchart TD
 
 **User goal:** Como Nordie, quiero comparar los planes y pagar Premium de forma segura para desbloquear la exportación de reportes y las analíticas avanzadas.
 
-**User Persona:** Nordie Sanabria. **User Stories:** US33, US34 (Figura 131).
+**User Persona:** Nordie Sanabria. **User Stories:** US33, US34 (Figura 136).
 
 <p>
 <img src="assets/img/mobile_mockups/plans-mockup.png" alt="Mockup - Planes" width="400"/>
 
-*Figura 131. Mockup - Planes (2).*
+*Figura 136. Mockup - Planes (2).*
 </p>
 
-*(Ver Figura 132.)*
+*(Ver Figura 137.)*
 
 ```mermaid
 flowchart TD
@@ -4091,7 +4091,7 @@ flowchart TD
     class C1,F1,H1 unhappy
 ```
 
-*Figura 132. Diagrama de flujo (flowchart) — User Flow 6: Mejorar a MindFlow Premium.*
+*Figura 137. Diagrama de flujo (flowchart) — User Flow 6: Mejorar a MindFlow Premium.*
 
 **Explicación del flujo:**
 
@@ -4108,15 +4108,15 @@ flowchart TD
 
 **User goal:** Como Jimena, quiero proteger mis registros con un PIN y ajustar la aplicación a mi gusto para sentirme segura al escribir sobre temas personales.
 
-**User Persona:** Jimena Luna. **User Stories:** US04, US05, US06, US07 (Figura 133).
+**User Persona:** Jimena Luna. **User Stories:** US04, US05, US06, US07 (Figura 138).
 
 <p>
 <img src="assets/img/mobile_mockups/settings-mockup.png" alt="Mockup - Configuración" width="200"/>
 
-*Figura 133. Mockup - Configuración (2).*
+*Figura 138. Mockup - Configuración (2).*
 </p>
 
-*(Ver Figura 134.)*
+*(Ver Figura 139.)*
 
 ```mermaid
 flowchart TD
@@ -4142,7 +4142,7 @@ flowchart TD
     class H1,L,M unhappy
 ```
 
-*Figura 134. Diagrama de flujo (flowchart) — User Flow 7: Proteger mi privacidad y personalizar la aplicación.*
+*Figura 139. Diagrama de flujo (flowchart) — User Flow 7: Proteger mi privacidad y personalizar la aplicación.*
 
 **Explicación del flujo:**
 
@@ -4157,15 +4157,15 @@ flowchart TD
 
 **User goal:** Como Nordie, quiero resolver una duda o reportar un problema sin salir de la aplicación para no perder tiempo buscando cómo contactar al equipo.
 
-**User Persona:** Nordie Sanabria. **User Stories:** US37 (Figura 135).
+**User Persona:** Nordie Sanabria. **User Stories:** US37 (Figura 140).
 
 <p>
 <img src="assets/img/mobile_mockups/settings-mockup.png" alt="Mockup - Configuración" width="200"/>
 
-*Figura 135. Mockup - Configuración (3).*
+*Figura 140. Mockup - Configuración (3).*
 </p>
 
-*(Ver Figura 136.)*
+*(Ver Figura 141.)*
 
 ```mermaid
 flowchart TD
@@ -4191,7 +4191,7 @@ flowchart TD
     class I1,J1 unhappy
 ```
 
-*Figura 136. Diagrama de flujo (flowchart) — User Flow 8: Pedir ayuda al soporte técnico.*
+*Figura 141. Diagrama de flujo (flowchart) — User Flow 8: Pedir ayuda al soporte técnico.*
 
 **Explicación del flujo:**
 
@@ -4202,7 +4202,7 @@ flowchart TD
 
 #### 3.1.4.5. Mobile Applications Prototyping
 
-A partir de los mock-ups de alta fidelidad de la sección 3.1.4.3 se armó un prototipo interactivo en Figma, conectando las pantallas en el mismo orden de navegación documentado en los User Flows de la sección 3.1.4.4: acceso a la aplicación (Login → Registro → Inicio) y el registro del historial emocional desde el Dashboard (Inicio → Diario). El prototipo se puede recorrer haciendo clic directamente sobre cada pantalla. En el video de navegación se demuestran y explican los principales flujos de interacción que cubre el prototipo (Figura 137).
+A partir de los mock-ups de alta fidelidad de la sección 3.1.4.3 se armó un prototipo interactivo en Figma, conectando las pantallas en el mismo orden de navegación documentado en los User Flows de la sección 3.1.4.4: acceso a la aplicación (Login → Registro → Inicio) y el registro del historial emocional desde el Dashboard (Inicio → Diario). El prototipo se puede recorrer haciendo clic directamente sobre cada pantalla. En el video de navegación se demuestran y explican los principales flujos de interacción que cubre el prototipo (Figura 142).
 
 **Prototipo interactivo:** [https://www.figma.com/proto/oL5qBZ6aVIPJBJTRZJ23jH/AppMoviles?node-id=38-527&starting-point-node-id=38%3A527](https://www.figma.com/proto/oL5qBZ6aVIPJBJTRZJ23jH/AppMoviles?node-id=38-527&starting-point-node-id=38%3A527)
 
@@ -4210,7 +4210,7 @@ A partir de los mock-ups de alta fidelidad de la sección 3.1.4.3 se armó un pr
 
 <img src="assets/img/mobile_mockups/prototype-preview.jpg" alt="Prototipo interactivo en ejecución" width="300"/>
 
-*Figura 137. Prototipo interactivo ejecutándose en Figma, tras navegar de Login a Registro.*
+*Figura 142. Prototipo interactivo ejecutándose en Figma, tras navegar de Login a Registro.*
 
 ---
 
@@ -4222,9 +4222,9 @@ A partir de los mock-ups de alta fidelidad de la sección 3.1.4.3 se armó un pr
 
 ### 4.1.1. Software Development Environment Configuration
 
-El equipo configuró el entorno de desarrollo de cada producto de MindFlow por separado, ya que cada uno usa un stack distinto: HTML, CSS y JavaScript estáticos para la Landing Page; ASP.NET Core sobre .NET para los Web Services (Microsoft, s. f.); Dart con Flutter para la Aplicación móvil oficial (Google, s. f.-a); y Kotlin con Jetpack Compose para la Aplicación móvil Android desarrollada en el Sprint 1 (JetBrains, s. f.; Google, s. f.-b). Las Tablas 64 a 66 y la Tabla 67 resumen las herramientas y versiones reales de cada uno, leídas directamente de sus archivos de configuración: `assets/i18n/` e `index.html` en `mindflow-landingPage`; `MindFlow.Platform.csproj`, `Dockerfile` y `docker-compose.yml` en `mindflow-backend`; `pubspec.yaml`, `android/app/build.gradle.kts` y `.github/workflows/firebase-distribute.yml` en `mindflow-mobile-flutter`; y `app/build.gradle.kts` y `gradle/libs.versions.toml` en `mindflow-frontend`.
+El equipo configuró el entorno de desarrollo de cada producto de MindFlow por separado, ya que cada uno usa un stack distinto: HTML, CSS y JavaScript estáticos para la Landing Page; ASP.NET Core sobre .NET para los Web Services (Microsoft, s. f.); Dart con Flutter para la Aplicación móvil oficial (Google, s. f.-a); y Kotlin con Jetpack Compose para la Aplicación móvil Android desarrollada en el Sprint 1 (JetBrains, s. f.; Google, s. f.-b). Las Tablas 65 a 67 y la Tabla 68 resumen las herramientas y versiones reales de cada uno, leídas directamente de sus archivos de configuración: `assets/i18n/` e `index.html` en `mindflow-landingPage`; `MindFlow.Platform.csproj`, `Dockerfile` y `docker-compose.yml` en `mindflow-backend`; `pubspec.yaml`, `android/app/build.gradle.kts` y `.github/workflows/firebase-distribute.yml` en `mindflow-mobile-flutter`; y `app/build.gradle.kts` y `gradle/libs.versions.toml` en `mindflow-frontend`.
 
-**Tabla 64. Software Development Environment Configuration — Landing Page.**
+**Tabla 65. Software Development Environment Configuration — Landing Page.**
 
 | Componente | Herramienta | Versión o detalle | Uso en el proyecto |
 |---|---|---|---|
@@ -4233,7 +4233,7 @@ El equipo configuró el entorno de desarrollo de cada producto de MindFlow por s
 | Interactividad | JavaScript | `assets/script.js` | Comportamiento del sitio (menú, cambio de idioma, etc.) |
 | Internacionalización | JSON propio | `assets/i18n/es.json`, `assets/i18n/en.json` | Textos del sitio en español e inglés |
 
-**Tabla 65. Software Development Environment Configuration — Web Services.**
+**Tabla 66. Software Development Environment Configuration — Web Services.**
 
 | Componente | Herramienta / Biblioteca | Versión o detalle | Uso en el proyecto |
 |---|---|---|---|
@@ -4251,7 +4251,7 @@ El equipo configuró el entorno de desarrollo de cada producto de MindFlow por s
 | Contenedores | Docker (`Dockerfile`, `docker-compose.yml`) | Imágenes base `mcr.microsoft.com/dotnet/*:10.0` | Build multi-stage y base de datos/caché local para desarrollo |
 | Base de datos (local) | MySQL | `mysql:8.0` vía `docker-compose.yml` | Persistencia de los 8 bounded contexts en desarrollo |
 
-**Tabla 66. Software Development Environment Configuration — Aplicación móvil (Flutter).**
+**Tabla 67. Software Development Environment Configuration — Aplicación móvil (Flutter).**
 
 | Componente | Herramienta / Biblioteca | Versión o detalle | Uso en el proyecto |
 |---|---|---|---|
@@ -4267,7 +4267,7 @@ El equipo configuró el entorno de desarrollo de cada producto de MindFlow por s
 | Pruebas y análisis | `flutter_test` + `flutter_lints` | `^6.0.0` (lints) | Widget y unit tests (sección 4.2.2.5) |
 | Distribución | GitHub Actions + Firebase App Distribution | `.github/workflows/firebase-distribute.yml` | APK de *release* firmado, enviado al grupo de testers con cada `push` a `develop` |
 
-**Tabla 67. Software Development Environment Configuration — Aplicación móvil Android (versión inicial del Sprint 1).**
+**Tabla 68. Software Development Environment Configuration — Aplicación móvil Android (versión inicial del Sprint 1).**
 
 | Componente | Herramienta / Biblioteca | Versión o detalle | Uso en el proyecto |
 |---|---|---|---|
@@ -4282,7 +4282,7 @@ El equipo configuró el entorno de desarrollo de cada producto de MindFlow por s
 | Persistencia local | SQLite (API nativa de Android) | — | Caché offline del perfil y datos de Diario/Hábitos |
 | Pruebas | JUnit 4 | `4.13.2` | Unit tests de dominio y aplicación (sección 4.2.1.5) |
 
-Como herramientas de gestión y diseño, el equipo usó Figma para el sistema de diseño y los artefactos de UI/UX del capítulo 3, Trello para el Sprint Backlog (Figura 139) y GitHub para alojar los cinco repositorios del proyecto y gestionar los Pull Requests (sección 4.1.2).
+Como herramientas de gestión y diseño, el equipo usó Figma para el sistema de diseño y los artefactos de UI/UX del capítulo 3, Trello para el Sprint Backlog (Figura 144) y GitHub para alojar los cinco repositorios del proyecto y gestionar los Pull Requests (sección 4.1.2).
 
 ### 4.1.2. Source Code Management
 
@@ -4290,9 +4290,9 @@ Los cinco repositorios del proyecto siguen un flujo basado en GitFlow simplifica
 
 La convención de mensajes de commit observada en el historial sigue, en general, Conventional Commits (Conventional Commits, s. f.) (`feat:`, `fix:`, `refactor:`, `build:`, `chore:`, `style:`, con *scope* opcional entre paréntesis), tal como indica la sección 4.1.3. En la práctica hay excepciones: varios commits tempranos de la app móvil Android (por ejemplo `feat: implementar pantallas de login y registro`, del 27/09/2026) usan el prefijo correcto pero la descripción en español, mientras que los commits posteriores a la refactorización a capas DDD (`05d549d refactor: add DDD foundation for frontend`) están íntegramente en inglés. El backend tiene además un par de commits sin prefijo de tipo (`de86103 Update database connection and secret keys`) o con un prefijo no estándar (`dda3d04 feature(ReadMe): Add information for MarkDown`, que usa `feature` en vez de `feat`).
 
-Los analíticos de colaboración de GitHub (*Insights → Contributors*) de los tres repositorios de producto, con los commits por integrante en la rama `develop`, ya se presentan en la sección 4.2.1.9 "Team Collaboration Insights during Sprint" (Tabla 89, Figuras 151 a 153); no se repiten aquí. La Tabla 68 enumera los repositorios del proyecto con su URL, rama principal y propósito.
+Los analíticos de colaboración de GitHub (*Insights → Contributors*) de los tres repositorios de producto, con los commits por integrante en la rama `develop`, ya se presentan en la sección 4.2.1.9 "Team Collaboration Insights during Sprint" (Tabla 90, Figuras 156 a 158); no se repiten aquí. La Tabla 69 enumera los repositorios del proyecto con su URL, rama principal y propósito.
 
-**Tabla 68. Source Code Management — Repositorios del proyecto.**
+**Tabla 69. Source Code Management — Repositorios del proyecto.**
 
 | Repositorio | URL | Rama principal | Ramas de trabajo | Propósito |
 |---|---|---|---|---|
@@ -4304,9 +4304,9 @@ Los analíticos de colaboración de GitHub (*Insights → Contributors*) de los 
 
 ### 4.1.3. Source Code Style Guide & Conventions
 
-El equipo adopta guías de estilo oficiales y ampliamente utilizadas en la industria para cada lenguaje empleado en la solución, garantizando consistencia en todo el código fuente. En todos los casos, la nomenclatura de clases, métodos, variables, archivos y comentarios de código se redacta en inglés (Tabla 69).
+El equipo adopta guías de estilo oficiales y ampliamente utilizadas en la industria para cada lenguaje empleado en la solución, garantizando consistencia en todo el código fuente. En todos los casos, la nomenclatura de clases, métodos, variables, archivos y comentarios de código se redacta en inglés (Tabla 70).
 
-**Tabla 69. Software Configuration Management — Source Code Style Guide & Conventions.**
+**Tabla 70. Software Configuration Management — Source Code Style Guide & Conventions.**
 
 | Lenguaje / Artefacto | Uso en el proyecto | Guía de estilo adoptada | Convenciones clave |
 |---|---|---|---|
@@ -4328,17 +4328,17 @@ Estas convenciones se aplican de manera uniforme en los 8 Bounded Contexts, aseg
 
 ### 4.1.4. Software Deployment Configuration
 
-**Web Services.** El backend se despliega en **Railway** a partir de la rama `develop` del repositorio [`mindflow-backend`](https://github.com/upc-pre-202620-1acc0238-4950-CogniTech/mindflow-backend), con Docker, una base de datos MySQL y una caché Redis también alojadas en Railway, y variables de entorno configuradas en el servicio (Figuras 147 a 150, Tabla 88, sección 4.2.1.8). La documentación interactiva de la API, generada con Swashbuckle, está disponible en [https://powerful-wholeness-production.up.railway.app/swagger](https://powerful-wholeness-production.up.railway.app/swagger).
+**Web Services.** El backend se despliega en **Railway** a partir de la rama `develop` del repositorio [`mindflow-backend`](https://github.com/upc-pre-202620-1acc0238-4950-CogniTech/mindflow-backend), con Docker, una base de datos MySQL y una caché Redis también alojadas en Railway, y variables de entorno configuradas en el servicio (Figuras 152 a 155, Tabla 89, sección 4.2.1.8). La documentación interactiva de la API, generada con Swashbuckle, está disponible en [https://powerful-wholeness-production.up.railway.app/swagger](https://powerful-wholeness-production.up.railway.app/swagger).
 
-**Landing Page.** La Landing Page se publica con **GitHub Pages** desde la rama `main` del repositorio [`mindflow-landingPage`](https://github.com/upc-pre-202620-1acc0238-4950-CogniTech/mindflow-landingPage), mediante el despliegue automático de GitHub (*pages-build-deployment*), que no requiere un workflow propio en `.github/workflows/` — el repositorio no tiene ninguno, ya que el sitio es estático (HTML, CSS y JavaScript sin paso de compilación). El último despliegue corresponde al merge del Pull Request #3, que integró `develop` en `main` (commit `39d0d90`, sección 4.1.2). La URL pública es [https://upc-pre-202620-1acc0238-4950-cognitech.github.io/mindflow-landingPage/](https://upc-pre-202620-1acc0238-4950-cognitech.github.io/mindflow-landingPage/) (Figura 138).
+**Landing Page.** La Landing Page se publica con **GitHub Pages** desde la rama `main` del repositorio [`mindflow-landingPage`](https://github.com/upc-pre-202620-1acc0238-4950-CogniTech/mindflow-landingPage), mediante el despliegue automático de GitHub (*pages-build-deployment*), que no requiere un workflow propio en `.github/workflows/` — el repositorio no tiene ninguno, ya que el sitio es estático (HTML, CSS y JavaScript sin paso de compilación). El último despliegue corresponde al merge del Pull Request #3, que integró `develop` en `main` (commit `39d0d90`, sección 4.1.2). La URL pública es [https://upc-pre-202620-1acc0238-4950-cognitech.github.io/mindflow-landingPage/](https://upc-pre-202620-1acc0238-4950-cognitech.github.io/mindflow-landingPage/) (Figura 143).
 
 <img src="assets/img/deployment/05-github-pages-landing.png" alt="Despliegue de la Landing Page en GitHub Pages" width="700"/>
 
-*Figura 138. Despliegue de la Landing Page en GitHub Pages.*
+*Figura 143. Despliegue de la Landing Page en GitHub Pages.*
 
-**Aplicación móvil.** La aplicación oficial (Flutter, `mindflow-mobile-flutter`) se distribuye con **Firebase App Distribution**: el flujo `.github/workflows/firebase-distribute.yml` de GitHub Actions compila un APK de *release* firmado con cada `push` a la rama `develop` y lo envía al grupo de testers `equipo-curso`, sin pasos manuales (secciones 4.2.2.6 y 4.2.3). La firma usa un *keystore* de *release* cuyas credenciales se guardan como secretos del repositorio; si el entorno no las define, `android/app/build.gradle.kts` firma con la clave de depuración. El equipo no publicó la aplicación en una tienda de aplicaciones: la distribución a los testers se hace con Firebase App Distribution. La aplicación Android inicial (`mindflow-frontend`) no tiene proceso de publicación: el `buildType release` de `app/build.gradle.kts` no define un `signingConfig` propio, no se generó ningún APK distribuible y se ejecuta desde Android Studio sobre emuladores y dispositivos físicos conectados al backend de Railway a través de `API_BASE_URL`, como se describe en la sección 4.2.1.8. La Tabla 70 resume el despliegue de los productos.
+**Aplicación móvil.** La aplicación oficial (Flutter, `mindflow-mobile-flutter`) se distribuye con **Firebase App Distribution**: el flujo `.github/workflows/firebase-distribute.yml` de GitHub Actions compila un APK de *release* firmado con cada `push` a la rama `develop` y lo envía al grupo de testers `equipo-curso`, sin pasos manuales (secciones 4.2.2.6 y 4.2.3). La firma usa un *keystore* de *release* cuyas credenciales se guardan como secretos del repositorio; si el entorno no las define, `android/app/build.gradle.kts` firma con la clave de depuración. El equipo no publicó la aplicación en una tienda de aplicaciones: la distribución a los testers se hace con Firebase App Distribution. La aplicación Android inicial (`mindflow-frontend`) no tiene proceso de publicación: el `buildType release` de `app/build.gradle.kts` no define un `signingConfig` propio, no se generó ningún APK distribuible y se ejecuta desde Android Studio sobre emuladores y dispositivos físicos conectados al backend de Railway a través de `API_BASE_URL`, como se describe en la sección 4.2.1.8. La Tabla 71 resume el despliegue de los productos.
 
-**Tabla 70. Software Deployment Configuration — Resumen de despliegue por producto.**
+**Tabla 71. Software Deployment Configuration — Resumen de despliegue por producto.**
 
 | Producto | Plataforma | Origen del despliegue | URL o estado |
 |---|---|---|---|
@@ -4365,9 +4365,9 @@ En este primer Sprint el equipo trabajó en paralelo el backend de los 8 bounded
 
 #### 4.2.1.1. Sprint Planning 1
 
-A continuación se presenta el resumen del Sprint Planning Meeting realizado para el Sprint 1 (Tabla 71).
+A continuación se presenta el resumen del Sprint Planning Meeting realizado para el Sprint 1 (Tabla 72).
 
-**Tabla 71. Sprint 1 — Sprint Planning 1.**
+**Tabla 72. Sprint 1 — Sprint Planning 1.**
 
 | Sprint # | Sprint 1 |
 |---|---|
@@ -4386,9 +4386,9 @@ A continuación se presenta el resumen del Sprint Planning Meeting realizado par
 
 #### 4.2.1.2. Aspect Leaders and Collaborators
 
-En esta sección se detalla la matriz de liderazgo y colaboración (LACX) para el Sprint 1. Cada aspecto representa una fase crítica de la entrega, donde se designa un líder (**L**) responsable de la dirección del entregable y colaboradores (**C**) que apoyaron en su ejecución (Tabla 72).
+En esta sección se detalla la matriz de liderazgo y colaboración (LACX) para el Sprint 1. Cada aspecto representa una fase crítica de la entrega, donde se designa un líder (**L**) responsable de la dirección del entregable y colaboradores (**C**) que apoyaron en su ejecución (Tabla 73).
 
-**Tabla 72. Sprint 1 — Aspect Leaders and Collaborators.**
+**Tabla 73. Sprint 1 — Aspect Leaders and Collaborators.**
 
 | Team Member (Last Name, First Name) | GitHub Username | Style Guidelines & Information Architecture | Backend — 8 Bounded Contexts | Landing Page (Wireframe y Mock-up) | Mobile Application (Android) — 8 Bounded Contexts | Configuración del Proyecto y Despliegue | Prototyping & Testing/Sprint Review Evidence |
 |:---|:---|:---:|:---:|:---:|:---:|:---:|:---:|
@@ -4403,9 +4403,9 @@ El aspecto de Backend queda co-liderado por Güere Calero y Díaz De la Cruz, ya
 #### 4.2.1.3 Sprint Backlog 1
 <img src="assets/img/participants/trelloImage.png" alt="trelloImage" width="700"/>
 
-*Figura 139. SprintBacklog.*
+*Figura 144. SprintBacklog.*
 
-Enlace de Trello: [https://trello.com/invite/b/6ac46338f50f7ae8cae3069c/ATTIc57045762f9cffcb3ed31790eae864e799787B74/mindflow-sprint-backlog-1](https://trello.com/invite/b/6ac46338f50f7ae8cae3069c/ATTIc57045762f9cffcb3ed31790eae864e799787B74/mindflow-sprint-backlog-1) (Figura 139)
+Enlace de Trello: [https://trello.com/invite/b/6ac46338f50f7ae8cae3069c/ATTIc57045762f9cffcb3ed31790eae864e799787B74/mindflow-sprint-backlog-1](https://trello.com/invite/b/6ac46338f50f7ae8cae3069c/ATTIc57045762f9cffcb3ed31790eae864e799787B74/mindflow-sprint-backlog-1) (Figura 144)
 
 #### 4.2.1.4. Development Evidence for Sprint Review
 
@@ -4413,9 +4413,9 @@ Durante el Sprint 1 (22/09/2026 – 09/10/2026) el equipo avanzó en paralelo lo
 
 En `mindflow-frontend` se implementó primero la base de la Mobile Application con persistencia 100% local en SQLite (tema, autenticación, Home, Diario, Hábitos, Analíticas, Configuración y Planes), y luego, en una segunda etapa, se conectó esa misma app al backend real: autenticación con Google, cliente Retrofit, IAM, Chat con Gemini, suscripciones con Stripe, internacionalización español/inglés y una barra de navegación inferior de 5 íconos que reemplazó al menú lateral original.
 
-En `mindflow-landingPage` se construyó el sitio completo (página principal y "Nosotros") desde cero para el pivote del proyecto hacia la aplicación móvil, con una corrección posterior de la precisión de las biografías del equipo y del grid de integrantes. La Tabla 73 detalla los commits de implementación más representativos de los tres repositorios (hasta 12 por repositorio); el historial completo de cada uno está disponible en GitHub.
+En `mindflow-landingPage` se construyó el sitio completo (página principal y "Nosotros") desde cero para el pivote del proyecto hacia la aplicación móvil, con una corrección posterior de la precisión de las biografías del equipo y del grid de integrantes. La Tabla 74 detalla los commits de implementación más representativos de los tres repositorios (hasta 12 por repositorio); el historial completo de cada uno está disponible en GitHub.
 
-**Tabla 73. Development Evidence for Sprint Review — Commits de implementación por repositorio.**
+**Tabla 74. Development Evidence for Sprint Review — Commits de implementación por repositorio.**
 
 | Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on (Date) |
 |---|---|---|---|---|---|
@@ -4458,7 +4458,7 @@ En este Sprint, la suite de pruebas automatizadas se concentró en la Mobile App
 
 ##### Relación de Unit Tests
 
-**Tabla 74. Testing Suite Evidence for Sprint Review — Relación de Unit Tests.**
+**Tabla 75. Testing Suite Evidence for Sprint Review — Relación de Unit Tests.**
 
 | Archivo de prueba | Clase probada | Test | Comportamiento validado | User Story |
 |---|---|---|---|---|
@@ -4468,13 +4468,13 @@ En este Sprint, la suite de pruebas automatizadas se concentró en la Mobile App
 | `application/ChatUseCasesTest.kt` | `ChatUseCases` (application service) | `replies as the assistant` | La respuesta al mensaje del usuario la entrega MindFlow AI y se identifica como mensaje del asistente, no del usuario. | US13 |
 | `application/ChatUseCasesTest.kt` | `ChatUseCases` (application service) | `welcome message comes from the assistant` | El mensaje de bienvenida del chat se muestra como mensaje del asistente. | US13 |
 
-En `ChatUseCasesTest` se reemplaza el puerto `ChatResponder` por una implementación de prueba. Así se valida el caso de uso de forma aislada, sin llamar al servicio de IA del backend (Tabla 74).
+En `ChatUseCasesTest` se reemplaza el puerto `ChatResponder` por una implementación de prueba. Así se valida el caso de uso de forma aislada, sin llamar al servicio de IA del backend (Tabla 75).
 
 ##### Resultado de la ejecución
 
-La Tabla 75 resume el resultado de la ejecución de los unit tests.
+La Tabla 76 resume el resultado de la ejecución de los unit tests.
 
-**Tabla 75. Testing Suite Evidence for Sprint Review — Resultado de la ejecución.**
+**Tabla 76. Testing Suite Evidence for Sprint Review — Resultado de la ejecución.**
 
 | Clase de prueba | Tests | Exitosos | Fallidos |
 |---|---|---|---|
@@ -4484,9 +4484,9 @@ La Tabla 75 resume el resultado de la ejecución de los unit tests.
 
 ##### Commits relacionados con Testing
 
-La Tabla 76 detalla los commits relacionados con las pruebas automatizadas.
+La Tabla 77 detalla los commits relacionados con las pruebas automatizadas.
 
-**Tabla 76. Testing Suite Evidence for Sprint Review — Commits relacionados con Testing.**
+**Tabla 77. Testing Suite Evidence for Sprint Review — Commits relacionados con Testing.**
 
 | Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on (Date) |
 |---|---|---|---|---|---|
@@ -4516,7 +4516,7 @@ Logros principales del Sprint:
 
 ##### Vistas implementadas
 
-**Tabla 77. Execution Evidence for Sprint Review — Vistas implementadas.**
+**Tabla 78. Execution Evidence for Sprint Review — Vistas implementadas.**
 
 | Vista | Funcionalidad implementada | User Stories | Conexión con el backend |
 |---|---|---|---|
@@ -4530,7 +4530,7 @@ Logros principales del Sprint:
 | Planes | Comparación de Freemium y Premium, y actualización a Premium con Stripe Checkout en modo prueba. El plan se vuelve a consultar al regresar a la aplicación. Volver a Freemium muestra un aviso; la cancelación en el backend aún no existe. | US33, US34 | `POST /api/v1/subscriptions/checkout`, `GET /api/v1/subscriptions/me` |
 | Chat MindFlow AI | Botón flotante que abre una conversación con la IA desde cualquier pantalla. | US13 | `POST /api/v1/chat/conversations`, `POST /api/v1/chat/conversations/{id}/messages` |
 
-Las vistas que hoy trabajan con persistencia local (Diario, Hábitos, Analíticas y Configuración) se conectarán a sus endpoints del backend en el siguiente Sprint. Esos endpoints ya están implementados y documentados en la sección 4.2.1.7. En ese mismo Sprint se completarán la pantalla de bloqueo por PIN (US04), los recordatorios de hábitos y el envío de tickets de soporte al backend (US37) (Tabla 77). Este párrafo describe el estado al cierre del Sprint 1: desde el Sprint 2 el producto oficial es la aplicación Flutter, que ya consume esos endpoints (sección 4.2.2).
+Las vistas que hoy trabajan con persistencia local (Diario, Hábitos, Analíticas y Configuración) se conectarán a sus endpoints del backend en el siguiente Sprint. Esos endpoints ya están implementados y documentados en la sección 4.2.1.7. En ese mismo Sprint se completarán la pantalla de bloqueo por PIN (US04), los recordatorios de hábitos y el envío de tickets de soporte al backend (US37) (Tabla 78). Este párrafo describe el estado al cierre del Sprint 1: desde el Sprint 2 el producto oficial es la aplicación Flutter, que ya consume esos endpoints (sección 4.2.2).
 
 #### 4.2.1.7. Services Documentation Evidence for Sprint Review
 
@@ -4559,7 +4559,7 @@ Logros del Sprint en documentación de Web Services:
 
 ##### IAM: usuarios y autenticación
 
-**Tabla 78. Services Documentation Evidence for Sprint Review — IAM: usuarios y autenticación.**
+**Tabla 79. Services Documentation Evidence for Sprint Review — IAM: usuarios y autenticación.**
 
 | Verbo | Endpoint | Parámetros / Body | Response |
 |---|---|---|---|
@@ -4576,7 +4576,7 @@ Logros del Sprint en documentación de Web Services:
 | DELETE | `/api/v1/users/pin` | — | `200` "PIN eliminado correctamente.". |
 | GET | `/api/v1/users/pin/status` | — | `200` con `{ "has_pin": true }` o `{ "has_pin": false }`. |
 
-Ejemplo de inicio de sesión. El `token` devuelto es el que se usa en el botón **Authorize** de Swagger (Tabla 78):
+Ejemplo de inicio de sesión. El `token` devuelto es el que se usa en el botón **Authorize** de Swagger (Tabla 79):
 
 ```http
 POST /api/v1/users/sign-in
@@ -4591,7 +4591,7 @@ Content-Type: application/json
 
 ##### Journal: diario emocional
 
-**Tabla 79. Services Documentation Evidence for Sprint Review — Journal: diario emocional.**
+**Tabla 80. Services Documentation Evidence for Sprint Review — Journal: diario emocional.**
 
 | Verbo | Endpoint | Parámetros / Body | Response |
 |---|---|---|---|
@@ -4609,7 +4609,7 @@ Content-Type: application/json
 | POST | `/api/v1/journal/media` | Body: datos del adjunto asociado a una entrada | `200` con el adjunto registrado. |
 | POST | `/api/v1/journal/media/upload` | `multipart/form-data`: `entryId`, `file` | `200` con el adjunto subido. `400` si no se envía archivo. |
 
-Ejemplo de creación de una entrada. El backend analiza el texto y devuelve la respuesta empática de MindFlow AI (US11, US12, US13) (Tabla 79):
+Ejemplo de creación de una entrada. El backend analiza el texto y devuelve la respuesta empática de MindFlow AI (US11, US12, US13) (Tabla 80):
 
 ```http
 POST /api/v1/journal/entries
@@ -4645,7 +4645,7 @@ Content-Type: application/json
 
 ##### AI Assistant: chat y valoración de respuestas
 
-**Tabla 80. Services Documentation Evidence for Sprint Review — AI Assistant: chat y valoración de respuestas.**
+**Tabla 81. Services Documentation Evidence for Sprint Review — AI Assistant: chat y valoración de respuestas.**
 
 | Verbo | Endpoint | Parámetros / Body | Response |
 |---|---|---|---|
@@ -4658,7 +4658,7 @@ Content-Type: application/json
 | GET | `/api/v1/ai-feedback` | — | `200` con las valoraciones del usuario. |
 | GET | `/api/v1/ai-feedback/summary` | — | `200` con `total_ratings`, `average_rating` y `distribution`. |
 
-Ejemplo de mensaje en una conversación existente (Tabla 80):
+Ejemplo de mensaje en una conversación existente (Tabla 81):
 
 ```json
 {
@@ -4669,9 +4669,9 @@ Ejemplo de mensaje en una conversación existente (Tabla 80):
 
 ##### Habits & Wellness: hábitos, registros y bienestar
 
-La Tabla 81 agrupa los endpoints de hábitos, registros de cumplimiento, chequeo de estrés y catálogo de ejercicios de bienestar.
+La Tabla 82 agrupa los endpoints de hábitos, registros de cumplimiento, chequeo de estrés y catálogo de ejercicios de bienestar.
 
-**Tabla 81. Services Documentation Evidence for Sprint Review — Habits & Wellness: hábitos, registros y bienestar.**
+**Tabla 82. Services Documentation Evidence for Sprint Review — Habits & Wellness: hábitos, registros y bienestar.**
 
 | Verbo | Endpoint | Parámetros / Body | Response |
 |---|---|---|---|
@@ -4697,7 +4697,7 @@ La Tabla 81 agrupa los endpoints de hábitos, registros de cumplimiento, chequeo
 
 ##### Analytics & Reporting
 
-**Tabla 82. Services Documentation Evidence for Sprint Review — Analytics & Reporting.**
+**Tabla 83. Services Documentation Evidence for Sprint Review — Analytics & Reporting.**
 
 | Verbo | Endpoint | Parámetros / Body | Response |
 |---|---|---|---|
@@ -4705,7 +4705,7 @@ La Tabla 81 agrupa los endpoints de hábitos, registros de cumplimiento, chequeo
 | GET | `/api/v1/analytics/report.csv` | — | Archivo `mindflow-report.csv` con fecha, categoría, sentimiento y título de cada entrada (US36). |
 | GET | `/api/v1/analytics/report.pdf` | — | Archivo `mindflow-report.pdf` con el resumen emocional y el listado de entradas (US35). |
 
-Ejemplo de respuesta del dashboard (Tabla 82):
+Ejemplo de respuesta del dashboard (Tabla 83):
 
 ```json
 {
@@ -4724,9 +4724,9 @@ Ejemplo de respuesta del dashboard (Tabla 82):
 
 ##### Notifications
 
-La Tabla 83 agrupa los endpoints de notificaciones del usuario.
+La Tabla 84 agrupa los endpoints de notificaciones del usuario.
 
-**Tabla 83. Services Documentation Evidence for Sprint Review — Notifications.**
+**Tabla 84. Services Documentation Evidence for Sprint Review — Notifications.**
 
 | Verbo | Endpoint | Parámetros / Body | Response |
 |---|---|---|---|
@@ -4737,7 +4737,7 @@ La Tabla 83 agrupa los endpoints de notificaciones del usuario.
 
 ##### Subscriptions
 
-**Tabla 84. Services Documentation Evidence for Sprint Review — Subscriptions.**
+**Tabla 85. Services Documentation Evidence for Sprint Review — Subscriptions.**
 
 | Verbo | Endpoint | Parámetros / Body | Response |
 |---|---|---|---|
@@ -4747,7 +4747,7 @@ La Tabla 83 agrupa los endpoints de notificaciones del usuario.
 | POST | `/api/v1/subscriptions/webhook` | Header `Stripe-Signature`. Body: evento de Stripe | `200` al procesar `checkout.session.completed` y activar el plan Premium. `401` si la firma no es válida. Lo invoca Stripe, no la aplicación. |
 | POST | `/api/v1/subscriptions/demo/plan/{plan}` | Path: `plan` (`freemium` o `premium`) | `200` con la suscripción actualizada. Endpoint de demostración para cambiar de plan sin pasar por Stripe. Desde el 18/11/2026 responde `404` fuera del entorno de desarrollo, salvo para el rol Admin. |
 
-Ejemplo de respuesta de checkout (Tabla 84):
+Ejemplo de respuesta de checkout (Tabla 85):
 
 ```json
 {
@@ -4758,9 +4758,9 @@ Ejemplo de respuesta de checkout (Tabla 84):
 
 ##### Support
 
-La Tabla 85 agrupa los endpoints de tickets de soporte.
+La Tabla 86 agrupa los endpoints de tickets de soporte.
 
-**Tabla 85. Services Documentation Evidence for Sprint Review — Support.**
+**Tabla 86. Services Documentation Evidence for Sprint Review — Support.**
 
 | Verbo | Endpoint | Parámetros / Body | Response |
 |---|---|---|---|
@@ -4772,9 +4772,9 @@ La Tabla 85 agrupa los endpoints de tickets de soporte.
 
 ##### Health check
 
-La Tabla 86 documenta el endpoint de verificación de estado del servicio.
+La Tabla 87 documenta el endpoint de verificación de estado del servicio.
 
-**Tabla 86. Services Documentation Evidence for Sprint Review — Health check.**
+**Tabla 87. Services Documentation Evidence for Sprint Review — Health check.**
 
 | Verbo | Endpoint | Parámetros / Body | Response |
 |---|---|---|---|
@@ -4784,53 +4784,53 @@ La Tabla 86 documenta el endpoint de verificación de estado del servicio.
 
 A continuación se muestra la interacción con la documentación desplegada en Railway, ejecutando con datos de muestra los endpoints principales del Sprint 1.
 
-**1. Vista general.** Al ingresar a la documentación desplegada se muestran los endpoints agrupados por controlador, cada uno con su verbo HTTP, su ruta y un candado en los que requieren autenticación (Figura 140).
+**1. Vista general.** Al ingresar a la documentación desplegada se muestran los endpoints agrupados por controlador, cada uno con su verbo HTTP, su ruta y un candado en los que requieren autenticación (Figura 145).
 
 <img src="assets/img/swagger/01-swagger-general.png" alt="Vista general de Swagger UI" width="800"/>
 
-*Figura 140. Vista general de la documentación en Swagger UI desplegada en Railway, con los endpoints agrupados por controlador.*
+*Figura 145. Vista general de la documentación en Swagger UI desplegada en Railway, con los endpoints agrupados por controlador.*
 
-**2. Registro de usuario.** Se registró un usuario de prueba con `POST /api/v1/users/sign-up`. El servicio respondió `201 Created` con el `id`, el `email` y el `name` del nuevo usuario (Figura 141).
+**2. Registro de usuario.** Se registró un usuario de prueba con `POST /api/v1/users/sign-up`. El servicio respondió `201 Created` con el `id`, el `email` y el `name` del nuevo usuario (Figura 146).
 
 <img src="assets/img/swagger/02-sign-up.png" alt="Registro de usuario desde Swagger UI" width="800"/>
 
-*Figura 141. Registro de un usuario de prueba con `POST /api/v1/users/sign-up`.*
+*Figura 146. Registro de un usuario de prueba con `POST /api/v1/users/sign-up`.*
 
-**3. Autenticación.** Con `POST /api/v1/users/sign-in` se obtuvo el token JWT del usuario, que se ingresó en la opción **Authorize** para que Swagger UI lo envíe como encabezado `Authorization: Bearer` en los endpoints protegidos (Figura 142).
+**3. Autenticación.** Con `POST /api/v1/users/sign-in` se obtuvo el token JWT del usuario, que se ingresó en la opción **Authorize** para que Swagger UI lo envíe como encabezado `Authorization: Bearer` en los endpoints protegidos (Figura 147).
 
 <img src="assets/img/swagger/03-authorize.png" alt="Autorización con token Bearer" width="800"/>
 
-*Figura 142. Autorización en Swagger UI con el token JWT obtenido en `sign-in`.*
+*Figura 147. Autorización en Swagger UI con el token JWT obtenido en `sign-in`.*
 
-**4. Entrada del diario emocional.** Con `POST /api/v1/journal/entries` se registró una entrada con su fecha, título, contenido, sentimiento y categoría. El servicio respondió `200 OK` con la entrada guardada y asociada al usuario autenticado (`user_id`) (Figura 143).
+**4. Entrada del diario emocional.** Con `POST /api/v1/journal/entries` se registró una entrada con su fecha, título, contenido, sentimiento y categoría. El servicio respondió `200 OK` con la entrada guardada y asociada al usuario autenticado (`user_id`) (Figura 148).
 
 <img src="assets/img/swagger/04-journal-entry.png" alt="Creación de una entrada del diario" width="800"/>
 
-*Figura 143. Creación de una entrada del diario emocional con `POST /api/v1/journal/entries`.*
+*Figura 148. Creación de una entrada del diario emocional con `POST /api/v1/journal/entries`.*
 
-**5. Analíticas.** `GET /api/v1/analytics/dashboard`, sin parámetros, devolvió las métricas de los últimos 30 días: cantidad de entradas, distribución por sentimiento, categorías más frecuentes y hábitos completados. Los valores reflejan la entrada registrada en el paso anterior (Figura 144).
+**5. Analíticas.** `GET /api/v1/analytics/dashboard`, sin parámetros, devolvió las métricas de los últimos 30 días: cantidad de entradas, distribución por sentimiento, categorías más frecuentes y hábitos completados. Los valores reflejan la entrada registrada en el paso anterior (Figura 149).
 
 <img src="assets/img/swagger/05-analytics-dashboard.png" alt="Dashboard de analíticas" width="800"/>
 
-*Figura 144. Métricas del usuario obtenidas con `GET /api/v1/analytics/dashboard`.*
+*Figura 149. Métricas del usuario obtenidas con `GET /api/v1/analytics/dashboard`.*
 
-**6. Suscripción Premium.** `POST /api/v1/subscriptions/checkout` creó una sesión de **Stripe Checkout en modo prueba** y devolvió la `checkout_url` a la que la aplicación redirige al usuario para pagar, junto con el `session_id` de la sesión (Figura 145).
+**6. Suscripción Premium.** `POST /api/v1/subscriptions/checkout` creó una sesión de **Stripe Checkout en modo prueba** y devolvió la `checkout_url` a la que la aplicación redirige al usuario para pagar, junto con el `session_id` de la sesión (Figura 150).
 
 <img src="assets/img/swagger/06-subscriptions-checkout.png" alt="Checkout de Stripe" width="800"/>
 
-*Figura 145. Creación de una sesión de Stripe Checkout en modo prueba con `POST /api/v1/subscriptions/checkout`.*
+*Figura 150. Creación de una sesión de Stripe Checkout en modo prueba con `POST /api/v1/subscriptions/checkout`.*
 
-**7. Ticket de soporte.** Con `POST /api/v1/support/tickets` se creó un ticket con su asunto, categoría, prioridad y mensaje. El servicio respondió `201 Created` con el ticket en estado `open` y el primer mensaje del hilo de conversación (Figura 146).
+**7. Ticket de soporte.** Con `POST /api/v1/support/tickets` se creó un ticket con su asunto, categoría, prioridad y mensaje. El servicio respondió `201 Created` con el ticket en estado `open` y el primer mensaje del hilo de conversación (Figura 151).
 
 <img src="assets/img/swagger/07-support-ticket.png" alt="Creación de un ticket de soporte" width="800"/>
 
-*Figura 146. Creación de un ticket de soporte con `POST /api/v1/support/tickets`.*
+*Figura 151. Creación de un ticket de soporte con `POST /api/v1/support/tickets`.*
 
 ##### Commits relacionados con los Web Services y su documentación
 
-La Tabla 87 detalla los commits de implementación y documentación de los Web Services.
+La Tabla 88 detalla los commits de implementación y documentación de los Web Services.
 
-**Tabla 87. Services Documentation Evidence for Sprint Review — Commits relacionados con los Web Services y su documentación.**
+**Tabla 88. Services Documentation Evidence for Sprint Review — Commits relacionados con los Web Services y su documentación.**
 
 | Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on (Date) |
 |---|---|---|---|---|---|
@@ -4859,27 +4859,27 @@ La Landing Page es un sitio estático (HTML, CSS y JavaScript, sin paso de compi
 
 El backend de MindFlow (ASP.NET Core) se desplegó en **Railway**. Los pasos realizados fueron los siguientes.
 
-**1. Creación del servicio.** Desde el proyecto en Railway se creó un nuevo servicio con la opción *GitHub Repository*, que permite desplegar la aplicación directamente desde su código fuente (Figura 147).
+**1. Creación del servicio.** Desde el proyecto en Railway se creó un nuevo servicio con la opción *GitHub Repository*, que permite desplegar la aplicación directamente desde su código fuente (Figura 152).
 
 <img src="assets/img/deployment/01-railway-nuevo-servicio.jpeg" alt="Creación de un nuevo servicio en Railway" width="500"/>
 
-*Figura 147. Creación de un nuevo servicio en Railway a partir de un repositorio de GitHub.*
+*Figura 152. Creación de un nuevo servicio en Railway a partir de un repositorio de GitHub.*
 
-**2. Conexión del repositorio.** Se seleccionó el repositorio [mindflow-backend](https://github.com/upc-pre-202620-1acc0238-4950-CogniTech/mindflow-backend) de la organización del equipo. A partir de ese momento, Railway compila y despliega el backend con cada cambio integrado en la rama configurada (Figura 148).
+**2. Conexión del repositorio.** Se seleccionó el repositorio [mindflow-backend](https://github.com/upc-pre-202620-1acc0238-4950-CogniTech/mindflow-backend) de la organización del equipo. A partir de ese momento, Railway compila y despliega el backend con cada cambio integrado en la rama configurada (Figura 153).
 
 <img src="assets/img/deployment/02-railway-repositorio.jpeg" alt="Selección del repositorio mindflow-backend" width="500"/>
 
-*Figura 148. Selección del repositorio `mindflow-backend` en Railway.*
+*Figura 153. Selección del repositorio `mindflow-backend` en Railway.*
 
-**3. Bases de datos.** Desde la opción *Database* se agregaron al proyecto los servicios de datos que necesita el backend: **MySQL**, donde Entity Framework Core persiste la información de los 8 bounded contexts, y **Redis**, que el backend usa como caché (Figura 149).
+**3. Bases de datos.** Desde la opción *Database* se agregaron al proyecto los servicios de datos que necesita el backend: **MySQL**, donde Entity Framework Core persiste la información de los 8 bounded contexts, y **Redis**, que el backend usa como caché (Figura 154).
 
 <img src="assets/img/deployment/03-railway-base-de-datos.jpeg" alt="Bases de datos disponibles en Railway" width="500"/>
 
-*Figura 149. Selección de las bases de datos del backend en Railway.*
+*Figura 154. Selección de las bases de datos del backend en Railway.*
 
-**4. Variables de entorno.** La configuración sensible no se guarda en el repositorio: se registró como variables del servicio en Railway, que las muestra ocultas. Se usa el separador `__` para las claves anidadas de `appsettings.json` (por ejemplo, `ConnectionStrings__DefaultConnection` equivale a `ConnectionStrings:DefaultConnection`). Se registraron las siguientes variables (Tabla 88 y Figura 150):
+**4. Variables de entorno.** La configuración sensible no se guarda en el repositorio: se registró como variables del servicio en Railway, que las muestra ocultas. Se usa el separador `__` para las claves anidadas de `appsettings.json` (por ejemplo, `ConnectionStrings__DefaultConnection` equivale a `ConnectionStrings:DefaultConnection`). Se registraron las siguientes variables (Tabla 89 y Figura 155):
 
-**Tabla 88. Software Deployment Evidence — Variables de entorno de los Web Services.**
+**Tabla 89. Software Deployment Evidence — Variables de entorno de los Web Services.**
 
 | Variable | Uso |
 |---|---|
@@ -4892,7 +4892,7 @@ El backend de MindFlow (ASP.NET Core) se desplegó en **Railway**. Los pasos rea
 
 <img src="assets/img/deployment/04-railway-variables.jpeg" alt="Variables de entorno del servicio en Railway" width="700"/>
 
-*Figura 150. Variables de entorno del servicio del backend en Railway.*
+*Figura 155. Variables de entorno del servicio del backend en Railway.*
 
 **URL de los Web Services (documentación Swagger):** [https://powerful-wholeness-production.up.railway.app/swagger](https://powerful-wholeness-production.up.railway.app/swagger)
 
@@ -4906,7 +4906,7 @@ Durante el Sprint, la aplicación se compiló desde Android Studio y se instaló
 
 Durante el Sprint 1 el equipo trabajó con el flujo GitFlow en los tres repositorios de los productos: cada integrante desarrolló sus cambios en ramas `feature/*` creadas a partir de `develop` y los integró mediante Pull Requests, con mensajes de commit bajo la convención Conventional Commits. A continuación se presentan los analíticos de colaboración de GitHub (*Insights → Contributors*) de cada producto, que muestran los commits de cada integrante en la rama `develop`, sin contar los commits de merge.
 
-**Tabla 89. Team Collaboration Insights — Commits por integrante en el Sprint 1.**
+**Tabla 90. Team Collaboration Insights — Commits por integrante en el Sprint 1.**
 
 | Team Member | GitHub Username | Landing Page | Web Services | Mobile Application |
 |:---|:---|:---:|:---:|:---:|
@@ -4918,27 +4918,27 @@ Durante el Sprint 1 el equipo trabajó con el flujo GitFlow en los tres reposito
 
 ##### Landing Page
 
-En el repositorio [mindflow-landingPage](https://github.com/upc-pre-202620-1acc0238-4950-CogniTech/mindflow-landingPage) participaron cuatro integrantes. Güere Calero construyó el sitio (página principal, página Nosotros e internacionalización), mientras que Díaz De la Cruz, Cabrera Sotelo y Limache Coronel documentaron el repositorio: el enlace del sitio desplegado, su formato y la descripción de las secciones de la página (Figura 151).
+En el repositorio [mindflow-landingPage](https://github.com/upc-pre-202620-1acc0238-4950-CogniTech/mindflow-landingPage) participaron cuatro integrantes. Güere Calero construyó el sitio (página principal, página Nosotros e internacionalización), mientras que Díaz De la Cruz, Cabrera Sotelo y Limache Coronel documentaron el repositorio: el enlace del sitio desplegado, su formato y la descripción de las secciones de la página (Figura 156).
 
 <img src="assets/img/Insights/Insights_TB1_Landing.png" alt="Insights del repositorio mindflow-landingPage" width="800"/>
 
-*Figura 151. Team Collaboration Insights del repositorio `mindflow-landingPage` durante el Sprint 1.*
+*Figura 156. Team Collaboration Insights del repositorio `mindflow-landingPage` durante el Sprint 1.*
 
 ##### Web Services
 
-En el repositorio [mindflow-backend](https://github.com/upc-pre-202620-1acc0238-4950-CogniTech/mindflow-backend), Güere Calero y Díaz De la Cruz co-lideraron la implementación de los 8 bounded contexts. Güere Calero concentró la mayor cantidad de commits, y Díaz De la Cruz implementó los bounded contexts de Notifications, Support, Subscriptions y Analytics, junto con el checkout de Stripe, los reportes en PDF y las notificaciones por correo (Figura 152).
+En el repositorio [mindflow-backend](https://github.com/upc-pre-202620-1acc0238-4950-CogniTech/mindflow-backend), Güere Calero y Díaz De la Cruz co-lideraron la implementación de los 8 bounded contexts. Güere Calero concentró la mayor cantidad de commits, y Díaz De la Cruz implementó los bounded contexts de Notifications, Support, Subscriptions y Analytics, junto con el checkout de Stripe, los reportes en PDF y las notificaciones por correo (Figura 157).
 
 <img src="assets/img/Insights/Insights_TB1_Backends.png" alt="Insights del repositorio mindflow-backend" width="800"/>
 
-*Figura 152. Team Collaboration Insights del repositorio `mindflow-backend` durante el Sprint 1.*
+*Figura 157. Team Collaboration Insights del repositorio `mindflow-backend` durante el Sprint 1.*
 
 ##### Mobile Application
 
-En el repositorio [mindflow-frontend](https://github.com/upc-pre-202620-1acc0238-4950-CogniTech/mindflow-frontend) participaron cuatro integrantes. Güere Calero y Cabrera Sotelo desarrollaron la mayor parte de las pantallas y su conexión con el backend, mientras que Díaz De la Cruz implementó la base de capas DDD de la app y el checkout de prueba de Stripe, y Limache Coronel agregó el botón flotante del chat de IA y reorganizó el chat en las capas de aplicación y dominio (Figura 153).
+En el repositorio [mindflow-frontend](https://github.com/upc-pre-202620-1acc0238-4950-CogniTech/mindflow-frontend) participaron cuatro integrantes. Güere Calero y Cabrera Sotelo desarrollaron la mayor parte de las pantallas y su conexión con el backend, mientras que Díaz De la Cruz implementó la base de capas DDD de la app y el checkout de prueba de Stripe, y Limache Coronel agregó el botón flotante del chat de IA y reorganizó el chat en las capas de aplicación y dominio (Figura 158).
 
 <img src="assets/img/Insights/Insights_TB1_Frontend.png" alt="Insights del repositorio mindflow-frontend" width="800"/>
 
-*Figura 153. Team Collaboration Insights del repositorio `mindflow-frontend` durante el Sprint 1.*
+*Figura 158. Team Collaboration Insights del repositorio `mindflow-frontend` durante el Sprint 1.*
 
 ### 4.2.2. Sprint 2
 
@@ -4952,9 +4952,9 @@ En el segundo Sprint el equipo completa la conexión de la Mobile Application co
 
 #### 4.2.2.1. Sprint Planning 2
 
-El Sprint Planning Meeting del Sprint 2 partió de la revisión de lo entregado en el Sprint 1 y de los hallazgos de las entrevistas de validación y de la evaluación heurística. A partir de ellos el equipo definió el objetivo del Sprint y seleccionó las User Stories del Product Backlog (Tabla 14) que aportan directamente a ese objetivo (Tabla 90).
+El Sprint Planning Meeting del Sprint 2 partió de la revisión de lo entregado en el Sprint 1 y de los hallazgos de las entrevistas de validación y de la evaluación heurística. A partir de ellos el equipo definió el objetivo del Sprint y seleccionó las User Stories del Product Backlog (Tabla 14) que aportan directamente a ese objetivo (Tabla 91).
 
-**Tabla 90. Sprint 2 — Sprint Planning 2.**
+**Tabla 91. Sprint 2 — Sprint Planning 2.**
 
 | Sprint # | Sprint 2 |
 |---|---|
@@ -4965,19 +4965,19 @@ El Sprint Planning Meeting del Sprint 2 partió de la revisión de lo entregado 
 | Prepared By | Cabrera Sotelo, Camila Celeste |
 | Attendees | Cabrera Sotelo, Camila Celeste / Díaz De la Cruz, Sebastián Gabriel / Güere Calero, Fernando Julio / Jáuregui Cerna, Jean Franco / Limache Coronel, Imanol Fabrizio |
 | Sprint 1 Review Summary | Se entregaron los tres productos de la solución. El backend de los 8 bounded contexts quedó desplegado en Railway con su documentación Swagger, y el Landing Page se publicó en GitHub Pages. La Mobile Application implementó ocho vistas que cubren el recorrido completo del usuario; el registro e inicio de sesión, la entrada de diario con la respuesta de Google Gemini, el chat con MindFlow AI y el pago con Stripe en modo prueba ya consumen el backend real. Quedaron pendientes la conexión de Diario, Hábitos, Analíticas y Configuración, que aún trabajan con SQLite, además del bloqueo por PIN, los recordatorios y el envío de tickets de soporte. Las cinco entrevistas de validación confirmaron la propuesta de valor en ambos segmentos, y la evaluación heurística identificó 16 problemas, 4 de ellos de severidad 3. |
-| Sprint 1 Retrospective Summary | Como aciertos, el equipo destacó el reparto de los bounded contexts entre co-líderes, que permitió avanzar backend y aplicación en paralelo, y el uso de Pull Requests con Conventional Commits en el backend. Como oportunidades de mejora, identificó que la aplicación se conectó al backend recién al final del Sprint, que la participación en los repositorios fue desigual entre integrantes (Tabla 89) y que parte de los commits del frontend se integraron directamente en `develop`. Para el Sprint 2 acordó conectar cada vista al backend desde el inicio, trabajar todas las funcionalidades en ramas `feature/*` con Pull Request y repartir las tareas según la matriz de liderazgo (Tabla 91). |
+| Sprint 1 Retrospective Summary | Como aciertos, el equipo destacó el reparto de los bounded contexts entre co-líderes, que permitió avanzar backend y aplicación en paralelo, y el uso de Pull Requests con Conventional Commits en el backend. Como oportunidades de mejora, identificó que la aplicación se conectó al backend recién al final del Sprint, que la participación en los repositorios fue desigual entre integrantes (Tabla 90) y que parte de los commits del frontend se integraron directamente en `develop`. Para el Sprint 2 acordó conectar cada vista al backend desde el inicio, trabajar todas las funcionalidades en ramas `feature/*` con Pull Request y repartir las tareas según la matriz de liderazgo (Tabla 92). |
 | **Sprint Goal & User Stories** | |
 | Sprint 2 Goal | Nuestro enfoque está en que la Mobile Application funcione por completo sobre el backend: diario, hábitos, analíticas y cuenta del usuario sincronizados con los Web Services, junto con el bloqueo por PIN y el canal de soporte. Creemos que esto entrega a los estudiantes universitarios y a los profesionales jóvenes la confianza de que su historial emocional y sus hábitos se conservan entre dispositivos y quedan protegidos. Esto se confirmará cuando un usuario registre una entrada y complete un hábito, los vea reflejados en el calendario y en las analíticas al iniciar sesión en otro dispositivo, abra la aplicación solo después de ingresar su PIN y reciba dentro de la aplicación la respuesta a un ticket de soporte. |
 | Sprint 2 Velocity | 30 |
 | Sum of Story Points | 28 |
 
-Las User Stories seleccionadas para el Sprint 2 y sus Story Points se detallan en la Tabla 92: US04 (2), US05 (2), US07 (3), US16 (3), US17 (5), US21 (3), US22 (2), US31 (5) y US37 (3).
+Las User Stories seleccionadas para el Sprint 2 y sus Story Points se detallan en la Tabla 93: US04 (2), US05 (2), US07 (3), US16 (3), US17 (5), US21 (3), US22 (2), US31 (5) y US37 (3).
 
 #### 4.2.2.2. Aspect Leaders and Collaborators
 
-Para el Sprint 2 el equipo organizó el trabajo en seis aspectos: la integración de Diario, Hábitos y Analíticas con el backend; la seguridad y la gestión de la cuenta; el soporte y las notificaciones dentro de la aplicación; el despliegue y la documentación de los Web Services; el Landing Page y su contenido legal; y la validación, los videos y la evidencia del Sprint Review. Cada aspecto tiene un líder (**L**) responsable de su entrega y colaboradores (**C**) que apoyan su ejecución. La asignación de tareas del Sprint Backlog 2 sigue esta matriz (Tabla 91).
+Para el Sprint 2 el equipo organizó el trabajo en seis aspectos: la integración de Diario, Hábitos y Analíticas con el backend; la seguridad y la gestión de la cuenta; el soporte y las notificaciones dentro de la aplicación; el despliegue y la documentación de los Web Services; el Landing Page y su contenido legal; y la validación, los videos y la evidencia del Sprint Review. Cada aspecto tiene un líder (**L**) responsable de su entrega y colaboradores (**C**) que apoyan su ejecución. La asignación de tareas del Sprint Backlog 2 sigue esta matriz (Tabla 92).
 
-**Tabla 91. Sprint 2 — Aspect Leaders and Collaborators.**
+**Tabla 92. Sprint 2 — Aspect Leaders and Collaborators.**
 
 | Team Member (Last Name, First Name) | GitHub Username | Integración de Diario, Hábitos y Analíticas | Seguridad y Cuenta (PIN, Perfil, Eliminación) | Soporte y Notificaciones | Web Services — Despliegue y Documentación | Landing Page y Contenido Legal | Validación, Videos y Evidencia del Sprint Review |
 |:---|:---|:---:|:---:|:---:|:---:|:---:|:---:|
@@ -4991,9 +4991,9 @@ Cabrera Sotelo lidera la integración de Diario, Hábitos y Analíticas porque i
 
 #### 4.2.2.3. Sprint Backlog 2
 
-El objetivo del Sprint 2 es que la Mobile Application funcione por completo sobre el backend desplegado y que el usuario pueda proteger su cuenta y pedir ayuda desde la aplicación. Las User Stories del Sprint se descompusieron en tareas de la aplicación que consumen los endpoints documentados en la sección 4.2.1.7, y se agregaron tareas que no dependen de una User Story en particular: el despliegue y la documentación del backend, las correcciones de la evaluación heurística, el contenido legal del Landing Page y la evidencia del Sprint Review (Tabla 92).
+El objetivo del Sprint 2 es que la Mobile Application funcione por completo sobre el backend desplegado y que el usuario pueda proteger su cuenta y pedir ayuda desde la aplicación. Las User Stories del Sprint se descompusieron en tareas de la aplicación que consumen los endpoints documentados en la sección 4.2.1.7, y se agregaron tareas que no dependen de una User Story en particular: el despliegue y la documentación del backend, las correcciones de la evaluación heurística, el contenido legal del Landing Page y la evidencia del Sprint Review (Tabla 93).
 
-**Tabla 92. Sprint 2 — Sprint Backlog 2.**
+**Tabla 93. Sprint 2 — Sprint Backlog 2.**
 
 | Sprint # | Sprint 2 | | | | | | |
 |---|---|---|---|---|---|---|---|
@@ -5004,7 +5004,7 @@ El objetivo del Sprint 2 es que la Mobile Application funcione por completo sobr
 | US21 | Creación de hábitos | T04 | Gestionar hábitos con el backend | Crear, editar y eliminar hábitos con `POST`, `PUT` y `DELETE /api/v1/habits`, y listar con `GET /api/v1/habits`. | 4 | whcamm | Implementada |
 | US22 | Registro de cumplimiento de hábitos | T05 | Registrar cumplimientos en el backend | Marcar un hábito como cumplido con `POST /api/v1/habit-logs` y refrescar su racha. | 3 | whcamm | Implementada |
 | US31 | Dashboard de analítica | T06 | Mostrar el dashboard con datos del backend | Calcular las métricas del periodo con `GET /api/v1/analytics/dashboard` en lugar de hacerlo en el dispositivo. | 4 | whcamm | Implementada |
-| US31 | Dashboard de analítica | T07 | Indicar el origen y la sincronización de los datos | Mostrar en Analíticas la fecha de la última sincronización con el backend (problema mostrado en las Figuras 180 y 181). | 2 | whcamm | Implementada |
+| US31 | Dashboard de analítica | T07 | Indicar el origen y la sincronización de los datos | Mostrar en Analíticas la fecha de la última sincronización con el backend (problema mostrado en las Figuras 210 y 211). | 2 | whcamm | Implementada |
 | US04 | Bloqueo mediante PIN | T08 | Pantalla de bloqueo por PIN | Solicitar el PIN al abrir la aplicación y validarlo con `POST /api/v1/users/pin/verify`. | 4 | JFranco556 | Implementada |
 | US04 | Bloqueo mediante PIN | T09 | Activar y desactivar el PIN | Configurar el PIN desde Configuración con `POST /api/v1/users/pin` y `DELETE /api/v1/users/pin`, y consultar su estado con `GET /api/v1/users/pin/status`. | 2 | JFranco556 | Implementada |
 | US05 | Perfil de usuario | T10 | Editar el perfil en el backend | Cargar y guardar nombre y ocupación con `GET` y `PUT /api/v1/users/profile`. | 2 | JFranco556 | Implementada |
@@ -5026,7 +5026,7 @@ El objetivo del Sprint 2 es que la Mobile Application funcione por completo sobr
 
 Se revisó la rama `develop` de los cuatro repositorios del producto después del Sprint Planning 2 (12/10/2026) y hasta el 10/11/2026. Las fechas se expresan en UTC. La aplicación Android original (`mindflow-frontend`, Kotlin/Jetpack Compose) y la nueva aplicación (`mindflow-mobile-flutter`, Flutter/Dart) se registran por separado. Los commits de merge no se contabilizan como una segunda implementación.
 
-**Tabla 93. Sprint 2 — Development Evidence by Repository.**
+**Tabla 94. Sprint 2 — Development Evidence by Repository.**
 
 | Repository | Branch | Commit Id | Message | Body | Date |
 |---|---|---|---|---|---|
@@ -5047,17 +5047,17 @@ Se revisó la rama `develop` de los cuatro repositorios del producto después de
 
 La revisión de `develop` separa pruebas implementadas de especificaciones propuestas. La existencia de un archivo de prueba o de un commit no equivale a una ejecución aprobada.
 
-**Tabla 94. Testing Suite — Inventario y relación con las User Stories.**
+**Tabla 95. Testing Suite — Inventario y relación con las User Stories.**
 
 | Tipo | Archivo o evidencia | Casos identificados | User Stories | Estado |
 |---|---|---|---|---|
 | Unit | [`HabitPolicyTest.kt`](https://github.com/upc-pre-202620-1acc0238-4950-CogniTech/mindflow-frontend/blob/develop/app/src/test/java/com/cognitech/mindflow/domain/service/HabitPolicyTest.kt) (Android Kotlin) | Tres métodos `@Test`: clasificación, racha y estrés. | US21, US22 (lógica de dominio relacionada). | Implementado antes del Sprint 2; sin resultado de ejecución adjunto. |
 | Unit | [`ChatUseCasesTest.kt`](https://github.com/upc-pre-202620-1acc0238-4950-CogniTech/mindflow-frontend/blob/develop/app/src/test/java/com/cognitech/mindflow/application/ChatUseCasesTest.kt) (Android Kotlin) | Dos métodos `@Test`: respuesta y bienvenida del asistente. | Regresión de chat anterior; no US priorizada del Sprint 2. | Implementado antes del Sprint 2; sin resultado de ejecución adjunto. |
-| Widget | [`test/widget_test.dart`](https://github.com/upc-pre-202620-1acc0238-4950-CogniTech/mindflow-mobile-flutter/blob/develop/test/widget_test.dart) (Flutter) | Un `testWidgets`: inicia `MindFlowApp` y espera un `CircularProgressIndicator` mientras se resuelve la sesión. | Infraestructura transversal; no valida por sí solo una US priorizada. | Implementado en el scaffold de Flutter. Ejecutado el 12/11/2026: 1 de 1 prueba aprobada (Tabla 97). |
+| Widget | [`test/widget_test.dart`](https://github.com/upc-pre-202620-1acc0238-4950-CogniTech/mindflow-mobile-flutter/blob/develop/test/widget_test.dart) (Flutter) | Un `testWidgets`: inicia `MindFlowApp` y espera un `CircularProgressIndicator` mientras se resuelve la sesión. | Infraestructura transversal; no valida por sí solo una US priorizada. | Implementado en el scaffold de Flutter. Ejecutado el 12/11/2026: 1 de 1 prueba aprobada (Tabla 98). |
 | Integration | Backend + cliente Android Kotlin / cliente Flutter + MySQL | Autenticación, PIN, perfil, diario, hábitos, analíticas y soporte contra servicios reales. | US04, US05, US07, US16, US17, US21, US22, US31, US37. | No se identificó una suite automatizada ni resultados versionados. |
 | Acceptance | Archivos `.feature` en [`gherkin/`](gherkin/) | Escenarios BDD en inglés. | Nueve US del Sprint 2. | Especificaciones propuestas; no hay *step definitions* ni ejecución acreditada. |
 
-**Tabla 95. Gherkin — Trazabilidad de especificaciones de aceptación.**
+**Tabla 96. Gherkin — Trazabilidad de especificaciones de aceptación.**
 
 | User Story | Archivo `.feature` propuesto | Estado |
 |---|---|---|
@@ -5067,7 +5067,7 @@ La revisión de `develop` separa pruebas implementadas de especificaciones propu
 | US31 | [`gherkin/analytics.feature`](gherkin/analytics.feature) | Especificación de aceptación (no automatizada). |
 | US37 | [`gherkin/support.feature`](gherkin/support.feature) | Especificación de aceptación (no automatizada). |
 
-**Tabla 96. Testing Commits.**
+**Tabla 97. Testing Commits.**
 
 | Repository | Branch | Commit Id | Message | Body | Date |
 |---|---|---|---|---|---|
@@ -5075,7 +5075,7 @@ La revisión de `develop` separa pruebas implementadas de especificaciones propu
 | `mindflow-frontend` | `develop` | [`7bbe3caf8b7b`](https://github.com/upc-pre-202620-1acc0238-4950-CogniTech/mindflow-frontend/commit/7bbe3caf8b7b53c2267d700776c882b922ff64a0) | `refactor(chat): route AI chat through application and domain layers` | Sin cuerpo. El diff añade `ChatUseCasesTest.kt`. | 2026-10-02 23:23:22 UTC |
 | `mindflow-mobile-flutter` | `develop` | [`6e285faab169`](https://github.com/upc-pre-202620-1acc0238-4950-CogniTech/mindflow-mobile-flutter/commit/6e285faab169bea11a2104356fd98f9cf9271be9) | `Scaffold Flutter project: core infra, auth flow, and Today screen wired to the real backend` | El cuerpo original declara `Project scaffold (flutter create)`; el diff introduce `test/widget_test.dart`. | 2026-11-04 00:08:17 UTC |
 
-**Tabla 97. Testing Suite — Ejecución del Widget Test de Flutter.**
+**Tabla 98. Testing Suite — Ejecución del Widget Test de Flutter.**
 
 | Campo | Valor |
 |---|---|
@@ -5086,13 +5086,13 @@ La revisión de `develop` separa pruebas implementadas de especificaciones propu
 | Prueba ejecutada | `test/widget_test.dart`: *App boots and shows a loading state while resolving the session* |
 | Resultado | PASS: 1 prueba ejecutada, 1 aprobada, 0 fallidas (`All tests passed!`) |
 
-El único resultado informado como PASS es el del Widget Test de Flutter de la Tabla 97, que valida el arranque de la aplicación y no cubre por sí solo ninguna User Story priorizada. Las pruebas unitarias de Android Kotlin, las pruebas de integración y las especificaciones Gherkin (que no tienen *step definitions*) no tienen una ejecución acreditada en esta revisión.
+El único resultado informado como PASS es el del Widget Test de Flutter de la Tabla 98, que valida el arranque de la aplicación y no cubre por sí solo ninguna User Story priorizada. Las pruebas unitarias de Android Kotlin, las pruebas de integración y las especificaciones Gherkin (que no tienen *step definitions*) no tienen una ejecución acreditada en esta revisión.
 
 ##### Pruebas de aceptación ejecutadas después del Sprint
 
 El 30/11/2026 se ejecutaron pruebas de aceptación de las nueve User Stories del Sprint contra el backend desplegado en Railway, en el commit [`35cc546`](https://github.com/upc-pre-202620-1acc0238-4950-CogniTech/mindflow-mobile-flutter/commit/35cc546) de `mindflow-mobile-flutter` (`test/sprint2_acceptance_deployed_test.dart`). Cada ejecución crea una cuenta de prueba nueva en el servicio, recorre el flujo de cada historia con los ViewModels y el cliente de API reales de la aplicación, y elimina la cuenta al terminar. Las pruebas se hicieron después del Sprint 2 y no forman parte de su evidencia original. Además de las historias, confirman que el servicio desplegado tiene los cambios más recientes del backend: plan Premium por defecto, cambio de plan, exportación solo para Premium, resumen semanal y nube de palabras. Las mismas historias tienen una versión rápida con un servidor simulado (commit [`cab3d3a56e69`](https://github.com/upc-pre-202620-1acc0238-4950-CogniTech/mindflow-mobile-flutter/commit/cab3d3a56e69), `test/sprint2_acceptance_test.dart`), que se usa durante el desarrollo.
 
-**Tabla 97.1. Testing Suite — Pruebas de aceptación contra el backend desplegado (ejecución del 30/11/2026).**
+**Tabla 99. Testing Suite — Pruebas de aceptación contra el backend desplegado (ejecución del 30/11/2026).**
 
 | User Story | Caso de prueba | Resultado |
 |---|---|---|
@@ -5108,7 +5108,7 @@ El 30/11/2026 se ejecutaron pruebas de aceptación de las nueve User Stories del
 | US35 y US36 (planes) | Al bajar a Freemium el servidor responde `403` al exportar PDF y CSV, y volver a Premium responde `409` y entrega una dirección de Stripe Checkout. | PASS |
 | US07 Eliminación de cuenta | Elimina la cuenta y la sesión deja de ser válida. | PASS |
 
-**Tabla 97.2. Testing Suite — Ejecución de las pruebas de aceptación contra el backend desplegado.**
+**Tabla 100. Testing Suite — Ejecución de las pruebas de aceptación contra el backend desplegado.**
 
 | Campo | Valor |
 |---|---|
@@ -5123,7 +5123,7 @@ Estas pruebas ejercitan la red, la API y la base de datos del servicio desplegad
 
 #### 4.2.2.6. Execution Evidence for Sprint Review
 
-En el Sprint 2 el equipo construyó la Mobile Application en **Flutter (Dart)** (Google, s. f.-a) en el repositorio [`mindflow-mobile-flutter`](https://github.com/upc-pre-202620-1acc0238-4950-CogniTech/mindflow-mobile-flutter), conectada desde el inicio a los Web Services desplegados en Railway (sección 4.2.2.8). La aplicación Android en Kotlin del Sprint 1 se mantiene en su repositorio y en este Sprint solo cambió su URL base hacia el nuevo servicio (`ac85aede7a5b`, Tabla 93).
+En el Sprint 2 el equipo construyó la Mobile Application en **Flutter (Dart)** (Google, s. f.-a) en el repositorio [`mindflow-mobile-flutter`](https://github.com/upc-pre-202620-1acc0238-4950-CogniTech/mindflow-mobile-flutter), conectada desde el inicio a los Web Services desplegados en Railway (sección 4.2.2.8). La aplicación Android en Kotlin del Sprint 1 se mantiene en su repositorio y en este Sprint solo cambió su URL base hacia el nuevo servicio (`ac85aede7a5b`, Tabla 94).
 
 Logros principales del Sprint:
 
@@ -5137,17 +5137,17 @@ Logros principales del Sprint:
 
 ##### Vistas implementadas
 
-**Tabla 98. Execution Evidence for Sprint Review — Vistas implementadas en la Mobile Application (Flutter).**
+**Tabla 101. Execution Evidence for Sprint Review — Vistas implementadas en la Mobile Application (Flutter).**
 
 | Vista | Funcionalidad implementada | User Stories | Conexión con el backend |
 |---|---|---|---|
 | Acceso | Inicio de sesión, registro con visibilidad de la contraseña y recuperación de contraseña. | US01, US02 | `POST /api/v1/users/sign-in`, `POST /api/v1/users/sign-up`, `POST /api/v1/users/forgot-password` |
 | Hoy | Pantalla de inicio con acceso a una nueva entrada y a las entradas recientes. | US11, US12, US13 | `POST /api/v1/journal/entries`, `GET /api/v1/journal/entries` |
-| Diario | Alternancia entre Lista y Calendario, búsqueda por palabra clave, filtros por categoría y sentimiento, calendario mensual coloreado según el sentimiento con el detalle del día, y detalle de entrada con edición, eliminación con confirmación y respuesta de la IA (Figura 154). | US16, US17 | `GET /api/v1/journal/entries` (parámetro `q`), `GET`, `PUT` y `DELETE /api/v1/journal/entries/{id}` |
-| Hábitos | Tres pestañas: Rutinas, Sugerencias IA e Historial. Rutinas muestra el progreso diario, filtra por nombre y estado, agrega hábitos (nombre, categoría y frecuencia), marca su cumplimiento del día y elimina con pulsación larga (Figura 155). | US21, US22, US23, US28 | `GET`, `POST` y `DELETE /api/v1/habits`; `GET`, `POST` y `DELETE /api/v1/habit-logs`; `POST /api/v1/habits/suggestions` |
-| Análisis | Entradas, hábitos activos y mejor racha del periodo; alternancia Semana/Mes; positividad general con la distribución Positivo/Neutral/Negativo; hábitos completados; exportación en PDF y CSV (Figura 156). | US31, US35, US36 | `GET /api/v1/analytics/dashboard` (`from`, `to`), `GET /api/v1/analytics/report.pdf`, `GET /api/v1/analytics/report.csv` |
-| Bloqueo por PIN | Pantalla que solicita el PIN de 4 dígitos al abrir la aplicación, con la opción «Olvidé mi PIN, cerrar sesión» (Figura 157). | US04 | `GET /api/v1/users/pin/status`, `POST /api/v1/users/pin/verify` |
-| Soporte | Aviso de la Línea 113 con botón de llamada, formulario para enviar un ticket, lista «Mis tickets», detalle del ticket con su conversación y preguntas frecuentes (Figura 158). | US37 | `POST` y `GET /api/v1/support/tickets`, `GET /api/v1/support/tickets/{id}`, `POST /api/v1/support/tickets/{id}/messages` |
+| Diario | Alternancia entre Lista y Calendario, búsqueda por palabra clave, filtros por categoría y sentimiento, calendario mensual coloreado según el sentimiento con el detalle del día, y detalle de entrada con edición, eliminación con confirmación y respuesta de la IA (Figura 159). | US16, US17 | `GET /api/v1/journal/entries` (parámetro `q`), `GET`, `PUT` y `DELETE /api/v1/journal/entries/{id}` |
+| Hábitos | Tres pestañas: Rutinas, Sugerencias IA e Historial. Rutinas muestra el progreso diario, filtra por nombre y estado, agrega hábitos (nombre, categoría y frecuencia), marca su cumplimiento del día y elimina con pulsación larga (Figura 160). | US21, US22, US23, US28 | `GET`, `POST` y `DELETE /api/v1/habits`; `GET`, `POST` y `DELETE /api/v1/habit-logs`; `POST /api/v1/habits/suggestions` |
+| Análisis | Entradas, hábitos activos y mejor racha del periodo; alternancia Semana/Mes; positividad general con la distribución Positivo/Neutral/Negativo; hábitos completados; exportación en PDF y CSV (Figura 161). | US31, US35, US36 | `GET /api/v1/analytics/dashboard` (`from`, `to`), `GET /api/v1/analytics/report.pdf`, `GET /api/v1/analytics/report.csv` |
+| Bloqueo por PIN | Pantalla que solicita el PIN de 4 dígitos al abrir la aplicación, con la opción «Olvidé mi PIN, cerrar sesión» (Figura 162). | US04 | `GET /api/v1/users/pin/status`, `POST /api/v1/users/pin/verify` |
+| Soporte | Aviso de la Línea 113 con botón de llamada, formulario para enviar un ticket, lista «Mis tickets», detalle del ticket con su conversación y preguntas frecuentes (Figura 163). | US37 | `POST` y `GET /api/v1/support/tickets`, `GET /api/v1/support/tickets/{id}`, `POST /api/v1/support/tickets/{id}/messages` |
 | Ajustes | Perfil (nombre y ocupación), activación y desactivación del PIN, modo oscuro, idioma, plan actual, cierre de sesión y eliminación de la cuenta. | US04, US05, US07 | `GET` y `PUT /api/v1/users/profile`, `POST` y `DELETE /api/v1/users/pin`, `DELETE /api/v1/users`, `GET /api/v1/subscriptions/me` |
 | Notificaciones | Bandeja de notificaciones con contador de no leídas y opciones para marcar una o todas como leídas. | US37 | `GET /api/v1/notifications`, `GET /api/v1/notifications/unread-count`, `POST /api/v1/notifications/{id}/read`, `POST /api/v1/notifications/read-all` |
 | Valoración de la IA | Calificación de las respuestas de MindFlow AI e historial de valoraciones. | US26 | `POST /api/v1/ai-feedback`, `GET /api/v1/ai-feedback`, `GET /api/v1/ai-feedback/summary` |
@@ -5156,57 +5156,57 @@ Logros principales del Sprint:
 
 ##### Trazabilidad con las User Stories del Sprint
 
-**Tabla 99. Execution Evidence for Sprint Review — Trazabilidad de las User Stories del Sprint 2.**
+**Tabla 102. Execution Evidence for Sprint Review — Trazabilidad de las User Stories del Sprint 2.**
 
-| User Story | Vista | Tareas del Sprint Backlog (Tabla 92) | Commit de implementación (Tabla 93) | Captura |
+| User Story | Vista | Tareas del Sprint Backlog (Tabla 93) | Commit de implementación (Tabla 94) | Captura |
 |---|---|---|---|---|
-| US04 Bloqueo mediante PIN | Bloqueo por PIN y Ajustes | T08, T09 | `766784eacf80`, `fab69a3854bf` | Figura 157 |
+| US04 Bloqueo mediante PIN | Bloqueo por PIN y Ajustes | T08, T09 | `766784eacf80`, `fab69a3854bf` | Figura 162 |
 | US05 Perfil de usuario | Ajustes | T10 | `fab69a3854bf` | — |
 | US07 Eliminación de cuenta | Ajustes | T11 | `fab69a3854bf` | — |
-| US16 Búsqueda por palabras clave | Diario | T03 | `56e598eebbbf` | Figura 154 |
-| US17 Calendario de estado de ánimo | Diario (Calendario) | T01, T02 | `56e598eebbbf` | Figura 154 |
-| US21 Creación de hábitos | Hábitos | T04 | `5c6246b15356` | Figura 155 |
-| US22 Registro de cumplimiento de hábitos | Hábitos | T05 | `5c6246b15356` | Figura 155 |
-| US31 Dashboard de analítica | Análisis | T06 | `f2ca6e777dc3` | Figura 156 |
-| US37 Soporte técnico | Soporte y Notificaciones | T12, T13, T14 | `206f4aec632b` | Figura 158 |
+| US16 Búsqueda por palabras clave | Diario | T03 | `56e598eebbbf` | Figura 159 |
+| US17 Calendario de estado de ánimo | Diario (Calendario) | T01, T02 | `56e598eebbbf` | Figura 159 |
+| US21 Creación de hábitos | Hábitos | T04 | `5c6246b15356` | Figura 160 |
+| US22 Registro de cumplimiento de hábitos | Hábitos | T05 | `5c6246b15356` | Figura 160 |
+| US31 Dashboard de analítica | Análisis | T06 | `f2ca6e777dc3` | Figura 161 |
+| US37 Soporte técnico | Soporte y Notificaciones | T12, T13, T14 | `206f4aec632b` | Figura 163 |
 
 ##### Capturas de la aplicación
 
 Las capturas corresponden a la versión de la aplicación instalada en un dispositivo Android el 12/11/2026, en modo oscuro e idioma español, con una cuenta recién registrada. Por eso el Diario y las métricas de Análisis se muestran sin entradas registradas.
 
-**1. Diario, vista Calendario.** El calendario de noviembre de 2026 marca el día actual, incluye la leyenda de colores Positivo, Neutral y Negativo, y muestra debajo la lista de entradas del día seleccionado (Figura 154).
+**1. Diario, vista Calendario.** El calendario de noviembre de 2026 marca el día actual, incluye la leyenda de colores Positivo, Neutral y Negativo, y muestra debajo la lista de entradas del día seleccionado (Figura 159).
 
 <img src="assets/img/flutter-execution/Flutter_Diario_Calendario_AV2.jpeg" alt="Vista Calendario del Diario en la aplicación Flutter" width="300"/>
 
-*Figura 154. Diario en vista Calendario de la Mobile Application (Flutter), con la leyenda de estados de ánimo.*
+*Figura 159. Diario en vista Calendario de la Mobile Application (Flutter), con la leyenda de estados de ánimo.*
 
-**2. Hábitos, pestaña Rutinas.** Se muestran las pestañas Rutinas, Sugerencias IA e Historial, el botón para agregar un hábito, el progreso diario («0 de 3 activos»), el filtro por nombre y estado (Todos, Hechos, Pendientes) y tres hábitos con su categoría, frecuencia y racha (Figura 155).
+**2. Hábitos, pestaña Rutinas.** Se muestran las pestañas Rutinas, Sugerencias IA e Historial, el botón para agregar un hábito, el progreso diario («0 de 3 activos»), el filtro por nombre y estado (Todos, Hechos, Pendientes) y tres hábitos con su categoría, frecuencia y racha (Figura 160).
 
 <img src="assets/img/flutter-execution/Flutter_Habitos_Rutinas_AV2.jpeg" alt="Pestaña Rutinas de Hábitos en la aplicación Flutter" width="300"/>
 
-*Figura 155. Hábitos, pestaña Rutinas, de la Mobile Application (Flutter).*
+*Figura 160. Hábitos, pestaña Rutinas, de la Mobile Application (Flutter).*
 
-**3. Análisis.** La pantalla presenta las tarjetas de entradas, hábitos activos y mejor racha, el selector Semana/Mes, la positividad general con la distribución por sentimiento, los hábitos completados y los botones para exportar el reporte en PDF y CSV (Figura 156).
+**3. Análisis.** La pantalla presenta las tarjetas de entradas, hábitos activos y mejor racha, el selector Semana/Mes, la positividad general con la distribución por sentimiento, los hábitos completados y los botones para exportar el reporte en PDF y CSV (Figura 161).
 
 <img src="assets/img/flutter-execution/Flutter_Analisis_AV2.jpeg" alt="Pantalla de Análisis en la aplicación Flutter" width="300"/>
 
-*Figura 156. Análisis de la Mobile Application (Flutter), con la selección Mes y la exportación de datos.*
+*Figura 161. Análisis de la Mobile Application (Flutter), con la selección Mes y la exportación de datos.*
 
-**4. Bloqueo por PIN.** Al abrir la aplicación con un PIN configurado se solicita el código de 4 dígitos. El botón «Continuar» se habilita al completarlo y el enlace inferior permite cerrar la sesión si el usuario lo olvidó (Figura 157).
+**4. Bloqueo por PIN.** Al abrir la aplicación con un PIN configurado se solicita el código de 4 dígitos. El botón «Continuar» se habilita al completarlo y el enlace inferior permite cerrar la sesión si el usuario lo olvidó (Figura 162).
 
 <img src="assets/img/flutter-execution/Flutter_Bloqueo_PIN_AV2.jpeg" alt="Pantalla de bloqueo por PIN en la aplicación Flutter" width="300"/>
 
-*Figura 157. Pantalla de bloqueo por PIN de la Mobile Application (Flutter).*
+*Figura 162. Pantalla de bloqueo por PIN de la Mobile Application (Flutter).*
 
-**5. Soporte.** La pantalla ofrece la Línea 113 con el botón «Llamar al 113», el formulario «Enviar un ticket» y las preguntas frecuentes (privacidad de las entradas, funcionamiento de MindFlow AI, pausa de hábitos y alcance de Premium) (Figura 158).
+**5. Soporte.** La pantalla ofrece la Línea 113 con el botón «Llamar al 113», el formulario «Enviar un ticket» y las preguntas frecuentes (privacidad de las entradas, funcionamiento de MindFlow AI, pausa de hábitos y alcance de Premium) (Figura 163).
 
 <img src="assets/img/flutter-execution/Flutter_Soporte_AV2.jpeg" alt="Pantalla de Soporte en la aplicación Flutter" width="300"/>
 
-*Figura 158. Soporte de la Mobile Application (Flutter), con el formulario de tickets y las preguntas frecuentes.*
+*Figura 163. Soporte de la Mobile Application (Flutter), con el formulario de tickets y las preguntas frecuentes.*
 
 ##### Video de navegación
 
-Este video de navegación de la Mobile Application en Flutter recorre los flujos principales implementados en el Sprint 2: sesión y bloqueo por PIN, Diario, Hábitos, Análisis, Soporte, Ajustes y Notificaciones (Tabla 98). El video solo muestra la aplicación móvil; no incluye el Landing Page.
+Este video de navegación de la Mobile Application en Flutter recorre los flujos principales implementados en el Sprint 2: sesión y bloqueo por PIN, Diario, Hábitos, Análisis, Soporte, Ajustes y Notificaciones (Tabla 101). El video solo muestra la aplicación móvil; no incluye el Landing Page.
 
 - **Nombre del archivo:** `upc-pre-202620-1acc0238-4950-mindflow-productnavigation-av2.mp4`
 - **URL:** [Ver video](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202413169_upc_edu_pe/IQBs-3JhQVXqTpONY1WGX7iEAcGlF81x-48zT5IIqfPRPPg?e=kMNiS3&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)
@@ -5216,14 +5216,14 @@ Este video de navegación de la Mobile Application en Flutter recorre los flujos
 <p align="center">
 <img src="assets/img/product-navigation/Video_Navegacion_Flutter_AV2.png" alt="Fotograma del video de navegación de la aplicación Flutter" width="700"/>
 
-*Figura 159. Fotograma del video de navegación de la Mobile Application (Flutter), en el segundo 00:28, con la vista Diario.*
+*Figura 164. Fotograma del video de navegación de la Mobile Application (Flutter), en el segundo 00:28, con la vista Diario.*
 </p>
 
 #### 4.2.2.7. Services Documentation Evidence for Sprint Review
 
-Los Web Services no registraron commits en `develop` durante el Sprint 2 (Tabla 93). Lo que cambió fue su despliegue: el backend se publicó en un nuevo servicio de Railway (sección 4.2.2.8), por lo que la documentación **OpenAPI (Swagger)** se verificó nuevamente en esa URL. El 12/11/2026 la especificación desplegada respondió `200`, declara **70 operaciones sobre 49 rutas** (69 endpoints de 12 controladores, más `/health`), el mismo inventario que documenta la sección 4.2.1.7, y `GET /health` respondió `{ "status": "ok", "database": "connected" }`.
+Los Web Services no registraron commits en `develop` durante el Sprint 2 (Tabla 94). Lo que cambió fue su despliegue: el backend se publicó en un nuevo servicio de Railway (sección 4.2.2.8), por lo que la documentación **OpenAPI (Swagger)** se verificó nuevamente en esa URL. El 12/11/2026 la especificación desplegada respondió `200`, declara **70 operaciones sobre 49 rutas** (69 endpoints de 12 controladores, más `/health`), el mismo inventario que documenta la sección 4.2.1.7, y `GET /health` respondió `{ "status": "ok", "database": "connected" }`.
 
-Esta sección documenta los endpoints que la Mobile Application en Flutter consume para las User Stories del Sprint 2. El detalle de los demás endpoints se mantiene en las Tablas 78 a 86.
+Esta sección documenta los endpoints que la Mobile Application en Flutter consume para las User Stories del Sprint 2. El detalle de los demás endpoints se mantiene en las Tablas 79 a 87.
 
 **Repositorio de Web Services:** [https://github.com/upc-pre-202620-1acc0238-4950-CogniTech/mindflow-backend](https://github.com/upc-pre-202620-1acc0238-4950-CogniTech/mindflow-backend) (rama `develop`)
 
@@ -5236,26 +5236,26 @@ Esta sección documenta los endpoints que la Mobile Application en Flutter consu
 
 ##### Inventario de endpoints y uso desde la aplicación
 
-**Tabla 100. Services Documentation Evidence for Sprint Review — Endpoints documentados y consumidos por la Mobile Application (Flutter).**
+**Tabla 103. Services Documentation Evidence for Sprint Review — Endpoints documentados y consumidos por la Mobile Application (Flutter).**
 
 | Grupo (Tablas del Sprint 1) | Controladores | Endpoints documentados | Consumidos por Flutter |
 |---|---|---|---|
-| IAM: usuarios y autenticación (Tabla 78) | `Users` | 12 | 11 |
-| Journal: diario emocional (Tabla 79) | `Journal` | 13 | 5 |
-| AI Assistant: chat y valoración (Tabla 80) | `Chat`, `AiFeedback` | 8 | 8 |
-| Habits & Wellness (Tabla 81) | `Habits`, `HabitLogs`, `Wellness`, `WellnessExercises` | 19 | 8 |
-| Analytics & Reporting (Tabla 82) | `Analytics` | 3 | 3 |
-| Notifications (Tabla 83) | `Notifications` | 4 | 4 |
-| Subscriptions (Tabla 84) | `Subscriptions` | 5 | 3 |
-| Support (Tabla 85) | `SupportTickets` | 5 | 4 |
-| Health check (Tabla 86) | `MindFlow.Platform` | 1 | 0 |
+| IAM: usuarios y autenticación (Tabla 79) | `Users` | 12 | 11 |
+| Journal: diario emocional (Tabla 80) | `Journal` | 13 | 5 |
+| AI Assistant: chat y valoración (Tabla 81) | `Chat`, `AiFeedback` | 8 | 8 |
+| Habits & Wellness (Tabla 82) | `Habits`, `HabitLogs`, `Wellness`, `WellnessExercises` | 19 | 8 |
+| Analytics & Reporting (Tabla 83) | `Analytics` | 3 | 3 |
+| Notifications (Tabla 84) | `Notifications` | 4 | 4 |
+| Subscriptions (Tabla 85) | `Subscriptions` | 5 | 3 |
+| Support (Tabla 86) | `SupportTickets` | 5 | 4 |
+| Health check (Tabla 87) | `MindFlow.Platform` | 1 | 0 |
 | **Total** | **12 controladores y `/health`** | **70** | **46** |
 
 Los 46 endpoints que consume la aplicación figuran en la especificación desplegada; se verificó cada ruta y verbo contra el código de `mindflow-mobile-flutter` en `develop`.
 
 ##### Endpoints de las User Stories del Sprint 2
 
-**Tabla 101. Services Documentation Evidence for Sprint Review — Cuenta y seguridad (US04, US05, US07).**
+**Tabla 104. Services Documentation Evidence for Sprint Review — Cuenta y seguridad (US04, US05, US07).**
 
 | Verbo | Endpoint | Parámetros / Body | Response |
 |---|---|---|---|
@@ -5267,7 +5267,7 @@ Los 46 endpoints que consume la aplicación figuran en la especificación desple
 | PUT | `/api/v1/users/profile` | Body: `name`, `occupation` | `200` con el perfil actualizado (US05). |
 | DELETE | `/api/v1/users` | — | `204` al eliminar la cuenta del usuario autenticado (US07). |
 
-**Tabla 102. Services Documentation Evidence for Sprint Review — Diario (US16, US17).**
+**Tabla 105. Services Documentation Evidence for Sprint Review — Diario (US16, US17).**
 
 | Verbo | Endpoint | Parámetros / Body | Response |
 |---|---|---|---|
@@ -5277,7 +5277,7 @@ Los 46 endpoints que consume la aplicación figuran en la especificación desple
 | PUT | `/api/v1/journal/entries/{id}` | Path: `id`. Body: `title`, `content`, `sentiment`, `category` | `200` con la entrada actualizada. `404` si no existe. |
 | DELETE | `/api/v1/journal/entries/{id}` | Path: `id` | `200` al eliminarla. `404` si no existe. |
 
-**Tabla 103. Services Documentation Evidence for Sprint Review — Hábitos (US21, US22).**
+**Tabla 106. Services Documentation Evidence for Sprint Review — Hábitos (US21, US22).**
 
 | Verbo | Endpoint | Parámetros / Body | Response |
 |---|---|---|---|
@@ -5289,7 +5289,7 @@ Los 46 endpoints que consume la aplicación figuran en la especificación desple
 | DELETE | `/api/v1/habit-logs/{id}` | Path: `id` | Elimina el registro; la aplicación lo usa para desmarcar el hábito del día. |
 | POST | `/api/v1/habits/suggestions` | — | `200` con hasta 3 hábitos sugeridos por la IA según el nivel de estrés. |
 
-**Tabla 104. Services Documentation Evidence for Sprint Review — Analíticas y Soporte (US31, US37).**
+**Tabla 107. Services Documentation Evidence for Sprint Review — Analíticas y Soporte (US31, US37).**
 
 | Verbo | Endpoint | Parámetros / Body | Response |
 |---|---|---|---|
@@ -5301,7 +5301,7 @@ Los 46 endpoints que consume la aplicación figuran en la especificación desple
 | GET | `/api/v1/support/tickets/{id}` | Path: `id` | `200` con el ticket y su hilo de mensajes. `404` si no existe o no le pertenece. |
 | POST | `/api/v1/support/tickets/{id}/messages` | Path: `id`. Body: `message` | `204` al agregar el mensaje. Si responde el personal de soporte, el usuario recibe una notificación. |
 
-Ejemplo del formulario de soporte de la Figura 158, tal como lo envía la aplicación (Tabla 104):
+Ejemplo del formulario de soporte de la Figura 163, tal como lo envía la aplicación (Tabla 107):
 
 ```http
 POST /api/v1/support/tickets
@@ -5311,7 +5311,7 @@ Content-Type: application/json
 { "subject": "No puedo cambiar mi PIN", "category": "general", "message": "Al desactivar el PIN la aplicación vuelve a pedirlo." }
 ```
 
-Ejemplo de verificación del PIN de la Figura 157 (Tabla 101):
+Ejemplo de verificación del PIN de la Figura 162 (Tabla 104):
 
 ```http
 POST /api/v1/users/pin/verify
@@ -5329,41 +5329,41 @@ Content-Type: application/json
 
 Las capturas se tomaron el 12/11/2026 en la documentación Swagger desplegada en Railway, con una cuenta de prueba (`user_id` 1) y datos de muestra. Los endpoints protegidos se autorizaron con un token JWT de esa cuenta, que no se muestra en las imágenes.
 
-**1. Vista general.** La documentación OpenAPI desplegada se titula MindFlow.Platform (versión 1.0, OAS 3.0), enlaza la especificación `swagger.json` del servicio y agrupa los endpoints por controlador, con un candado en los que requieren autenticación (Figura 160).
+**1. Vista general.** La documentación OpenAPI desplegada se titula MindFlow.Platform (versión 1.0, OAS 3.0), enlaza la especificación `swagger.json` del servicio y agrupa los endpoints por controlador, con un candado en los que requieren autenticación (Figura 165).
 
 <img src="assets/img/swagger/Swagger_01_Vista_General_AV2.jpg" alt="Vista general de la documentación Swagger desplegada en Railway" width="700"/>
 
-*Figura 160. Vista general de la documentación OpenAPI desplegada en Railway, con los endpoints agrupados por controlador.*
+*Figura 165. Vista general de la documentación OpenAPI desplegada en Railway, con los endpoints agrupados por controlador.*
 
-**2. Autorización.** El diálogo «Available authorizations» muestra el esquema Bearer (JWT) en estado *Authorized*. El valor del token aparece oculto (Figura 161).
+**2. Autorización.** El diálogo «Available authorizations» muestra el esquema Bearer (JWT) en estado *Authorized*. El valor del token aparece oculto (Figura 166).
 
 <img src="assets/img/swagger/Swagger_02_Authorize_Bearer_AV2.jpg" alt="Diálogo de autorización Bearer en Swagger con el token oculto" width="700"/>
 
-*Figura 161. Esquema Bearer (JWT) autorizado en Swagger UI, con el valor del token oculto.*
+*Figura 166. Esquema Bearer (JWT) autorizado en Swagger UI, con el valor del token oculto.*
 
-**3. Creación de una entrada del diario.** `POST /api/v1/journal/entries` recibió una entrada de muestra (`date` 2026-11-12, `title` «Un dia tranquilo», `sentiment` `positive`, `category` `daily`) y respondió `200` con la entrada guardada (`id` 1, `user_id` 1), el campo `ai_response` con el mensaje de MindFlow AI, `tags` y `media` vacíos y `deleted_at` nulo. Este endpoint se documenta en la Tabla 102 (diario, US16 y US17) y su ejemplo en la Tabla 79 (Figura 162).
+**3. Creación de una entrada del diario.** `POST /api/v1/journal/entries` recibió una entrada de muestra (`date` 2026-11-12, `title` «Un dia tranquilo», `sentiment` `positive`, `category` `daily`) y respondió `200` con la entrada guardada (`id` 1, `user_id` 1), el campo `ai_response` con el mensaje de MindFlow AI, `tags` y `media` vacíos y `deleted_at` nulo. Este endpoint se documenta en la Tabla 105 (diario, US16 y US17) y su ejemplo en la Tabla 80 (Figura 167).
 
 <img src="assets/img/swagger/Swagger_03_POST_Journal_Entries_AV2.jpg" alt="POST journal entries con respuesta 200 en Swagger" width="700"/>
 
-*Figura 162. `POST /api/v1/journal/entries` con datos de muestra y respuesta `200`, que incluye la respuesta de MindFlow AI.*
+*Figura 167. `POST /api/v1/journal/entries` con datos de muestra y respuesta `200`, que incluye la respuesta de MindFlow AI.*
 
-**4. Consulta de las entradas.** `GET /api/v1/journal/entries` respondió `200` con la lista del usuario, que contiene la entrada creada en el paso anterior. Es el endpoint que alimenta la lista, la búsqueda y el calendario del Diario (Tabla 102, US16 y US17) (Figura 163).
+**4. Consulta de las entradas.** `GET /api/v1/journal/entries` respondió `200` con la lista del usuario, que contiene la entrada creada en el paso anterior. Es el endpoint que alimenta la lista, la búsqueda y el calendario del Diario (Tabla 105, US16 y US17) (Figura 168).
 
 <img src="assets/img/swagger/Swagger_04_GET_Journal_Entries_AV2.jpg" alt="GET journal entries con respuesta 200 en Swagger" width="700"/>
 
-*Figura 163. `GET /api/v1/journal/entries` con respuesta `200` y la entrada creada.*
+*Figura 168. `GET /api/v1/journal/entries` con respuesta `200` y la entrada creada.*
 
-**5. Resumen de rachas de hábitos.** `GET /api/v1/habits/streak-summary` respondió `200` con tres hábitos de muestra, identificados del 1 al 3: «Caminata de 15 minutos» con racha 1, y «Escritura libre de 5 minutos» y «Planificación semanal de objetivos», ambos con racha 0. Los tres figuran con `status` `pending`. Este endpoint se documenta en la Tabla 81 (US28) y complementa los endpoints de hábitos de la Tabla 103 (US21 y US22) (Figura 164).
+**5. Resumen de rachas de hábitos.** `GET /api/v1/habits/streak-summary` respondió `200` con tres hábitos de muestra, identificados del 1 al 3: «Caminata de 15 minutos» con racha 1, y «Escritura libre de 5 minutos» y «Planificación semanal de objetivos», ambos con racha 0. Los tres figuran con `status` `pending`. Este endpoint se documenta en la Tabla 82 (US28) y complementa los endpoints de hábitos de la Tabla 106 (US21 y US22) (Figura 169).
 
 <img src="assets/img/swagger/Swagger_05_GET_Habits_Streak_Summary_AV2.jpg" alt="GET habits streak-summary con respuesta 200 en Swagger" width="700"/>
 
-*Figura 164. `GET /api/v1/habits/streak-summary` con respuesta `200` y tres hábitos de muestra.*
+*Figura 169. `GET /api/v1/habits/streak-summary` con respuesta `200` y tres hábitos de muestra.*
 
 **Commit de documentación.** El último commit de `mindflow-backend` en `develop` relacionado con la documentación Swagger es [`2b2e25c3ce50`](https://github.com/upc-pre-202620-1acc0238-4950-CogniTech/mindflow-backend/commit/2b2e25c3ce50) (`feat: allow Swagger documentation in configured environments`, 08/10/2026), el que desplegó el servicio de Railway descrito en la sección 4.2.2.8.
 
 ##### Verificación de la documentación desplegada
 
-**Tabla 105. Services Documentation Evidence for Sprint Review — Verificación de la documentación en Railway (12/11/2026).**
+**Tabla 108. Services Documentation Evidence for Sprint Review — Verificación de la documentación en Railway (12/11/2026).**
 
 | Verificación | Resultado |
 |---|---|
@@ -5371,7 +5371,7 @@ Las capturas se tomaron el 12/11/2026 en la documentación Swagger desplegada en
 | `GET /health` | `200` con `{ "status": "ok", "database": "connected" }`. |
 | Operaciones de la especificación frente al Sprint 1 | 69 endpoints de 12 controladores más `/health`, igual que la sección 4.2.1.7. |
 | Endpoints que consume `mindflow-mobile-flutter` | 46 de 46 presentes en la especificación. |
-| Commits del backend en `develop` durante el Sprint 2 | Ninguno (Tabla 93); el último es del 08/10/2026. |
+| Commits del backend en `develop` durante el Sprint 2 | Ninguno (Tabla 94); el último es del 08/10/2026. |
 
 #### 4.2.2.8. Software Deployment Evidence for Sprint Review
 
@@ -5379,39 +5379,39 @@ En el Sprint 2 el equipo desplegó los Web Services en un nuevo servicio de **Ra
 
 ##### Web Services: Railway
 
-El backend se desplegó en un nuevo servicio `mindflow-backend` de Railway, conectado al repositorio [mindflow-backend](https://github.com/upc-pre-202620-1acc0238-4950-CogniTech/mindflow-backend) y configurado para desplegar desde la rama `develop`, de modo que cada cambio integrado en esa rama genera un nuevo despliegue. El servicio se ejecuta en la región *US East* con una réplica y persiste su información en un servicio **MySQL** con volumen propio dentro del mismo proyecto. Ambos servicios figuran en estado *Online*, y el despliegue activo, originado desde GitHub con el commit `feat: allow Swagger documentation in configured environments`, terminó con estado *Deployment successful* (Figura 165).
+El backend se desplegó en un nuevo servicio `mindflow-backend` de Railway, conectado al repositorio [mindflow-backend](https://github.com/upc-pre-202620-1acc0238-4950-CogniTech/mindflow-backend) y configurado para desplegar desde la rama `develop`, de modo que cada cambio integrado en esa rama genera un nuevo despliegue. El servicio se ejecuta en la región *US East* con una réplica y persiste su información en un servicio **MySQL** con volumen propio dentro del mismo proyecto. Ambos servicios figuran en estado *Online*, y el despliegue activo, originado desde GitHub con el commit `feat: allow Swagger documentation in configured environments`, terminó con estado *Deployment successful* (Figura 170).
 
 <img src="assets/img/deployment/08-railway-despliegue-sprint-2.png" alt="Servicios mindflow-backend y MySQL en Railway con el despliegue activo" width="700"/>
 
-*Figura 165. Servicios `mindflow-backend` y MySQL en Railway, con el despliegue activo del backend.*
+*Figura 170. Servicios `mindflow-backend` y MySQL en Railway, con el despliegue activo del backend.*
 
 **URL de los Web Services (documentación Swagger):** [https://mindflow-backend-production-898f07da.up.railway.app/swagger/index.html](https://mindflow-backend-production-898f07da.up.railway.app/swagger/index.html)
 
 ##### Mobile Application: Firebase
 
-**1. Proyecto en Firebase.** Se creó el proyecto **Mindflow** en Firebase, en el plan gratuito *Spark*, y se registró en él la aplicación Android, que corresponde a la aplicación Flutter (identificador `pe.edu.upc.mindflow_workday`) y aparece en el panel con el nombre **MindFlow Android**. Con la aplicación vinculada, Google Analytics for Firebase registra la actividad de los usuarios. En el periodo observado, del 4 al 10 de noviembre de 2026, el panel muestra un único pico de aproximadamente 3 usuarios activos en un día y la retención del día 1 aparece sin datos (Figura 166): la muestra corresponde solo a los dispositivos de prueba del equipo.
+**1. Proyecto en Firebase.** Se creó el proyecto **Mindflow** en Firebase, en el plan gratuito *Spark*, y se registró en él la aplicación Android, que corresponde a la aplicación Flutter (identificador `pe.edu.upc.mindflow_workday`) y aparece en el panel con el nombre **MindFlow Android**. Con la aplicación vinculada, Google Analytics for Firebase registra la actividad de los usuarios. En el periodo observado, del 4 al 10 de noviembre de 2026, el panel muestra un único pico de aproximadamente 3 usuarios activos en un día y la retención del día 1 aparece sin datos (Figura 171): la muestra corresponde solo a los dispositivos de prueba del equipo.
 
 <img src="assets/img/deployment/06-firebase-proyecto.jpeg" alt="Descripción general del proyecto Mindflow en Firebase" width="700"/>
 
-*Figura 166. Proyecto Mindflow en Firebase con la aplicación MindFlow Android y sus usuarios activos por día.*
+*Figura 171. Proyecto Mindflow en Firebase con la aplicación MindFlow Android y sus usuarios activos por día.*
 
-**2. Seguimiento de la versión publicada.** Desde *Latest Release* se consulta el estado de la última versión instalada en los dispositivos de prueba. El panel muestra la versión **1.0.0** de la aplicación MindFlow Android (Flutter) con estado *Correcta*, el 100 % de los usuarios activos en esa versión y el 100 % de usuarios sin fallos (Figura 167). Ese 100 % se calcula sobre los pocos usuarios de prueba descritos arriba y el panel no muestra el número de sesiones. Además, la aplicación integra Firebase Analytics pero no Crashlytics, por lo que el indicador no mide fallos reales: sirve como seguimiento de la versión instalada y no sustituye las pruebas de aceptación de las User Stories (sección 4.2.2.5).
+**2. Seguimiento de la versión publicada.** Desde *Latest Release* se consulta el estado de la última versión instalada en los dispositivos de prueba. El panel muestra la versión **1.0.0** de la aplicación MindFlow Android (Flutter) con estado *Correcta*, el 100 % de los usuarios activos en esa versión y el 100 % de usuarios sin fallos (Figura 172). Ese 100 % se calcula sobre los pocos usuarios de prueba descritos arriba y el panel no muestra el número de sesiones. Además, la aplicación integra Firebase Analytics pero no Crashlytics, por lo que el indicador no mide fallos reales: sirve como seguimiento de la versión instalada y no sustituye las pruebas de aceptación de las User Stories (sección 4.2.2.5).
 
 <img src="assets/img/deployment/07-firebase-latest-release.jpeg" alt="Resumen de la última versión de MindFlow Android en Firebase" width="700"/>
 
-*Figura 167. Resumen de la última versión (1.0.0) de MindFlow Android en Firebase Analytics.*
+*Figura 172. Resumen de la última versión (1.0.0) de MindFlow Android en Firebase Analytics.*
 
-**3. Distribución a los testers.** La aplicación se distribuyó a los testers con Firebase App Distribution: el flujo `.github/workflows/firebase-distribute.yml` envió el APK de *release* de cada `push` a `develop` al grupo `equipo-curso`, y la consola de *App Distribution* registra cada versión con su número de compilación y el commit de origen en las notas (Figura 167.1).
+**3. Distribución a los testers.** La aplicación se distribuyó a los testers con Firebase App Distribution: el flujo `.github/workflows/firebase-distribute.yml` envió el APK de *release* de cada `push` a `develop` al grupo `equipo-curso`, y la consola de *App Distribution* registra cada versión con su número de compilación y el commit de origen en las notas (Figura 173).
 
 <img src="assets/img/deployment/07-1-firebase-app-distribution-sprint-2.png" alt="Versiones de MindFlow Android en Firebase App Distribution durante el Sprint 2" width="700"/>
 
-*Figura 167.1. Versiones de MindFlow Android distribuidas con Firebase App Distribution durante el Sprint 2.*
+*Figura 173. Versiones de MindFlow Android distribuidas con Firebase App Distribution durante el Sprint 2.*
 
 #### 4.2.2.9. Team Collaboration Insights during Sprint
 
-Durante el Sprint 2 el equipo mantuvo el flujo GitFlow sobre la rama `develop` de los repositorios de los productos. En la implementación de la Mobile Application en Flutter, las funcionalidades principales se integraron mediante Pull Requests desde ramas `feature/*` (PR n.º 1 a 11); los ajustes posteriores a ese conjunto y los cambios de los demás repositorios se integraron en `develop` sin Pull Request. Los mensajes de commit siguen la convención Conventional Commits en `mindflow-frontend` y son descriptivos, en inglés, en `mindflow-mobile-flutter`. Los datos provienen de los analíticos de colaboración de GitHub (*Insights → Contributors*) y se verificaron con el historial de la rama `develop` de cada repositorio (`git log --no-merges`) entre el Sprint Planning 2 (12/10/2026) y el 12/11/2026 (UTC), por lo que este análisis incluye commits posteriores al corte del 10/11/2026 de la Tabla 93. No se contabilizan los commits de merge.
+Durante el Sprint 2 el equipo mantuvo el flujo GitFlow sobre la rama `develop` de los repositorios de los productos. En la implementación de la Mobile Application en Flutter, las funcionalidades principales se integraron mediante Pull Requests desde ramas `feature/*` (PR n.º 1 a 11); los ajustes posteriores a ese conjunto y los cambios de los demás repositorios se integraron en `develop` sin Pull Request. Los mensajes de commit siguen la convención Conventional Commits en `mindflow-frontend` y son descriptivos, en inglés, en `mindflow-mobile-flutter`. Los datos provienen de los analíticos de colaboración de GitHub (*Insights → Contributors*) y se verificaron con el historial de la rama `develop` de cada repositorio (`git log --no-merges`) entre el Sprint Planning 2 (12/10/2026) y el 12/11/2026 (UTC), por lo que este análisis incluye commits posteriores al corte del 10/11/2026 de la Tabla 94. No se contabilizan los commits de merge.
 
-**Tabla 106. Team Collaboration Insights — Commits por integrante en el Sprint 2.**
+**Tabla 109. Team Collaboration Insights — Commits por integrante en el Sprint 2.**
 
 | Team Member | GitHub Username | Landing Page | Web Services | Mobile Application (Android Kotlin) | Mobile Application (Flutter) | Informe (`mindflow-report`) |
 |:---|:---|:---:|:---:|:---:|:---:|:---:|
@@ -5425,11 +5425,11 @@ La tabla incluye los commits de los repositorios de los productos y del reposito
 
 ##### Landing Page
 
-En el repositorio [mindflow-landingPage](https://github.com/upc-pre-202620-1acc0238-4950-CogniTech/mindflow-landingPage), Güere Calero actualizó los Términos y Condiciones y la Política de Privacidad con datos verificados del backend (commit `c4348a751408`, 16/10/2026), que corresponde a la tarea T18 del Sprint Backlog 2 (Figura 168).
+En el repositorio [mindflow-landingPage](https://github.com/upc-pre-202620-1acc0238-4950-CogniTech/mindflow-landingPage), Güere Calero actualizó los Términos y Condiciones y la Política de Privacidad con datos verificados del backend (commit `c4348a751408`, 16/10/2026), que corresponde a la tarea T18 del Sprint Backlog 2 (Figura 174).
 
 <img src="assets/img/Insights/Insights_Landing_AV2.png" alt="Insights del repositorio mindflow-landingPage" width="800"/>
 
-*Figura 168. Team Collaboration Insights del repositorio `mindflow-landingPage`. La captura corresponde al período «Last 3 months» y también incluye los commits del Sprint 1.*
+*Figura 174. Team Collaboration Insights del repositorio `mindflow-landingPage`. La captura corresponde al período «Last 3 months» y también incluye los commits del Sprint 1.*
 
 ##### Web Services
 
@@ -5437,13 +5437,13 @@ En el repositorio [mindflow-backend](https://github.com/upc-pre-202620-1acc0238-
 
 ##### Mobile Application
 
-**Android Kotlin.** En el repositorio [mindflow-frontend](https://github.com/upc-pre-202620-1acc0238-4950-CogniTech/mindflow-frontend), Güere Calero apuntó la dirección base de la API al nuevo servicio de Railway (commit `ac85aede7a5b`, 10/11/2026) (Figura 169).
+**Android Kotlin.** En el repositorio [mindflow-frontend](https://github.com/upc-pre-202620-1acc0238-4950-CogniTech/mindflow-frontend), Güere Calero apuntó la dirección base de la API al nuevo servicio de Railway (commit `ac85aede7a5b`, 10/11/2026) (Figura 175).
 
 <img src="assets/img/Insights/Insights_Android_AV2.png" alt="Insights del repositorio mindflow-frontend" width="800"/>
 
-*Figura 169. Team Collaboration Insights del repositorio `mindflow-frontend`. La captura corresponde al período «Last 3 months» y también incluye los commits del Sprint 1.*
+*Figura 175. Team Collaboration Insights del repositorio `mindflow-frontend`. La captura corresponde al período «Last 3 months» y también incluye los commits del Sprint 1.*
 
-**Flutter.** En el repositorio [mindflow-mobile-flutter](https://github.com/upc-pre-202620-1acc0238-4950-CogniTech/mindflow-mobile-flutter) participaron tres integrantes (Figura 170):
+**Flutter.** En el repositorio [mindflow-mobile-flutter](https://github.com/upc-pre-202620-1acc0238-4950-CogniTech/mindflow-mobile-flutter) participaron tres integrantes (Figura 176):
 
 - Güere Calero creó el proyecto y desarrolló las funcionalidades sobre los Web Services: Diario, Hábitos, Chat con la IA, Analíticas, Configuración (perfil, bloqueo por PIN, tema e idioma), ejercicios de bienestar, notificaciones, suscripciones, soporte y calificaciones de las respuestas de la IA. También realizó correcciones de diseño y de contraste, integró Firebase con el flujo de distribución de la aplicación y apuntó el cliente al nuevo backend.
 - Jáuregui Cerna realizó dos commits sobre la configuración de firma de las versiones *release* de Android (`android/app/build.gradle.kts`, 09/11/2026).
@@ -5451,7 +5451,7 @@ En el repositorio [mindflow-backend](https://github.com/upc-pre-202620-1acc0238-
 
 <img src="assets/img/Insights/Insights_Flutter_AV2.png" alt="Insights del repositorio mindflow-mobile-flutter" width="800"/>
 
-*Figura 170. Team Collaboration Insights del repositorio `mindflow-mobile-flutter`. La captura corresponde al período «Last 3 months»; el gráfico muestra la actividad semanal desde la semana del 26 de octubre hasta la del 9 de noviembre de 2026, que abarca todo el historial del repositorio (iniciado el 31/10/2026).*
+*Figura 176. Team Collaboration Insights del repositorio `mindflow-mobile-flutter`. La captura corresponde al período «Last 3 months»; el gráfico muestra la actividad semanal desde la semana del 26 de octubre hasta la del 9 de noviembre de 2026, que abarca todo el historial del repositorio (iniciado el 31/10/2026).*
 
 ##### Informe
 
@@ -5474,9 +5474,9 @@ El flujo `.github/workflows/firebase-distribute.yml` se ejecuta con cada `push` 
 
 #### 4.2.3.1. Sprint Planning 3
 
-El Sprint Planning Meeting del Sprint 3 partió de la revisión de lo entregado en el Sprint 2, de las correcciones que siguieron a la revisión de los repositorios del 17/11/2026 y de la comparación del código con el Product Backlog (Tabla 14). A partir de ello el equipo definió el objetivo del Sprint y seleccionó las User Stories que faltaban en la aplicación Flutter (Tabla 108).
+El Sprint Planning Meeting del Sprint 3 partió de la revisión de lo entregado en el Sprint 2, de las correcciones que siguieron a la revisión de los repositorios del 17/11/2026 y de la comparación del código con el Product Backlog (Tabla 14). A partir de ello el equipo definió el objetivo del Sprint y seleccionó las User Stories que faltaban en la aplicación Flutter (Tabla 111).
 
-**Tabla 107. Sprint 3 — Sprint Planning 3.**
+**Tabla 110. Sprint 3 — Sprint Planning 3.**
 
 | Sprint # | Sprint 3 |
 |---|---|
@@ -5487,15 +5487,15 @@ El Sprint Planning Meeting del Sprint 3 partió de la revisión de lo entregado 
 | Prepared By | Güere Calero, Fernando Julio |
 | Attendees | Cabrera Sotelo, Camila Celeste / Díaz De la Cruz, Sebastián Gabriel / Güere Calero, Fernando Julio / Jáuregui Cerna, Jean Franco / Limache Coronel, Imanol Fabrizio |
 | Sprint 2 Review Summary | Se entregó la aplicación móvil en Flutter conectada a los Web Services desplegados en un nuevo servicio de Railway, con Diario, Hábitos, Análisis, Soporte, Notificaciones, Chat con la IA, Planes y Ajustes (PIN, perfil y eliminación de cuenta). Las nueve User Stories priorizadas del Sprint quedaron respaldadas por commits en `develop`, las 21 tareas del Sprint Backlog 2 figuran como Implementadas, la aplicación se distribuye a los dispositivos de prueba con Firebase App Distribution y la Landing Page actualizó sus Términos y Condiciones y su Política de Privacidad. Después de la entrega, la revisión de los repositorios (17/11/2026) corrigió en el backend y en Flutter el contrato de hábitos, las validaciones, el manejo de la sesión expirada y la eliminación de la cuenta, e incorporó pruebas automatizadas en ambos. Quedaron sin implementar en Flutter las etiquetas, los adjuntos, la nube de palabras, el resumen semanal con IA, los recordatorios, el acceso con Google y la sincronización sin conexión, y la evidencia de pruebas seguía siendo limitada. |
-| Sprint 2 Retrospective Summary | Como aciertos, el equipo destacó el uso de Pull Requests desde ramas `feature/*` para las funcionalidades principales de la aplicación Flutter (PR n.º 1 a 11) y la distribución automática de cada versión con Firebase App Distribution, que permitió probar los cambios en dispositivos reales. Como oportunidades de mejora, identificó que los ajustes posteriores a esos Pull Requests se integraron en `develop` sin revisión, que la ejecución de tareas siguió concentrada en pocos integrantes (Tabla 106) y que las pruebas automatizadas cubrían solo el arranque de la aplicación. Para el Sprint 3 acordó trabajar cada User Story en una rama `feature/*` con Pull Request, repartir entre los cinco integrantes las secciones del informe y las tareas del producto, y ejecutar y documentar las pruebas antes de dar una User Story por cerrada. |
+| Sprint 2 Retrospective Summary | Como aciertos, el equipo destacó el uso de Pull Requests desde ramas `feature/*` para las funcionalidades principales de la aplicación Flutter (PR n.º 1 a 11) y la distribución automática de cada versión con Firebase App Distribution, que permitió probar los cambios en dispositivos reales. Como oportunidades de mejora, identificó que los ajustes posteriores a esos Pull Requests se integraron en `develop` sin revisión, que la ejecución de tareas siguió concentrada en pocos integrantes (Tabla 109) y que las pruebas automatizadas cubrían solo el arranque de la aplicación. Para el Sprint 3 acordó trabajar cada User Story en una rama `feature/*` con Pull Request, repartir entre los cinco integrantes las secciones del informe y las tareas del producto, y ejecutar y documentar las pruebas antes de dar una User Story por cerrada. |
 | **Sprint Goal & User Stories** | |
 | Sprint 3 Goal | Nuestro enfoque está en completar el Product Backlog en la aplicación Flutter oficial: etiquetas y adjuntos en el Diario, sincronización sin conexión, nube de palabras, resumen semanal con IA, recordatorios y acceso con Google, junto con pruebas automatizadas ejecutadas. Creemos que esto entrega a los estudiantes universitarios y a los profesionales jóvenes una aplicación completa que pueden seguir usando aunque no tengan conexión en ese momento. Esto se confirmará cuando las ocho User Stories estén verificadas contra el backend desplegado en un dispositivo físico y la versión final de la aplicación se distribuya al equipo mediante Firebase App Distribution. |
 | Sprint 3 Velocity | 35 |
 | Sum of Story Points | 35 |
 
-La Tabla 108 detalla las User Stories del Sprint. Todas provienen del Product Backlog (Tabla 14) y se presentan en el mismo orden.
+La Tabla 111 detalla las User Stories del Sprint. Todas provienen del Product Backlog (Tabla 14) y se presentan en el mismo orden.
 
-**Tabla 108. Sprint 3 — User Stories seleccionadas.**
+**Tabla 111. Sprint 3 — User Stories seleccionadas.**
 
 | Orden en el Product Backlog | User Story Id | Título | Priority | Story Points |
 |---|---|---|---|---|
@@ -5516,9 +5516,9 @@ La suma de 35 Story Points coincide con la velocity del Sprint, que continúa la
 
 Para el Sprint 3, el equipo organizó el trabajo en seis aspectos principales: la integración de la autenticación mediante Google; la sincronización de entradas del Diario sin conexión; la implementación de etiquetas contextuales y adjuntos multimedia; el desarrollo de analíticas mediante inteligencia artificial; la configuración de recordatorios de hidratación; y las pruebas automatizadas, documentación y evidencia del Sprint Review.
 
-Cada aspecto cuenta con un líder (**L**), encargado de coordinar su desarrollo y seguimiento, y colaboradores (**C**), quienes participan en las actividades de implementación, integración, validación y documentación. La distribución de responsabilidades propuesta se presenta en la Tabla 109.
+Cada aspecto cuenta con un líder (**L**), encargado de coordinar su desarrollo y seguimiento, y colaboradores (**C**), quienes participan en las actividades de implementación, integración, validación y documentación. La distribución de responsabilidades propuesta se presenta en la Tabla 112.
 
-**Tabla 109. Sprint 3 — Aspect Leaders and Collaborators.**
+**Tabla 112. Sprint 3 — Aspect Leaders and Collaborators.**
 
 | Team Member (Last Name, First Name) | GitHub Username | Autenticación con Google | Sincronización offline | Diario: etiquetas y adjuntos | Analíticas con IA | Recordatorios | Pruebas, documentación y evidencia |
 |:---|:---|:---:|:---:|:---:|:---:|:---:|:---:|
@@ -5534,9 +5534,9 @@ La distribución propuesta considera la experiencia adquirida por los integrante
 
 El objetivo del Sprint 3 es completar las funcionalidades pendientes del Product Backlog en la aplicación móvil Flutter, incorporando mejoras en el Diario, la sincronización de datos sin conexión, las analíticas mediante inteligencia artificial, los recordatorios de hidratación y la autenticación con Google.
 
-Las ocho User Stories seleccionadas durante el Sprint Planning 3 se descompusieron en tareas específicas de desarrollo, integración y validación. Estas actividades permiten organizar el trabajo del equipo y realizar el seguimiento de las funcionalidades correspondientes a la entrega TB2. La Tabla 110 presenta el Sprint Backlog 3, considerando los 35 Story Points planificados.
+Las ocho User Stories seleccionadas durante el Sprint Planning 3 se descompusieron en tareas específicas de desarrollo, integración y validación. Estas actividades permiten organizar el trabajo del equipo y realizar el seguimiento de las funcionalidades correspondientes a la entrega TB2. La Tabla 113 presenta el Sprint Backlog 3, considerando los 35 Story Points planificados.
 
-**Tabla 110. Sprint 3 — Sprint Backlog 3.**
+**Tabla 113. Sprint 3 — Sprint Backlog 3.**
 
 | Sprint # | Sprint 3 | | | | | | |
 |---|---|---|---|---|---|---|---|
@@ -5574,7 +5574,7 @@ Para el seguimiento de las User Stories se utilizó la herramienta Trello, media
   <img src="assets/img/participants/sprint3-backlog.png" alt="Tablero del Sprint Backlog 3 en Trello" width="900"/>
 </div>
 
-*Figura 171. Tablero de Trello correspondiente al Sprint Backlog 3 de MindFlow.*
+*Figura 177. Tablero de Trello correspondiente al Sprint Backlog 3 de MindFlow.*
 
 Enlace al tablero: [MindFlow Sprint 3](https://trello.com/b/zjbcK5it/mindflow-sprint-3).
 
@@ -5584,7 +5584,7 @@ Se revisó la rama `develop` de los cinco repositorios de la organización entre
 
 El trabajo siguió GitFlow: cada cambio se desarrolló en una rama `feature/*`, `fix/*` o `refactor/*` creada desde `develop` y luego se integró en `develop` (por ejemplo, `feature/sprint3-journal-insights-reminders`, `feature/google-sign-in`, `feature/ai-insights`, `fix/pin-relock-and-refresh`, `fix/tabs-refresh`, `fix/journal-entry-order`, `fix/google-client-id` y `refactor/journal-tags-only`). Hasta el 29/11/2026, en los repositorios de código estas ramas se integraron con `git merge` (mensaje «Merge branch … into develop»); desde el 30/11/2026 se integraron mediante Pull Request (por ejemplo, `feature/plans-premium-default` y `fix/cache-fail-fast` en el backend, `feature/plans-switch-and-settings-notice` y `fix/tester-feedback-flutter` en Flutter, y `feature/default-premium-plan` y `fix/tester-feedback-android` en Android). Los mensajes siguen Conventional Commits (`feat`, `fix`, `refactor`, `docs`), con la excepción de `7842eea8290a` del informe, generado por una carga de archivo desde la web de GitHub.
 
-**Tabla 110.1. Sprint 3 — Development Evidence by Repository.**
+**Tabla 114. Sprint 3 — Development Evidence by Repository.**
 
 | Repository | Branch | Commit Id | Message | Body | Date |
 |---|---|---|---|---|---|
@@ -5612,9 +5612,9 @@ El trabajo siguió GitFlow: cada cambio se desarrolló en una rama `feature/*`, 
 | [`mindflow-report`](https://github.com/upc-pre-202620-1acc0238-4950-CogniTech/mindflow-report/tree/develop) | `develop` | [`7842eea8290a`](https://github.com/upc-pre-202620-1acc0238-4950-CogniTech/mindflow-report/commit/7842eea8290aa8c864b03e75271282eb48fb3d93) | `sprint3-backlog.png` | Sin cuerpo. Añade la captura del tablero del Sprint Backlog 3. | 2026-11-28 21:26:35 UTC |
 | [`mindflow-report`](https://github.com/upc-pre-202620-1acc0238-4950-CogniTech/mindflow-report/tree/develop) | `develop` | [`b62e15c482c3`](https://github.com/upc-pre-202620-1acc0238-4950-CogniTech/mindflow-report/commit/b62e15c482c3d85973197a4e56bb66af44e8ffe3) | `docs(report): add Sprint 3 aspect leaders and sprint backlog` | Sin cuerpo. | 2026-11-28 21:30:36 UTC |
 
-La Tabla 110.2 resume los commits sin merge de la Tabla 110.1 por integrante y repositorio, con corte al 30/11/2026 y antes de integrar esta sección.
+La Tabla 115 resume los commits sin merge de la Tabla 114 por integrante y repositorio, con corte al 30/11/2026 y antes de integrar esta sección.
 
-**Tabla 110.2. Sprint 3 — Commits por repositorio e integrante.**
+**Tabla 115. Sprint 3 — Commits por repositorio e integrante.**
 
 | Team Member (Last Name, First Name) | GitHub Username | `mindflow-backend` | `mindflow-mobile-flutter` | `mindflow-frontend` | `mindflow-landingPage` | `mindflow-report` | Total |
 |:---|:---|:---:|:---:|:---:|:---:|:---:|:---:|
@@ -5625,25 +5625,25 @@ La Tabla 110.2 resume los commits sin merge de la Tabla 110.1 por integrante y r
 | Limache Coronel, Imanol Fabrizio | ImaLi06 | 0 | 0 | 0 | 0 | 0 | 0 |
 | **Total** | — | **4** | **12** | **4** | **0** | **7** | **27** |
 
-**Trazabilidad.** En Flutter, `19a842504e19` aporta evidencia de etiquetas (US14), adjuntos multimedia (US15), cola de entradas sin conexión (US30), resumen semanal con IA (US18), nube de palabras (US32) y recordatorios de hidratación y hábitos (US27), junto con sus pruebas (US38); `1e3029b2840d` corrige la zona horaria de los recordatorios (US27) y `04e8ca38e8a9` implementa el acceso con Google (US01). En el backend, `65c102ded14b` agrega los endpoints de resumen semanal, nube de palabras y eliminación de adjuntos (US18, US32 y US15), limita los lotes de sincronización (US30) y añade pruebas (US38). En Android, `1537a79a776b` alinea el cliente OAuth de Google con el de Flutter (US01). El 30/11/2026, `fad591fbea38` (backend), `3e11a1c0c588` (Flutter), `de54c01e1c1d` y `1f3910418030` (Android) hacen que toda cuenta nueva inicie en Premium y permiten pasar a Freemium desde la aplicación (US33), con la exportación de reportes solo para Premium (US35 y US36); `f693b86d82ff` hace que la caché Redis falle rápido; `cab3d3a56e69` y `35cc546eebf2` agregan las pruebas de aceptación de las User Stories del Sprint 2 (sección 4.2.2.5) y `8a2523441c2d` corrige el check-in de Hoy, las Pausas rápidas en modo oscuro y las sugerencias de la IA. Los demás commits son correcciones de la aplicación ya entregada. El commit `ff96fdd56291` (29/11/2026) retira de la aplicación Flutter la carga de adjuntos en el detalle de la entrada, por lo que en `develop` la aplicación conserva las etiquetas (US14) y los endpoints de adjuntos permanecen solo en el backend. Esta relación se deriva del contenido verificable de los commits y no demuestra por sí sola el cierre de las User Stories. Los merges de la Figura 171.1 y la Figura 171.2 fueron omitidos de la Tabla 110.1 para no duplicar los commits que integran.
+**Trazabilidad.** En Flutter, `19a842504e19` aporta evidencia de etiquetas (US14), adjuntos multimedia (US15), cola de entradas sin conexión (US30), resumen semanal con IA (US18), nube de palabras (US32) y recordatorios de hidratación y hábitos (US27), junto con sus pruebas (US38); `1e3029b2840d` corrige la zona horaria de los recordatorios (US27) y `04e8ca38e8a9` implementa el acceso con Google (US01). En el backend, `65c102ded14b` agrega los endpoints de resumen semanal, nube de palabras y eliminación de adjuntos (US18, US32 y US15), limita los lotes de sincronización (US30) y añade pruebas (US38). En Android, `1537a79a776b` alinea el cliente OAuth de Google con el de Flutter (US01). El 30/11/2026, `fad591fbea38` (backend), `3e11a1c0c588` (Flutter), `de54c01e1c1d` y `1f3910418030` (Android) hacen que toda cuenta nueva inicie en Premium y permiten pasar a Freemium desde la aplicación (US33), con la exportación de reportes solo para Premium (US35 y US36); `f693b86d82ff` hace que la caché Redis falle rápido; `cab3d3a56e69` y `35cc546eebf2` agregan las pruebas de aceptación de las User Stories del Sprint 2 (sección 4.2.2.5) y `8a2523441c2d` corrige el check-in de Hoy, las Pausas rápidas en modo oscuro y las sugerencias de la IA. Los demás commits son correcciones de la aplicación ya entregada. El commit `ff96fdd56291` (29/11/2026) retira de la aplicación Flutter la carga de adjuntos en el detalle de la entrada, por lo que en `develop` la aplicación conserva las etiquetas (US14) y los endpoints de adjuntos permanecen solo en el backend. Esta relación se deriva del contenido verificable de los commits y no demuestra por sí sola el cierre de las User Stories. Los merges de la Figura 178 y la Figura 179 fueron omitidos de la Tabla 114 para no duplicar los commits que integran.
 
 <div align="center">
   <img src="assets/img/Sprint3_Commits_Flutter.png" alt="Historial de commits de la rama develop de mindflow-mobile-flutter en el Sprint 3" width="800"/>
 </div>
 
-*Figura 171.1. Historial de commits de la rama `develop` de `mindflow-mobile-flutter` entre el 27/11/2026 y el 30/11/2026.*
+*Figura 178. Historial de commits de la rama `develop` de `mindflow-mobile-flutter` entre el 27/11/2026 y el 30/11/2026.*
 
 <div align="center">
   <img src="assets/img/Sprint3_Commits_Backend.png" alt="Historial de commits de la rama develop de mindflow-backend en el Sprint 3" width="800"/>
 </div>
 
-*Figura 171.2. Historial de commits de la rama `develop` de `mindflow-backend` entre el 27/11/2026 y el 30/11/2026.*
+*Figura 179. Historial de commits de la rama `develop` de `mindflow-backend` entre el 27/11/2026 y el 30/11/2026.*
 
 #### 4.2.3.5. Testing Suite Evidence for Sprint Review
 
-La revisión de `develop` (corte al 30/11/2026) separa las pruebas implementadas de las especificaciones propuestas y registra solo como aprobadas las pruebas que se ejecutaron. En el Sprint 2 la aplicación Flutter tenía un único Widget Test de arranque (Tabla 97). En el Sprint 3 se agregaron pruebas automatizadas en la aplicación Flutter y en los Web Services (US38).
+La revisión de `develop` (corte al 30/11/2026) separa las pruebas implementadas de las especificaciones propuestas y registra solo como aprobadas las pruebas que se ejecutaron. En el Sprint 2 la aplicación Flutter tenía un único Widget Test de arranque (Tabla 98). En el Sprint 3 se agregaron pruebas automatizadas en la aplicación Flutter y en los Web Services (US38).
 
-**Tabla 110.3. Testing Suite — Inventario del Sprint 3 y relación con las User Stories.**
+**Tabla 116. Testing Suite — Inventario del Sprint 3 y relación con las User Stories.**
 
 | Tipo | Archivo | Casos | Qué verifica | User Stories | Origen | Resultado |
 |---|---|---|---|---|---|---|
@@ -5659,7 +5659,7 @@ La revisión de `develop` (corte al 30/11/2026) separa las pruebas implementadas
 | Widget | [`test/plans_page_test.dart`](https://github.com/upc-pre-202620-1acc0238-4950-CogniTech/mindflow-mobile-flutter/blob/develop/test/plans_page_test.dart) (Flutter) | 4 | La pantalla Planes lista la exportación solo en Premium y pide confirmación antes de bajar a Freemium; cancelar conserva Premium. | US33, US34 | Sprint 3 (`3e11a1c0c588`) | PASS 4/4 |
 | Unit y Widget | [`test/tester_feedback_test.dart`](https://github.com/upc-pre-202620-1acc0238-4950-CogniTech/mindflow-mobile-flutter/blob/develop/test/tester_feedback_test.dart) (Flutter) | 10 | Check-in de Hoy (deseleccionar, reiniciar al guardar, conservar el estado si falla), sugerencias de IA contra los hábitos existentes y legibilidad de las Pausas rápidas en modo oscuro. | Regresión de Hoy, Hábitos y Pausas | Sprint 3 (`8a2523441c2d`) | PASS 10/10 |
 | Acceptance | [`test/sprint2_acceptance_test.dart`](https://github.com/upc-pre-202620-1acc0238-4950-CogniTech/mindflow-mobile-flutter/blob/develop/test/sprint2_acceptance_test.dart) (Flutter) | 12 | Flujos de las User Stories del Sprint 2 con un servidor simulado con estado: PIN, perfil, eliminación de cuenta, búsqueda, calendario, hábitos, panel de analíticas y soporte. | US04, US05, US07, US16, US17, US21, US22, US31, US37 | Sprint 3 (`cab3d3a56e69`) | PASS 12/12 |
-| Acceptance | [`test/sprint2_acceptance_deployed_test.dart`](https://github.com/upc-pre-202620-1acc0238-4950-CogniTech/mindflow-mobile-flutter/blob/develop/test/sprint2_acceptance_deployed_test.dart) (Flutter) | 11 | Los mismos flujos contra el backend desplegado en Railway, con una cuenta de prueba que se elimina al terminar. | US04 a US37, US18, US32, US35, US36 | Sprint 3 (`35cc546eebf2`) | Omitidas sin `RUN_DEPLOYED`; PASS 11/11 el 30/11/2026 (Tabla 97.2) |
+| Acceptance | [`test/sprint2_acceptance_deployed_test.dart`](https://github.com/upc-pre-202620-1acc0238-4950-CogniTech/mindflow-mobile-flutter/blob/develop/test/sprint2_acceptance_deployed_test.dart) (Flutter) | 11 | Los mismos flujos contra el backend desplegado en Railway, con una cuenta de prueba que se elimina al terminar. | US04 a US37, US18, US32, US35, US36 | Sprint 3 (`35cc546eebf2`) | Omitidas sin `RUN_DEPLOYED`; PASS 11/11 el 30/11/2026 (Tabla 100) |
 | Unit | [`AiInsightsTests.cs`](https://github.com/upc-pre-202620-1acc0238-4950-CogniTech/mindflow-backend/blob/develop/MindFlow.Platform.Tests/AiInsightsTests.cs) (Web Services) | 15 | Lectura de la respuesta del análisis emocional con Gemini (11) y cálculo de frecuencia de palabras para la nube (4). | US18, US32 | Sprint 3 (`65c102ded14b`) | PASS 15/15 |
 | Unit | [`JournalEntryOrderingTests.cs`](https://github.com/upc-pre-202620-1acc0238-4950-CogniTech/mindflow-backend/blob/develop/MindFlow.Platform.Tests/JournalEntryOrderingTests.cs) (Web Services) | 3 | Orden de las entradas de un mismo día por hora de creación. | Regresión del Diario | Sprint 3 (`3fc3ca3172f8`) | PASS 3/3 |
 | Unit | [`SubscriptionPlansTests.cs`](https://github.com/upc-pre-202620-1acc0238-4950-CogniTech/mindflow-backend/blob/develop/MindFlow.Platform.Tests/SubscriptionPlansTests.cs) (Web Services) | 20 | Plan Premium por defecto, planes válidos e inválidos, bajada inmediata a Freemium, vuelta a Premium con o sin pasarela de pago y datos necesarios para el checkout. | US33, US34, US35, US36 | Sprint 3 (`fad591fbea38`) | PASS 20/20 |
@@ -5669,7 +5669,7 @@ La revisión de `develop` (corte al 30/11/2026) separa las pruebas implementadas
 | Unit | `ResourcesParityTest.kt` y `ChangePlanRequestTest.kt` (Android Kotlin) | 4 | Paridad de los textos en español e inglés y cuerpo de la solicitud de cambio de plan. | Aplicación Android original | Sprint 3 (`1f3910418030`) | No ejecutado en esta revisión |
 | Acceptance | Archivos `.feature` en [`gherkin/`](gherkin/) | — | Escenarios BDD del Sprint 2. | Sprint 2 | Sprint 2 | Sin *step definitions*; no ejecutado |
 
-**Tabla 110.4. Sprint 3 — Testing Commits.**
+**Tabla 117. Sprint 3 — Testing Commits.**
 
 | Repository | Branch | Commit Id | Message | Pruebas que añade | Date |
 |---|---|---|---|---|---|
@@ -5687,7 +5687,7 @@ La revisión de `develop` (corte al 30/11/2026) separa las pruebas implementadas
 | `mindflow-frontend` | `develop` | [`772489737bd8`](https://github.com/upc-pre-202620-1acc0238-4950-CogniTech/mindflow-frontend/commit/772489737bd8431bfc87f0c5b9b0ef80dcbbabdb) | `fix(android): harden auth, privacy and settings; remove dead code` | `ApiClientErrorMessageTest.kt` | 2026-11-27 14:51:22 UTC |
 | `mindflow-frontend` | `develop` | [`1f3910418030`](https://github.com/upc-pre-202620-1acc0238-4950-CogniTech/mindflow-frontend/commit/1f3910418030d5b0c376fb36e914711336f91cd0) | `fix(plans): switch to Freemium from the app, back button, accurate plan texts and language selector` | `ResourcesParityTest.kt`, `ChangePlanRequestTest.kt` | 2026-11-30 21:26:16 UTC |
 
-**Tabla 110.5. Testing Suite — Ejecución de las pruebas del Sprint 3.**
+**Tabla 118. Testing Suite — Ejecución de las pruebas del Sprint 3.**
 
 | Campo | Aplicación Flutter | Web Services |
 |---|---|---|
@@ -5703,15 +5703,15 @@ El archivo de traducciones `lib/l10n/app_localizations.dart` no está versionado
   <img src="assets/img/Sprint3_Test_Flutter.png" alt="Ejecución de flutter test con 79 pruebas aprobadas y 11 omitidas" width="800"/>
 </div>
 
-*Figura 171.3. Ejecución de las pruebas de `mindflow-mobile-flutter`: 79 de 79 aprobadas y 11 omitidas (las de aceptación contra el backend desplegado, que requieren `RUN_DEPLOYED`).*
+*Figura 180. Ejecución de las pruebas de `mindflow-mobile-flutter`: 79 de 79 aprobadas y 11 omitidas (las de aceptación contra el backend desplegado, que requieren `RUN_DEPLOYED`).*
 
 <div align="center">
   <img src="assets/img/Sprint3_Test_Backend.png" alt="Ejecución de dotnet test con 73 pruebas aprobadas" width="800"/>
 </div>
 
-*Figura 171.4. Ejecución de las pruebas de `mindflow-backend`: 73 de 73 aprobadas.*
+*Figura 181. Ejecución de las pruebas de `mindflow-backend`: 73 de 73 aprobadas.*
 
-**Qué cubren y qué no.** Las pruebas cubren la lógica de la cola sin conexión (US30), la programación de recordatorios (US27), el flujo de acceso con Google (US01), el cálculo y la presentación de la nube de palabras (US32) y la lectura del análisis de la IA y del resumen semanal (US18). También cubren el cambio entre los planes Freemium y Premium y la restricción de la exportación (US33 a US36), con 20 casos en el backend y 13 en Flutter, y los flujos de aceptación de las User Stories del Sprint 2. No cubren las etiquetas ni los adjuntos del Diario (US14 y US15), que no tienen pruebas propias. Las pruebas de Flutter usan dobles de prueba en lugar del backend desplegado, salvo las 11 de aceptación contra Railway, que se omiten por defecto y se ejecutaron el 30/11/2026 (Tabla 97.2), y las del backend no llaman a Gemini ni a la base de datos, por lo que no hay una suite automatizada de integración ni de extremo a extremo. Tampoco se midió la cobertura de código, la prueba unitaria de Android no se ejecutó en esta revisión y las especificaciones Gherkin siguen sin *step definitions*.
+**Qué cubren y qué no.** Las pruebas cubren la lógica de la cola sin conexión (US30), la programación de recordatorios (US27), el flujo de acceso con Google (US01), el cálculo y la presentación de la nube de palabras (US32) y la lectura del análisis de la IA y del resumen semanal (US18). También cubren el cambio entre los planes Freemium y Premium y la restricción de la exportación (US33 a US36), con 20 casos en el backend y 13 en Flutter, y los flujos de aceptación de las User Stories del Sprint 2. No cubren las etiquetas ni los adjuntos del Diario (US14 y US15), que no tienen pruebas propias. Las pruebas de Flutter usan dobles de prueba en lugar del backend desplegado, salvo las 11 de aceptación contra Railway, que se omiten por defecto y se ejecutaron el 30/11/2026 (Tabla 100), y las del backend no llaman a Gemini ni a la base de datos, por lo que no hay una suite automatizada de integración ni de extremo a extremo. Tampoco se midió la cobertura de código, la prueba unitaria de Android no se ejecutó en esta revisión y las especificaciones Gherkin siguen sin *step definitions*.
 
 #### 4.2.3.6. Execution Evidence for Sprint Review
 
@@ -5730,69 +5730,69 @@ Logros principales del Sprint:
 
 ##### Vistas implementadas
 
-**Tabla 110.6. Execution Evidence for Sprint Review — Vistas nuevas o modificadas en la Mobile Application (Flutter) durante el Sprint 3.**
+**Tabla 119. Execution Evidence for Sprint Review — Vistas nuevas o modificadas en la Mobile Application (Flutter) durante el Sprint 3.**
 
 | Vista | Funcionalidad implementada | User Stories | Conexión con el backend |
 |---|---|---|---|
-| Acceso | Botón «Continuar con Google» con el selector de cuentas del teléfono y enlaces a los Términos y a la Política de Privacidad (Figura 171.5). | US01 | `POST /api/v1/users/google-auth` |
-| Nueva entrada (sin conexión) | Guardado local de la entrada con aviso «Sin conexión», estado «Pendiente de sincronizar» y envío automático al recuperar la red (Figura 171.6). | US30 | `POST /api/v1/journal/entries/sync` |
-| Detalle de entrada | Creación, asignación y retiro de etiquetas en la entrada (Figura 171.7). | US14 | `GET` y `POST /api/v1/journal/tags`; `GET`, `POST` y `DELETE /api/v1/journal/entry-tags` |
-| Análisis | Secciones «Tu semana según MindFlow AI» y «Palabras que más se repiten», además de las métricas del Sprint 2. Los datos se recargan cada vez que se abre la pestaña (Figura 171.8). | US18, US32 | `GET /api/v1/analytics/weekly-summary`, `GET /api/v1/analytics/word-cloud`, `GET /api/v1/analytics/dashboard` |
-| Recordatorios | Recordatorio de hábitos a una hora elegida y recordatorios de hidratación con un intervalo de 1 a 4 horas dentro de una franja horaria, con solicitud del permiso de notificaciones (Figura 171.9). | US27 | Sin backend: notificaciones locales del dispositivo |
+| Acceso | Botón «Continuar con Google» con el selector de cuentas del teléfono y enlaces a los Términos y a la Política de Privacidad (Figura 182). | US01 | `POST /api/v1/users/google-auth` |
+| Nueva entrada (sin conexión) | Guardado local de la entrada con aviso «Sin conexión», estado «Pendiente de sincronizar» y envío automático al recuperar la red (Figura 183). | US30 | `POST /api/v1/journal/entries/sync` |
+| Detalle de entrada | Creación, asignación y retiro de etiquetas en la entrada (Figura 184). | US14 | `GET` y `POST /api/v1/journal/tags`; `GET`, `POST` y `DELETE /api/v1/journal/entry-tags` |
+| Análisis | Secciones «Tu semana según MindFlow AI» y «Palabras que más se repiten», además de las métricas del Sprint 2. Los datos se recargan cada vez que se abre la pestaña (Figura 185). | US18, US32 | `GET /api/v1/analytics/weekly-summary`, `GET /api/v1/analytics/word-cloud`, `GET /api/v1/analytics/dashboard` |
+| Recordatorios | Recordatorio de hábitos a una hora elegida y recordatorios de hidratación con un intervalo de 1 a 4 horas dentro de una franja horaria, con solicitud del permiso de notificaciones (Figura 186). | US27 | Sin backend: notificaciones locales del dispositivo |
 | Bloqueo por PIN | Vuelve a solicitar el PIN cuando la aplicación regresa después de 30 segundos en segundo plano. | US04 (mejora) | `POST /api/v1/users/pin/verify` |
 
 ##### Trazabilidad con las User Stories del Sprint
 
-**Tabla 110.7. Execution Evidence for Sprint Review — Trazabilidad de las User Stories del Sprint 3.**
+**Tabla 120. Execution Evidence for Sprint Review — Trazabilidad de las User Stories del Sprint 3.**
 
-| User Story | Vista | Tareas del Sprint Backlog (Tabla 110) | Commit de implementación (Tabla 110.1) | Captura |
+| User Story | Vista | Tareas del Sprint Backlog (Tabla 113) | Commit de implementación (Tabla 114) | Captura |
 |---|---|---|---|---|
-| US01 Registro con OAuth (Google) | Acceso | T01, T02, T03 | `04e8ca38e8a9` | Figura 171.5 |
-| US30 Sincronización de datos offline | Nueva entrada | T04, T05, T06, T07 | `19a842504e19` | Figura 171.6 |
-| US38 Pruebas automatizadas | — | T08, T09, T10, T11 | `19a842504e19`, `04e8ca38e8a9`, `65c102ded14b` | Figuras 171.3 y 171.4 |
-| US14 Etiquetas contextuales | Detalle de entrada | T12, T13 | `19a842504e19` | Figura 171.7 |
+| US01 Registro con OAuth (Google) | Acceso | T01, T02, T03 | `04e8ca38e8a9` | Figura 182 |
+| US30 Sincronización de datos offline | Nueva entrada | T04, T05, T06, T07 | `19a842504e19` | Figura 183 |
+| US38 Pruebas automatizadas | — | T08, T09, T10, T11 | `19a842504e19`, `04e8ca38e8a9`, `65c102ded14b` | Figuras 180 y 181 |
+| US14 Etiquetas contextuales | Detalle de entrada | T12, T13 | `19a842504e19` | Figura 184 |
 | US15 Adjuntos multimedia | — (retirada de la aplicación) | T14, T15, T16 | `19a842504e19`, retirada en `ff96fdd56291` | — |
-| US18 Resumen semanal mediante IA | Análisis | T17, T18 | `19a842504e19`, `65c102ded14b` | Figura 171.8 |
-| US32 Nube de palabras | Análisis | T19, T20 | `19a842504e19`, `65c102ded14b` | Figura 171.8 |
-| US27 Alerta de hidratación | Recordatorios | T21, T22, T23 | `19a842504e19`, `1e3029b2840d` | Figura 171.9 |
+| US18 Resumen semanal mediante IA | Análisis | T17, T18 | `19a842504e19`, `65c102ded14b` | Figura 185 |
+| US32 Nube de palabras | Análisis | T19, T20 | `19a842504e19`, `65c102ded14b` | Figura 185 |
+| US27 Alerta de hidratación | Recordatorios | T21, T22, T23 | `19a842504e19`, `1e3029b2840d` | Figura 186 |
 
 ##### Capturas de la aplicación
 
 Las capturas corresponden a la rama `develop` de `mindflow-mobile-flutter` (commit `75835bc`), ejecutada el 30/11/2026 en un emulador de Android, en modo claro e idioma español, con una cuenta recién creada y conectada al backend desplegado en Railway.
 
-**1. Acceso con Google.** La pantalla «Bienvenido de nuevo» muestra el botón «Continuar con Google» y, debajo, el aviso «Al continuar con Google aceptas los Términos y la Política de Privacidad», con enlaces al Landing Page. Debajo del separador «o usa tu correo» se mantiene el acceso con correo y contraseña (Figura 171.5).
+**1. Acceso con Google.** La pantalla «Bienvenido de nuevo» muestra el botón «Continuar con Google» y, debajo, el aviso «Al continuar con Google aceptas los Términos y la Política de Privacidad», con enlaces al Landing Page. Debajo del separador «o usa tu correo» se mantiene el acceso con correo y contraseña (Figura 182).
 
 <img src="assets/img/flutter-execution/Flutter_Google_SignIn_Sprint3.png" alt="Inicio de sesión con Google en la aplicación Flutter" width="300"/>
 
-*Figura 171.5. Pantalla de acceso de la Mobile Application (Flutter) con el inicio de sesión mediante Google.*
+*Figura 182. Pantalla de acceso de la Mobile Application (Flutter) con el inicio de sesión mediante Google.*
 
-**2. Entrada sin conexión.** Con el modo avión activado (ícono en la barra de estado), la entrada escrita se guarda en el teléfono y aparece en la lista del Diario con el sentimiento «Por analizar» y el estado «Pendiente de sincronizar». Al recuperar la conexión se envía al backend, que la analiza (Figura 171.6).
+**2. Entrada sin conexión.** Con el modo avión activado (ícono en la barra de estado), la entrada escrita se guarda en el teléfono y aparece en la lista del Diario con el sentimiento «Por analizar» y el estado «Pendiente de sincronizar». Al recuperar la conexión se envía al backend, que la analiza (Figura 183).
 
 <img src="assets/img/flutter-execution/Flutter_Diario_Offline_Sprint3.png" alt="Entrada del Diario pendiente de sincronizar en la aplicación Flutter" width="300"/>
 
-*Figura 171.6. Entrada del Diario guardada sin conexión y pendiente de sincronizar.*
+*Figura 183. Entrada del Diario guardada sin conexión y pendiente de sincronizar.*
 
-**3. Etiquetas en el detalle de la entrada.** Es la misma entrada de la Figura 171.6, ya sincronizada: el backend le asignó el sentimiento «Positivo». Debajo del texto, la sección «Etiquetas» muestra la etiqueta asignada con la opción de quitarla y el botón «Añadir» para agregar otras; más abajo aparece la respuesta de MindFlow AI con su valoración (Figura 171.7).
+**3. Etiquetas en el detalle de la entrada.** Es la misma entrada de la Figura 183, ya sincronizada: el backend le asignó el sentimiento «Positivo». Debajo del texto, la sección «Etiquetas» muestra la etiqueta asignada con la opción de quitarla y el botón «Añadir» para agregar otras; más abajo aparece la respuesta de MindFlow AI con su valoración (Figura 184).
 
 <img src="assets/img/flutter-execution/Flutter_Etiquetas_Sprint3.png" alt="Etiquetas en el detalle de una entrada en la aplicación Flutter" width="300"/>
 
-*Figura 171.7. Detalle de entrada con etiquetas contextuales.*
+*Figura 184. Detalle de entrada con etiquetas contextuales.*
 
-**4. Análisis con IA.** Con la selección «Mes», debajo de la positividad general, las categorías principales y los hábitos completados, aparecen el resumen «Tu semana según MindFlow AI», generado a partir de las entradas de la semana, y la nube «Palabras que más se repiten», con los términos de esas entradas («aliviado», «cálculo», «examen», «mejor», «pensaba») (Figura 171.8).
+**4. Análisis con IA.** Con la selección «Mes», debajo de la positividad general, las categorías principales y los hábitos completados, aparecen el resumen «Tu semana según MindFlow AI», generado a partir de las entradas de la semana, y la nube «Palabras que más se repiten», con los términos de esas entradas («aliviado», «cálculo», «examen», «mejor», «pensaba») (Figura 185).
 
 <img src="assets/img/flutter-execution/Flutter_Analisis_IA_Sprint3.png" alt="Resumen semanal y nube de palabras en la aplicación Flutter" width="300"/>
 
-*Figura 171.8. Análisis de la Mobile Application (Flutter) con el resumen semanal generado por IA y la nube de palabras.*
+*Figura 185. Análisis de la Mobile Application (Flutter) con el resumen semanal generado por IA y la nube de palabras.*
 
-**5. Recordatorios.** Con «Mis hábitos» activado, el aviso diario queda programado a las 20:00. Con «Hidratación» activada, los recordatorios llegan cada 2 horas entre las 09:00 y las 19:00. La nota inferior aclara que los avisos se programan en el teléfono (Figura 171.9).
+**5. Recordatorios.** Con «Mis hábitos» activado, el aviso diario queda programado a las 20:00. Con «Hidratación» activada, los recordatorios llegan cada 2 horas entre las 09:00 y las 19:00. La nota inferior aclara que los avisos se programan en el teléfono (Figura 186).
 
 <img src="assets/img/flutter-execution/Flutter_Recordatorios_Sprint3.png" alt="Configuración de recordatorios en la aplicación Flutter" width="300"/>
 
-*Figura 171.9. Configuración de recordatorios de hábitos e hidratación.*
+*Figura 186. Configuración de recordatorios de hábitos e hidratación.*
 
 ##### Video de navegación
 
-Este video de navegación recorre la Mobile Application en Flutter en su versión final, con las vistas nuevas o modificadas durante el Sprint 3 (Tabla 110.6). Fue grabado el 30/11/2026.
+Este video de navegación recorre la Mobile Application en Flutter en su versión final, con las vistas nuevas o modificadas durante el Sprint 3 (Tabla 119). Fue grabado el 30/11/2026.
 
 - **Nombre del archivo:** `upc-pre-202620-1acc0238-4950-mindflow-productnavigation-tb2.mp4`
 - **URL:** [Ver video](https://drive.google.com/file/d/1aWo08Ldrz2KvBUi74tv_qzVM7Ec-5R0n/view?usp=sharing)
@@ -5803,16 +5803,16 @@ Este video de navegación recorre la Mobile Application en Flutter en su versió
 <p align="center">
 <img src="assets/img/product-navigation/Video_Navegacion_Flutter_TB2.png" alt="Fotograma del video de navegación de la aplicación Flutter en su versión final" width="700"/>
 
-*Figura 171.17. Fotograma del video de navegación de la Mobile Application (Flutter) en su versión final, con la vista Hoy.*
+*Figura 187. Fotograma del video de navegación de la Mobile Application (Flutter) en su versión final, con la vista Hoy.*
 </p>
 
 #### 4.2.3.7. Services Documentation Evidence for Sprint Review
 
 En el Sprint 3 los Web Services sumaron cinco operaciones a su documentación **OpenAPI (Swagger)**: el resumen semanal generado por IA (`GET /api/v1/analytics/weekly-summary`, US18), la nube de palabras (`GET /api/v1/analytics/word-cloud`, US32) y la eliminación de adjuntos (`DELETE /api/v1/journal/media/{id}`, US15), agregadas en `65c102ded14b`, más la creación de etiquetas (`POST /api/v1/journal/tags`, US14), agregada en la revisión del 17/11/2026 (`484ede67194d`), y el cambio de plan (`POST /api/v1/subscriptions/plan`, US33), agregado en `fad591fbea38` (30/11/2026). La documentación se genera a partir de los controladores, por lo que cada endpoint nuevo apareció en Swagger al desplegarse en Railway. Los dos endpoints de analíticas incluyen además un comentario `<summary>` que Swagger muestra como descripción de la operación.
 
-El 01/12/2026 la especificación desplegada respondió `200` y declara **75 operaciones sobre 53 rutas** (74 endpoints de 12 controladores, más `/health`), frente a las 70 operaciones sobre 49 rutas del Sprint 2 (Tabla 105). `GET /health` respondió `{ "status": "ok", "database": "connected" }`.
+El 01/12/2026 la especificación desplegada respondió `200` y declara **75 operaciones sobre 53 rutas** (74 endpoints de 12 controladores, más `/health`), frente a las 70 operaciones sobre 49 rutas del Sprint 2 (Tabla 108). `GET /health` respondió `{ "status": "ok", "database": "connected" }`.
 
-Esta sección documenta los endpoints que respaldan las User Stories del Sprint 3. Algunos ya existían desde el Sprint 1 (Tablas 78 y 79), como el acceso con Google, la sincronización y las etiquetas, pero la aplicación Flutter empezó a consumirlos en este Sprint. Los demás endpoints se mantienen como se documentan en las secciones 4.2.1.7 y 4.2.2.7.
+Esta sección documenta los endpoints que respaldan las User Stories del Sprint 3. Algunos ya existían desde el Sprint 1 (Tablas 79 y 80), como el acceso con Google, la sincronización y las etiquetas, pero la aplicación Flutter empezó a consumirlos en este Sprint. Los demás endpoints se mantienen como se documentan en las secciones 4.2.1.7 y 4.2.2.7.
 
 **Repositorio de Web Services:** [https://github.com/upc-pre-202620-1acc0238-4950-CogniTech/mindflow-backend](https://github.com/upc-pre-202620-1acc0238-4950-CogniTech/mindflow-backend) (rama `develop`)
 
@@ -5825,7 +5825,7 @@ Esta sección documenta los endpoints que respaldan las User Stories del Sprint 
 
 ##### Cambios en el inventario de endpoints
 
-**Tabla 110.8. Services Documentation Evidence for Sprint Review — Operaciones documentadas por grupo, Sprint 2 frente a Sprint 3.**
+**Tabla 121. Services Documentation Evidence for Sprint Review — Operaciones documentadas por grupo, Sprint 2 frente a Sprint 3.**
 
 | Grupo | Controladores | Sprint 2 (12/11/2026) | Sprint 3 (01/12/2026) | Operaciones nuevas |
 |---|---|:---:|:---:|---|
@@ -5842,7 +5842,7 @@ Esta sección documenta los endpoints que respaldan las User Stories del Sprint 
 
 ##### Endpoints de las User Stories del Sprint 3
 
-**Tabla 110.9. Services Documentation Evidence for Sprint Review — Acceso con Google y Diario (US01, US14, US15, US30).**
+**Tabla 122. Services Documentation Evidence for Sprint Review — Acceso con Google y Diario (US01, US14, US15, US30).**
 
 | Verbo | Endpoint | Parámetros / Body | Response |
 |---|---|---|---|
@@ -5855,14 +5855,14 @@ Esta sección documenta los endpoints que respaldan las User Stories del Sprint 
 | DELETE | `/api/v1/journal/entry-tags/{id}` | Path: `id` | `204` al quitar la etiqueta de la entrada. `404` si no existe o no le pertenece (US14). |
 | DELETE | `/api/v1/journal/media/{id}` | Path: `id` | `204` al eliminar el adjunto. `404` si no existe o pertenece a otro usuario (US15). La aplicación Flutter no lo consume desde `ff96fdd56291` (sección 4.2.3.4). |
 
-**Tabla 110.10. Services Documentation Evidence for Sprint Review — Analíticas con IA (US18, US32).**
+**Tabla 123. Services Documentation Evidence for Sprint Review — Analíticas con IA (US18, US32).**
 
 | Verbo | Endpoint | Parámetros / Body | Response |
 |---|---|---|---|
 | GET | `/api/v1/analytics/weekly-summary` | — (toma los últimos 7 días) | `200` con `from`, `to`, `journal_entries`, `positive`, `negative`, `neutral`, `wellbeing_score` (de 0 a 100, calculado como 50 + 50 × (positivas − negativas) / total) y `summary`, el resumen redactado por Gemini. `summary` es `null` si no hay entradas en la semana o la IA no responde. El resumen se guarda en caché por 12 horas y se regenera cuando cambian las entradas (US18). |
 | GET | `/api/v1/analytics/word-cloud` | Query: `from`, `to` (`YYYY-MM-DD`; por defecto, los últimos 30 días), `limit` (por defecto 30, entre 1 y 60) | `200` con `from`, `to`, `journal_entries` y `words`, una lista de `{ "word", "count" }` ordenada por frecuencia, calculada sobre el título y el contenido de las entradas. `400` si `from` es posterior a `to` (US32). |
 
-Ejemplo de la sincronización de una entrada escrita sin conexión, con los datos de la Figura 171.13 (Tabla 110.9):
+Ejemplo de la sincronización de una entrada escrita sin conexión, con los datos de la Figura 191 (Tabla 122):
 
 ```http
 POST /api/v1/journal/entries/sync
@@ -5882,7 +5882,7 @@ Content-Type: application/json
 ]
 ```
 
-Ejemplo del resumen semanal de la Figura 171.10 (Tabla 110.10):
+Ejemplo del resumen semanal de la Figura 188 (Tabla 123):
 
 ```http
 GET /api/v1/analytics/weekly-summary
@@ -5895,35 +5895,35 @@ Authorization: Bearer <token>
 
 ##### Capturas de la documentación y de la interacción con los servicios
 
-Las capturas se tomaron el 30/11/2026 en la documentación Swagger desplegada en Railway, con una cuenta de prueba (`user_id` 31) creada para el Sprint y autorizada con su token JWT mediante el esquema Bearer (el diálogo de autorización es el mismo de la Figura 161). En el comando `curl` que genera Swagger el token aparece truncado, sin su firma.
+Las capturas se tomaron el 30/11/2026 en la documentación Swagger desplegada en Railway, con una cuenta de prueba (`user_id` 31) creada para el Sprint y autorizada con su token JWT mediante el esquema Bearer (el diálogo de autorización es el mismo de la Figura 166). En el comando `curl` que genera Swagger el token aparece truncado, sin su firma.
 
-**1. Resumen semanal con IA.** `GET /api/v1/analytics/weekly-summary` se ejecutó sin parámetros y respondió `200` con el periodo del 24/11/2026 al 30/11/2026, una entrada positiva, `wellbeing_score` 100 y el `summary` redactado por Gemini a partir de la entrada del examen de cálculo. Es el mismo texto que muestra la aplicación en la Figura 171.8 (Figura 171.10).
+**1. Resumen semanal con IA.** `GET /api/v1/analytics/weekly-summary` se ejecutó sin parámetros y respondió `200` con el periodo del 24/11/2026 al 30/11/2026, una entrada positiva, `wellbeing_score` 100 y el `summary` redactado por Gemini a partir de la entrada del examen de cálculo. Es el mismo texto que muestra la aplicación en la Figura 185 (Figura 188).
 
 <img src="assets/img/swagger/Swagger_06_GET_Weekly_Summary_Sprint3.png" alt="GET analytics weekly-summary con respuesta 200 en Swagger" width="700"/>
 
-*Figura 171.10. `GET /api/v1/analytics/weekly-summary` con respuesta `200` y el resumen semanal generado por IA.*
+*Figura 188. `GET /api/v1/analytics/weekly-summary` con respuesta `200` y el resumen semanal generado por IA.*
 
-**2. Nube de palabras.** `GET /api/v1/analytics/word-cloud?limit=30` respondió `200` con el periodo por defecto (del 31/10/2026 al 01/12/2026), una entrada analizada y las palabras «aliviado», «cálculo», «examen», «mejor» y «pensaba», cada una con frecuencia 1. Son las mismas que muestra la nube de la Figura 171.8 (Figura 171.11).
+**2. Nube de palabras.** `GET /api/v1/analytics/word-cloud?limit=30` respondió `200` con el periodo por defecto (del 31/10/2026 al 01/12/2026), una entrada analizada y las palabras «aliviado», «cálculo», «examen», «mejor» y «pensaba», cada una con frecuencia 1. Son las mismas que muestra la nube de la Figura 185 (Figura 189).
 
 <img src="assets/img/swagger/Swagger_07_GET_Word_Cloud_Sprint3.png" alt="GET analytics word-cloud con respuesta 200 en Swagger" width="700"/>
 
-*Figura 171.11. `GET /api/v1/analytics/word-cloud` con respuesta `200` y las palabras más frecuentes.*
+*Figura 189. `GET /api/v1/analytics/word-cloud` con respuesta `200` y las palabras más frecuentes.*
 
-**3. Creación de una etiqueta.** `POST /api/v1/journal/tags` con el body `{ "name": "universidad" }` respondió `201` con la etiqueta creada (`id` 14, `user_id` 31) y el header `location: api/v1/journal/tags/14`. Swagger marca el `201` como *Undocumented* porque la especificación solo declara la respuesta `200` para este endpoint (Figura 171.12).
+**3. Creación de una etiqueta.** `POST /api/v1/journal/tags` con el body `{ "name": "universidad" }` respondió `201` con la etiqueta creada (`id` 14, `user_id` 31) y el header `location: api/v1/journal/tags/14`. Swagger marca el `201` como *Undocumented* porque la especificación solo declara la respuesta `200` para este endpoint (Figura 190).
 
 <img src="assets/img/swagger/Swagger_08_POST_Journal_Tags_Sprint3.png" alt="POST journal tags con respuesta 201 en Swagger" width="700"/>
 
-*Figura 171.12. `POST /api/v1/journal/tags` con respuesta `201` y la etiqueta creada.*
+*Figura 190. `POST /api/v1/journal/tags` con respuesta `201` y la etiqueta creada.*
 
-**4. Sincronización de una entrada sin conexión.** `POST /api/v1/journal/entries/sync` recibió una entrada con `client_id` «demo-1» y `sentiment` `auto`, y respondió `200` con `action` `created` y la entrada guardada (`id` 92). El backend asignó el sentimiento `positive` y generó `ai_response`, como ocurre con las entradas que la aplicación envía al recuperar la conexión (Figura 171.13).
+**4. Sincronización de una entrada sin conexión.** `POST /api/v1/journal/entries/sync` recibió una entrada con `client_id` «demo-1» y `sentiment` `auto`, y respondió `200` con `action` `created` y la entrada guardada (`id` 92). El backend asignó el sentimiento `positive` y generó `ai_response`, como ocurre con las entradas que la aplicación envía al recuperar la conexión (Figura 191).
 
 <img src="assets/img/swagger/Swagger_09_POST_Entries_Sync_Sprint3.png" alt="POST journal entries sync con respuesta 200 en Swagger" width="700"/>
 
-*Figura 171.13. `POST /api/v1/journal/entries/sync` con respuesta `200` y la entrada creada con su análisis de IA.*
+*Figura 191. `POST /api/v1/journal/entries/sync` con respuesta `200` y la entrada creada con su análisis de IA.*
 
 ##### Commits relacionados con la documentación
 
-**Tabla 110.11. Services Documentation Evidence for Sprint Review — Commits de `mindflow-backend` que modifican la documentación desplegada.**
+**Tabla 124. Services Documentation Evidence for Sprint Review — Commits de `mindflow-backend` que modifican la documentación desplegada.**
 
 | Commit Id | Message | Cambio en la documentación | Date |
 |---|---|---|---|
@@ -5934,15 +5934,15 @@ Las capturas se tomaron el 30/11/2026 en la documentación Swagger desplegada en
 
 ##### Verificación de la documentación desplegada
 
-**Tabla 110.12. Services Documentation Evidence for Sprint Review — Verificación de la documentación en Railway (01/12/2026).**
+**Tabla 125. Services Documentation Evidence for Sprint Review — Verificación de la documentación en Railway (01/12/2026).**
 
 | Verificación | Resultado |
 |---|---|
 | `GET /swagger/v1/swagger.json` | `200`; 53 rutas y 75 operaciones. |
 | `GET /health` | `200` con `{ "status": "ok", "database": "connected" }`. |
 | Operaciones nuevas frente al Sprint 2 | 5: `GET /api/v1/analytics/weekly-summary`, `GET /api/v1/analytics/word-cloud`, `POST /api/v1/journal/tags`, `DELETE /api/v1/journal/media/{id}` y `POST /api/v1/subscriptions/plan`. |
-| Endpoints de las Tablas 110.9 y 110.10 | 10 de 10 presentes en la especificación desplegada. |
-| Códigos de respuesta declarados | `POST /api/v1/journal/tags` responde `201`, pero la especificación declara solo `200` (Figura 171.12). |
+| Endpoints de las Tablas 122 y 123 | 10 de 10 presentes en la especificación desplegada. |
+| Códigos de respuesta declarados | `POST /api/v1/journal/tags` responde `201`, pero la especificación declara solo `200` (Figura 190). |
 
 #### 4.2.3.8. Software Deployment Evidence for Sprint Review
 
@@ -5950,53 +5950,53 @@ En el Sprint 3 el equipo no creó nuevos servicios de despliegue: los Web Servic
 
 ##### Web Services: Railway
 
-Cada cambio integrado en la rama `develop` de [mindflow-backend](https://github.com/upc-pre-202620-1acc0238-4950-CogniTech/mindflow-backend) generó un nuevo despliegue en Railway. Durante el Sprint se desplegaron el análisis de sentimiento con Gemini y los endpoints de resumen semanal y nube de palabras (`65c102ded14b`, 27/11/2026), la corrección del orden de las entradas (`3fc3ca3172f8`, 28/11/2026), el cambio de plan y la exportación de reportes solo para Premium (`fad591f`, 30/11/2026) y el ajuste de la caché (`f693b86`, 30/11/2026). El despliegue activo corresponde al merge del Pull Request #10 (`d5881b2`, `perf(cache): fail fast when Redis is slow or unreachable`) (Figura 171.18).
+Cada cambio integrado en la rama `develop` de [mindflow-backend](https://github.com/upc-pre-202620-1acc0238-4950-CogniTech/mindflow-backend) generó un nuevo despliegue en Railway. Durante el Sprint se desplegaron el análisis de sentimiento con Gemini y los endpoints de resumen semanal y nube de palabras (`65c102ded14b`, 27/11/2026), la corrección del orden de las entradas (`3fc3ca3172f8`, 28/11/2026), el cambio de plan y la exportación de reportes solo para Premium (`fad591f`, 30/11/2026) y el ajuste de la caché (`f693b86`, 30/11/2026). El despliegue activo corresponde al merge del Pull Request #10 (`d5881b2`, `perf(cache): fail fast when Redis is slow or unreachable`) (Figura 192).
 
 <img src="assets/img/deployment/09-railway-despliegue-sprint-3.png" alt="Servicios de MindFlow en Railway con el despliegue activo del Sprint 3" width="700"/>
 
-*Figura 171.18. Servicios de MindFlow en Railway con el despliegue activo del backend al cierre del Sprint 3.*
+*Figura 192. Servicios de MindFlow en Railway con el despliegue activo del backend al cierre del Sprint 3.*
 
-**URL de los Web Services (documentación Swagger):** [https://mindflow-backend-production-898f07da.up.railway.app/swagger/index.html](https://mindflow-backend-production-898f07da.up.railway.app/swagger/index.html). Es la misma URL del Sprint 2 y la que usa la aplicación Flutter como dirección base de la API (`lib/core/network/api_client.dart`). La especificación desplegada expone 53 rutas y 75 operaciones, como se verificó en la sección 4.2.3.7 (Tabla 110.12) (Figura 171.19).
+**URL de los Web Services (documentación Swagger):** [https://mindflow-backend-production-898f07da.up.railway.app/swagger/index.html](https://mindflow-backend-production-898f07da.up.railway.app/swagger/index.html). Es la misma URL del Sprint 2 y la que usa la aplicación Flutter como dirección base de la API (`lib/core/network/api_client.dart`). La especificación desplegada expone 53 rutas y 75 operaciones, como se verificó en la sección 4.2.3.7 (Tabla 125) (Figura 193).
 
 <img src="assets/img/deployment/10-swagger-sprint-3.png" alt="Documentación Swagger de los Web Services desplegados en Railway" width="700"/>
 
-*Figura 171.19. Documentación Swagger de los Web Services desplegados en Railway al cierre del Sprint 3.*
+*Figura 193. Documentación Swagger de los Web Services desplegados en Railway al cierre del Sprint 3.*
 
 ##### Mobile Application: Firebase App Distribution
 
-**1. Compilación y envío automático.** Cada `push` a la rama `develop` de [mindflow-mobile-flutter](https://github.com/upc-pre-202620-1acc0238-4950-CogniTech/mindflow-mobile-flutter) ejecuta el flujo `.github/workflows/firebase-distribute.yml` (*Build and distribute APK*), que compila el APK de *release* firmado y lo envía al grupo de testers `equipo-curso`. Los merges que solo agregan pruebas o documentación llevan `[skip ci]` en el mensaje y no generan una versión. La versión final del Sprint corresponde al merge del Pull Request #15 (`8f84192`, 30/11/2026), que integró los ajustes por los comentarios de los testers (Figura 171.20).
+**1. Compilación y envío automático.** Cada `push` a la rama `develop` de [mindflow-mobile-flutter](https://github.com/upc-pre-202620-1acc0238-4950-CogniTech/mindflow-mobile-flutter) ejecuta el flujo `.github/workflows/firebase-distribute.yml` (*Build and distribute APK*), que compila el APK de *release* firmado y lo envía al grupo de testers `equipo-curso`. Los merges que solo agregan pruebas o documentación llevan `[skip ci]` en el mensaje y no generan una versión. La versión final del Sprint corresponde al merge del Pull Request #15 (`8f84192`, 30/11/2026), que integró los ajustes por los comentarios de los testers (Figura 194).
 
 <img src="assets/img/deployment/11-github-actions-firebase-distribute.png" alt="Ejecución exitosa del flujo Build and distribute APK en GitHub Actions" width="700"/>
 
-*Figura 171.20. Ejecución del flujo `Build and distribute APK` en GitHub Actions para la versión final del Sprint 3.*
+*Figura 194. Ejecución del flujo `Build and distribute APK` en GitHub Actions para la versión final del Sprint 3.*
 
-**2. Versión final distribuida.** En la consola de Firebase, la sección *App Distribution* del proyecto **Mindflow** lista las versiones recibidas desde GitHub Actions. La versión final es la **1.0.0 (compilación 16)**, con el commit `8f84192` en sus notas de versión (Figura 171.21). La versión de la aplicación (`1.0.0` en `pubspec.yaml`) no cambió entre Sprints; lo que distingue a cada versión distribuida es el número de compilación, que el flujo toma del número de ejecución de GitHub Actions.
+**2. Versión final distribuida.** En la consola de Firebase, la sección *App Distribution* del proyecto **Mindflow** lista las versiones recibidas desde GitHub Actions. La versión final es la **1.0.0 (compilación 16)**, con el commit `8f84192` en sus notas de versión (Figura 195). La versión de la aplicación (`1.0.0` en `pubspec.yaml`) no cambió entre Sprints; lo que distingue a cada versión distribuida es el número de compilación, que el flujo toma del número de ejecución de GitHub Actions.
 
 <img src="assets/img/deployment/12-firebase-app-distribution-releases.png" alt="Versiones de MindFlow Android en Firebase App Distribution" width="700"/>
 
-*Figura 171.21. Versiones de MindFlow Android en Firebase App Distribution, con la versión final del Sprint 3.*
+*Figura 195. Versiones de MindFlow Android en Firebase App Distribution, con la versión final del Sprint 3.*
 
-**3. Testers invitados.** El proyecto tiene 2 verificadores registrados en App Distribution: Güere Calero, Fernando Julio y Díaz De la Cruz, Sebastián Gabriel. Las versiones se envían al grupo `equipo-curso`, que reúne a 1 de ellos (Figura 171.22). Cada tester recibe un correo con la invitación y descarga la aplicación desde la aplicación *App Tester* de Firebase o desde el enlace del correo.
+**3. Testers invitados.** El proyecto tiene 2 verificadores registrados en App Distribution: Güere Calero, Fernando Julio y Díaz De la Cruz, Sebastián Gabriel. Las versiones se envían al grupo `equipo-curso`, que reúne a 1 de ellos (Figura 196). Cada tester recibe un correo con la invitación y descarga la aplicación desde la aplicación *App Tester* de Firebase o desde el enlace del correo.
 
 <img src="assets/img/deployment/13-firebase-app-distribution-testers.png" alt="Grupo de testers equipo-curso en Firebase App Distribution" width="700"/>
 
-*Figura 171.22. Verificadores registrados y grupo `equipo-curso` en Firebase App Distribution. Se ocultó el correo de uno de los verificadores.*
+*Figura 196. Verificadores registrados y grupo `equipo-curso` en Firebase App Distribution. Se ocultó el correo de uno de los verificadores.*
 
-**4. Versión instalada en los dispositivos de prueba.** La versión final se instaló desde Firebase App Distribution en los dispositivos de prueba del equipo, conectada a los Web Services desplegados en Railway (Figura 171.23). Es la versión usada en la evidencia de ejecución de la sección 4.2.3.6.
+**4. Versión instalada en los dispositivos de prueba.** La versión final se instaló desde Firebase App Distribution en los dispositivos de prueba del equipo, conectada a los Web Services desplegados en Railway (Figura 197). Es la versión usada en la evidencia de ejecución de la sección 4.2.3.6.
 
 <img src="assets/img/deployment/14-app-instalada-dispositivo.jpeg" alt="MindFlow instalada desde Firebase App Distribution en un dispositivo de prueba" width="400"/>
 
-*Figura 171.23. MindFlow 1.0.0 instalada desde Firebase App Distribution en un dispositivo de prueba.*
+*Figura 197. MindFlow 1.0.0 instalada desde Firebase App Distribution en un dispositivo de prueba.*
 
 ##### Landing Page: GitHub Pages
 
-La Landing Page no tuvo cambios durante el Sprint 3: el último commit sin merge de `develop` en [mindflow-landingPage](https://github.com/upc-pre-202620-1acc0238-4950-CogniTech/mindflow-landingPage) es del 16/10/2026 (`c4348a751408`), por lo que sigue publicada la versión descrita en la sección 4.1.4 (Figura 138). URL pública: [https://upc-pre-202620-1acc0238-4950-cognitech.github.io/mindflow-landingPage/](https://upc-pre-202620-1acc0238-4950-cognitech.github.io/mindflow-landingPage/).
+La Landing Page no tuvo cambios durante el Sprint 3: el último commit sin merge de `develop` en [mindflow-landingPage](https://github.com/upc-pre-202620-1acc0238-4950-CogniTech/mindflow-landingPage) es del 16/10/2026 (`c4348a751408`), por lo que sigue publicada la versión descrita en la sección 4.1.4 (Figura 143). URL pública: [https://upc-pre-202620-1acc0238-4950-cognitech.github.io/mindflow-landingPage/](https://upc-pre-202620-1acc0238-4950-cognitech.github.io/mindflow-landingPage/).
 
 ##### Resumen del despliegue y cambios de configuración
 
-La Tabla 110.14 resume el estado de despliegue de cada producto al cierre del Sprint 3.
+La Tabla 126 resume el estado de despliegue de cada producto al cierre del Sprint 3.
 
-**Tabla 110.14. Software Deployment Evidence for Sprint Review — Despliegue por producto al cierre del Sprint 3.**
+**Tabla 126. Software Deployment Evidence for Sprint Review — Despliegue por producto al cierre del Sprint 3.**
 
 | Producto | Plataforma | Versión desplegada | URL o estado |
 |---|---|---|---|
@@ -6004,9 +6004,9 @@ La Tabla 110.14 resume el estado de despliegue de cada producto al cierre del Sp
 | Mobile Application (Flutter) | GitHub Actions + Firebase App Distribution | 1.0.0 (compilación 16), commit `8f84192` (30/11/2026) | Distribuida al grupo de testers `equipo-curso` |
 | Landing Page | GitHub Pages | `main`, sin cambios en el Sprint 3 | https://upc-pre-202620-1acc0238-4950-cognitech.github.io/mindflow-landingPage/ |
 
-Los cambios del Sprint 3 que afectan la configuración de despliegue descrita en la sección 4.1.4 se listan en la Tabla 110.15. Ninguno cambia la plataforma, la rama de origen ni el flujo de despliegue de los productos.
+Los cambios del Sprint 3 que afectan la configuración de despliegue descrita en la sección 4.1.4 se listan en la Tabla 127. Ninguno cambia la plataforma, la rama de origen ni el flujo de despliegue de los productos.
 
-**Tabla 110.15. Software Deployment Evidence for Sprint Review — Cambios de configuración de despliegue en el Sprint 3.**
+**Tabla 127. Software Deployment Evidence for Sprint Review — Cambios de configuración de despliegue en el Sprint 3.**
 
 | Producto | Cambio | Commit |
 |---|---|---|
@@ -6019,9 +6019,9 @@ Los cambios del Sprint 3 que afectan la configuración de despliegue descrita en
 
 #### 4.2.3.9. Team Collaboration Insights during Sprint
 
-Durante el Sprint 3 el equipo mantuvo el flujo GitFlow sobre la rama `develop` de los repositorios, con ramas `feature/*`, `fix/*` y `refactor/*` (sección 4.2.3.4); en `mindflow-report` las secciones del informe se integraron mediante Pull Requests. Los mensajes de commit siguen la convención Conventional Commits. Los datos provienen de los analíticos de colaboración de GitHub (*Insights → Contributors*) de la rama `develop`, que no cuentan los commits de merge. A diferencia de la Tabla 106, que contó los commits de cada Sprint, la Tabla 110.13 reproduce los acumulados que muestran las capturas en el período «Last 3 months» (semanas del 29/08/2026 al 28/11/2026), por lo que incluye los commits de los Sprints anteriores; los commits del Sprint 3 se listan en la Tabla 110.1.
+Durante el Sprint 3 el equipo mantuvo el flujo GitFlow sobre la rama `develop` de los repositorios, con ramas `feature/*`, `fix/*` y `refactor/*` (sección 4.2.3.4); en `mindflow-report` las secciones del informe se integraron mediante Pull Requests. Los mensajes de commit siguen la convención Conventional Commits. Los datos provienen de los analíticos de colaboración de GitHub (*Insights → Contributors*) de la rama `develop`, que no cuentan los commits de merge. A diferencia de la Tabla 109, que contó los commits de cada Sprint, la Tabla 128 reproduce los acumulados que muestran las capturas en el período «Last 3 months» (semanas del 29/08/2026 al 28/11/2026), por lo que incluye los commits de los Sprints anteriores; los commits del Sprint 3 se listan en la Tabla 114.
 
-**Tabla 110.13. Team Collaboration Insights — Commits acumulados por integrante, según los analíticos de GitHub.**
+**Tabla 128. Team Collaboration Insights — Commits acumulados por integrante, según los analíticos de GitHub.**
 
 | Team Member | GitHub Username | Landing Page | Web Services | Mobile Application (Android Kotlin) | Mobile Application (Flutter) | Informe (`mindflow-report`) |
 |:---|:---|:---:|:---:|:---:|:---:|:---:|
@@ -6031,29 +6031,29 @@ Durante el Sprint 3 el equipo mantuvo el flujo GitFlow sobre la rama `develop` d
 | Limache Coronel, Imanol Fabrizio | ImaLi06 | 1 | — | 2 | — | 28 |
 | Jáuregui Cerna, Jean Franco | JFranco556 | — | — | — | 2 | 25 |
 
-La tabla incluye los commits de los repositorios de los productos y del repositorio del informe (`mindflow-report`, Figura 10.1), cuyo detalle se describe al final de esta sección. Los commits no recogen todo el aporte del equipo: el diseño, las entrevistas, la grabación de videos y la revisión del informe no siempre generan commits.
+La tabla incluye los commits de los repositorios de los productos y del repositorio del informe (`mindflow-report`, Figura 11), cuyo detalle se describe al final de esta sección. Los commits no recogen todo el aporte del equipo: el diseño, las entrevistas, la grabación de videos y la revisión del informe no siempre generan commits.
 
 ##### Landing Page
 
-El repositorio [mindflow-landingPage](https://github.com/upc-pre-202620-1acc0238-4950-CogniTech/mindflow-landingPage) no registró commits nuevos durante el Sprint 3: el último commit sin merge de `develop` es del 16/10/2026 (`c4348a751408`). Por ello no se incluye una captura de este repositorio en esta sección; su captura acumulada figura en la sección inicial del informe (Figura 10.5).
+El repositorio [mindflow-landingPage](https://github.com/upc-pre-202620-1acc0238-4950-CogniTech/mindflow-landingPage) no registró commits nuevos durante el Sprint 3: el último commit sin merge de `develop` es del 16/10/2026 (`c4348a751408`). Por ello no se incluye una captura de este repositorio en esta sección; su captura acumulada figura en la sección inicial del informe (Figura 15).
 
 ##### Web Services
 
-En el repositorio [mindflow-backend](https://github.com/upc-pre-202620-1acc0238-4950-CogniTech/mindflow-backend), Güere Calero incorporó el análisis de sentimiento con Gemini y los endpoints de resumen semanal, nube de palabras y eliminación de adjuntos (`65c102ded14b`, 27/11/2026), y corrigió el orden de las entradas de un mismo día (`3fc3ca3172f8`, 29/11/2026). El 30/11/2026 hizo que toda cuenta inicie en Premium, con cambio de plan y exportación de reportes solo para Premium (`fad591fbea38`), y que la caché Redis falle rápido (`f693b86d82ff`) (Figura 171.14). Los 6 commits de Díaz De la Cruz que muestra la captura corresponden a Sprints anteriores.
+En el repositorio [mindflow-backend](https://github.com/upc-pre-202620-1acc0238-4950-CogniTech/mindflow-backend), Güere Calero incorporó el análisis de sentimiento con Gemini y los endpoints de resumen semanal, nube de palabras y eliminación de adjuntos (`65c102ded14b`, 27/11/2026), y corrigió el orden de las entradas de un mismo día (`3fc3ca3172f8`, 29/11/2026). El 30/11/2026 hizo que toda cuenta inicie en Premium, con cambio de plan y exportación de reportes solo para Premium (`fad591fbea38`), y que la caché Redis falle rápido (`f693b86d82ff`) (Figura 198). Los 6 commits de Díaz De la Cruz que muestra la captura corresponden a Sprints anteriores.
 
 <img src="assets/img/Insights/Insights_Backend_TB2.png" alt="Insights del repositorio mindflow-backend" width="800"/>
 
-*Figura 171.14. Team Collaboration Insights del repositorio `mindflow-backend`. La captura corresponde al período «Last 3 months» y también incluye los commits de los Sprints anteriores.*
+*Figura 198. Team Collaboration Insights del repositorio `mindflow-backend`. La captura corresponde al período «Last 3 months» y también incluye los commits de los Sprints anteriores.*
 
 ##### Mobile Application
 
-**Android Kotlin.** En el repositorio [mindflow-frontend](https://github.com/upc-pre-202620-1acc0238-4950-CogniTech/mindflow-frontend), Güere Calero reforzó la autenticación, la privacidad y los ajustes de la aplicación y retiró código sin uso (`772489737bd8`, 27/11/2026), y alineó el cliente OAuth de Google con el de la aplicación Flutter (`1537a79a776b`, 29/11/2026). El 30/11/2026 hizo que las cuentas locales inicien en Premium (`de54c01e1c1d`) y que la pantalla Planes cambie a Freemium desde la aplicación (`1f3910418030`) (Figura 171.15). Los commits de Cabrera Sotelo, Díaz De la Cruz y Limache Coronel que muestra la captura corresponden a Sprints anteriores.
+**Android Kotlin.** En el repositorio [mindflow-frontend](https://github.com/upc-pre-202620-1acc0238-4950-CogniTech/mindflow-frontend), Güere Calero reforzó la autenticación, la privacidad y los ajustes de la aplicación y retiró código sin uso (`772489737bd8`, 27/11/2026), y alineó el cliente OAuth de Google con el de la aplicación Flutter (`1537a79a776b`, 29/11/2026). El 30/11/2026 hizo que las cuentas locales inicien en Premium (`de54c01e1c1d`) y que la pantalla Planes cambie a Freemium desde la aplicación (`1f3910418030`) (Figura 199). Los commits de Cabrera Sotelo, Díaz De la Cruz y Limache Coronel que muestra la captura corresponden a Sprints anteriores.
 
 <img src="assets/img/Insights/Insights_Android_TB2.png" alt="Insights del repositorio mindflow-frontend" width="800"/>
 
-*Figura 171.15. Team Collaboration Insights del repositorio `mindflow-frontend`. La captura corresponde al período «Last 3 months» y también incluye los commits de los Sprints anteriores.*
+*Figura 199. Team Collaboration Insights del repositorio `mindflow-frontend`. La captura corresponde al período «Last 3 months» y también incluye los commits de los Sprints anteriores.*
 
-**Flutter.** En el repositorio [mindflow-mobile-flutter](https://github.com/upc-pre-202620-1acc0238-4950-CogniTech/mindflow-mobile-flutter) la captura muestra a tres integrantes (Figura 171.16), pero en el Sprint 3 los commits son de Güere Calero:
+**Flutter.** En el repositorio [mindflow-mobile-flutter](https://github.com/upc-pre-202620-1acc0238-4950-CogniTech/mindflow-mobile-flutter) la captura muestra a tres integrantes (Figura 200), pero en el Sprint 3 los commits son de Güere Calero:
 
 - Implementó las User Stories del Sprint: el acceso con Google (`04e8ca38e8a9`), y las etiquetas, el Diario sin conexión, el resumen semanal con IA, la nube de palabras y los recordatorios (`19a842504e19`), con la corrección de la zona horaria de los recordatorios (`1e3029b2840d`).
 - Realizó ajustes sobre la aplicación entregada: volver a pedir el PIN tras estar en segundo plano, recargar Hoy, Diario y Análisis al volver a su pestaña, y dejar solo las etiquetas en el detalle de la entrada (`d653849d9cd2`, `e174f0386e0b` y `ff96fdd56291`), además de corregir etiquetas en singular y actualizar la guía de instalación (`d693251129f6` y `75835bc56a48`).
@@ -6062,11 +6062,11 @@ En el repositorio [mindflow-backend](https://github.com/upc-pre-202620-1acc0238-
 
 <img src="assets/img/Insights/Insights_Flutter_TB2.png" alt="Insights del repositorio mindflow-mobile-flutter" width="800"/>
 
-*Figura 171.16. Team Collaboration Insights del repositorio `mindflow-mobile-flutter`. La captura corresponde al período «Last 3 months» y abarca todo el historial del repositorio, iniciado el 31/10/2026.*
+*Figura 200. Team Collaboration Insights del repositorio `mindflow-mobile-flutter`. La captura corresponde al período «Last 3 months» y abarca todo el historial del repositorio, iniciado el 31/10/2026.*
 
 ##### Informe
 
-En el repositorio [mindflow-report](https://github.com/upc-pre-202620-1acc0238-4950-CogniTech/mindflow-report) (Figura 10.1), el trabajo del Sprint 3 se distribuyó así: Güere Calero redactó la planificación del Sprint 3, las conclusiones y recomendaciones y las actualizaciones de la entrega (23/11/2026) y ajustó el informe tras la revisión de la entrega anterior (30/11/2026); Díaz De la Cruz subió el tablero del Sprint Backlog 3 y registró los líderes y colaboradores (28/11/2026); Cabrera Sotelo documentó la evidencia de desarrollo y la de pruebas, y redactó sus acciones de Student Outcome (30/11/2026); y Limache Coronel agregó la evidencia de ejecución y la documentación de los servicios (30/11/2026).
+En el repositorio [mindflow-report](https://github.com/upc-pre-202620-1acc0238-4950-CogniTech/mindflow-report) (Figura 11), el trabajo del Sprint 3 se distribuyó así: Güere Calero redactó la planificación del Sprint 3, las conclusiones y recomendaciones y las actualizaciones de la entrega (23/11/2026) y ajustó el informe tras la revisión de la entrega anterior (30/11/2026); Díaz De la Cruz subió el tablero del Sprint Backlog 3 y registró los líderes y colaboradores (28/11/2026); Cabrera Sotelo documentó la evidencia de desarrollo y la de pruebas, y redactó sus acciones de Student Outcome (30/11/2026); y Limache Coronel agregó la evidencia de ejecución y la documentación de los servicios (30/11/2026).
 
 
 ## 4.3. Validation Interviews
@@ -6076,14 +6076,14 @@ Las entrevistas de validación buscan conocer cómo usuarios reales de cada segm
  
 #### Segmentos a validar
  
-**Tabla 109. Diseño de Entrevistas — Segmentos a validar.**
+**Tabla 129. Diseño de Entrevistas — Segmentos a validar.**
 
 | Segmento | Perfil | Nº de entrevistas |
 |---|---|---|
 | Segmento A: Estudiantes Universitarios (*Tech-Native Scholars*) | Jóvenes de 18 a 25 años que cursan pregrado en entornos de alta exigencia académica | 3 |
 | Segmento B: Profesionales Jóvenes (*High-Performance Achievers*) | Adultos de 26 a 35 años en consolidación de carrera o mando medio | 3 |
  
-Se invitará a personas que no hayan participado en las entrevistas de descubrimiento de la sección 2.2 (Tabla 109).
+Se invitará a personas que no hayan participado en las entrevistas de descubrimiento de la sección 2.2 (Tablas 3 a 8).
  
 #### Elementos de la sesión
  
@@ -6091,7 +6091,7 @@ Se invitará a personas que no hayan participado en las entrevistas de descubrim
 2. **Aplicación móvil Android** (pantallas del Sprint 1).
 #### Flujos de la aplicación validados
  
-**Tabla 110. Diseño de Entrevistas — Flujos de la aplicación validados.**
+**Tabla 130. Diseño de Entrevistas — Flujos de la aplicación validados.**
 
 | Flujo | User Stories |
 |---|---|
@@ -6099,13 +6099,13 @@ Se invitará a personas que no hayan participado en las entrevistas de descubrim
 | Entrada de diario y retroalimentación empática de la IA | US11, US13 |
 | Creación y cumplimiento de hábitos | US21, US22 |
  
-Los flujos se ajustarán a las pantallas efectivamente implementadas en el Sprint 1 (Tabla 110).
+Los flujos se ajustarán a las pantallas efectivamente implementadas en el Sprint 1 (Tabla 78).
  
 #### Estructura de la sesión
  
-La estructura de cada sesión de entrevista sigue cuatro etapas (Tabla 111).
+La estructura de cada sesión de entrevista sigue cuatro etapas (Tabla 131).
 
-**Tabla 111. Diseño de Entrevistas — Estructura de la sesión.**
+**Tabla 131. Diseño de Entrevistas — Estructura de la sesión.**
 
 | Etapa | Duración aprox. | Descripción |
 |---|---|---|
@@ -6128,13 +6128,13 @@ La estructura de cada sesión de entrevista sigue cuatro etapas (Tabla 111).
 
 ### 4.3.2. Registro de Entrevistas
 
-A continuación se registran las cinco entrevistas de validación realizadas: tres al Segmento 1 (Tablas 112 a 114) y dos al Segmento 2 (Tablas 115 y 116).
+A continuación se registran las cinco entrevistas de validación realizadas: tres al Segmento 1 (Tablas 132 a 134) y dos al Segmento 2 (Tablas 135 y 136).
 
 #### Segmento 1: Estudiantes Universitarios
 
 ##### Entrevista 1
 
-**Tabla 112. Segmento 1: Estudiantes Universitarios — Entrevista 1.**
+**Tabla 132. Segmento 1: Estudiantes Universitarios — Entrevista 1.**
 
 | Campo | Detalle |
 |------|--------|
@@ -6151,7 +6151,7 @@ A continuación se registran las cinco entrevistas de validación realizadas: tr
 
 ##### Entrevista 2
 
-**Tabla 113. Segmento 1: Estudiantes Universitarios — Entrevista 2.**
+**Tabla 133. Segmento 1: Estudiantes Universitarios — Entrevista 2.**
 
 | Campo | Detalle |
 |------|--------|
@@ -6168,7 +6168,7 @@ A continuación se registran las cinco entrevistas de validación realizadas: tr
 
 ##### Entrevista 3
 
-**Tabla 114. Segmento 1: Estudiantes Universitarios — Entrevista 3.**
+**Tabla 134. Segmento 1: Estudiantes Universitarios — Entrevista 3.**
 
 | Campo | Detalle |
 |------|--------|
@@ -6187,7 +6187,7 @@ A continuación se registran las cinco entrevistas de validación realizadas: tr
 
 ##### Entrevista 1
 
-**Tabla 115. Segmento 2: Profesionales Jóvenes — Entrevista 1.**
+**Tabla 135. Segmento 2: Profesionales Jóvenes — Entrevista 1.**
 
 | Campo | Detalle |
 |------|--------|
@@ -6204,7 +6204,7 @@ A continuación se registran las cinco entrevistas de validación realizadas: tr
 
 ##### Entrevista 2
 
-**Tabla 116. Segmento 2: Profesionales Jóvenes — Entrevista 2.**
+**Tabla 136. Segmento 2: Profesionales Jóvenes — Entrevista 2.**
 
 | Campo | Detalle |
 |------|--------|
@@ -6221,13 +6221,13 @@ A continuación se registran las cinco entrevistas de validación realizadas: tr
 
 ### 4.3.3. Evaluaciones según heurísticas
 
-Esta sección presenta la evaluación de User Experience de MindFlow a partir de las sesiones de validación descritas en la sección 4.3.2, siguiendo el formato del Anexo E del enunciado del trabajo final. La evaluación considera tres ejes: **Usabilidad** (las 10 heurísticas de Nielsen), **Inclusive Design** (principios de Inclusive Design Principles) y **Information Architecture** (findable, usable, credible). Los hallazgos provienen de dos fuentes, que se indican en cada problema: lo expresado por los entrevistados durante la sesión y la revisión que realizó el equipo auditor sobre la Landing Page y la aplicación móvil Android, contrastada con el código fuente y con las capturas de pantalla de la aplicación (Tabla 117).
+Esta sección presenta la evaluación de User Experience de MindFlow a partir de las sesiones de validación descritas en la sección 4.3.2, siguiendo el formato del Anexo E del enunciado del trabajo final. La evaluación considera tres ejes: **Usabilidad** (las 10 heurísticas de Nielsen), **Inclusive Design** (principios de Inclusive Design Principles) y **Information Architecture** (findable, usable, credible). Los hallazgos provienen de dos fuentes, que se indican en cada problema: lo expresado por los entrevistados durante la sesión y la revisión que realizó el equipo auditor sobre la Landing Page y la aplicación móvil Android, contrastada con el código fuente y con las capturas de pantalla de la aplicación (Tabla 137).
 
 #### UX Heuristics & Principles Evaluation
 
 **Usability - Inclusive Design - Information Architecture**
 
-**Tabla 117. Evaluación según Heurísticas — Datos generales de la evaluación.**
+**Tabla 137. Evaluación según Heurísticas — Datos generales de la evaluación.**
 
 | Campo | Detalle |
 |---|---|
@@ -6263,9 +6263,9 @@ No están incluidas en esta versión de la evaluación las siguientes tareas:
 
 #### Escala de severidad
 
-Los problemas se puntúan con la siguiente escala (Tabla 118).
+Los problemas se puntúan con la siguiente escala (Tabla 138).
 
-**Tabla 118. Evaluación según Heurísticas — Escala de severidad.**
+**Tabla 138. Evaluación según Heurísticas — Escala de severidad.**
 
 | Nivel | Descripción |
 |---|---|
@@ -6276,9 +6276,9 @@ Los problemas se puntúan con la siguiente escala (Tabla 118).
 
 #### Tabla resumen
 
-La Tabla 119 resume los 16 problemas identificados, ordenados según su numeración y severidad.
+La Tabla 139 resume los 16 problemas identificados, ordenados según su numeración y severidad.
 
-**Tabla 119. Evaluación según Heurísticas — Resumen de problemas identificados.**
+**Tabla 139. Evaluación según Heurísticas — Resumen de problemas identificados.**
 
 | # | Problema | Severidad | Heurística/Principio violada(o) |
 |---|---|---|---|
@@ -6308,12 +6308,12 @@ La Tabla 119 resume los 16 problemas identificados, ordenados según su numeraci
 **Origen:** Entrevistas a los Segmentos 1 y 2.
 
 **Problema:**
-Ambos entrevistados dudaron sobre el alcance real de la IA. El entrevistado del Segmento 1 no tuvo claro si funciona como un terapeuta formal o solo como un asistente de reflexión, y el entrevistado del Segmento 2 se preguntó si el chat es una bitácora interactiva o una sesión de coaching continuo. La pantalla de Inicio presenta a "MindFlow AI" con un saludo cercano ("estoy aquí para escucharte"). La aclaración de que MindFlow no reemplaza la atención profesional ni constituye un diagnóstico clínico existe únicamente dentro de los Términos y Condiciones, pero no aparece en el flujo de uso de la aplicación (Inicio ni chat), por lo que el usuario no la ve (Figura 171).
+Ambos entrevistados dudaron sobre el alcance real de la IA. El entrevistado del Segmento 1 no tuvo claro si funciona como un terapeuta formal o solo como un asistente de reflexión, y el entrevistado del Segmento 2 se preguntó si el chat es una bitácora interactiva o una sesión de coaching continuo. La pantalla de Inicio presenta a "MindFlow AI" con un saludo cercano ("estoy aquí para escucharte"). La aclaración de que MindFlow no reemplaza la atención profesional ni constituye un diagnóstico clínico existe únicamente dentro de los Términos y Condiciones, pero no aparece en el flujo de uso de la aplicación (Inicio ni chat), por lo que el usuario no la ve (Figura 201).
 
 <p align="center">
 <img src="assets/img/heuristics/app-22-inicio-chat-ia.jpeg" alt="Problema 1: pantalla de Inicio con el chat de IA" width="180"/>
 
-*Figura 171. Pantalla de Inicio: la IA se presenta sin indicar su alcance.*
+*Figura 201. Pantalla de Inicio: la IA se presenta sin indicar su alcance.*
 </p>
 
 **Recomendación:**
@@ -6326,18 +6326,18 @@ Llevar la aclaración de los Términos y Condiciones a un aviso breve en el onbo
 **Origen:** Entrevistas a los Segmentos 1 y 2.
 
 **Problema:**
-Los dos entrevistados señalaron que su desconfianza vendría de no saber si sus reflexiones se usan para entrenar modelos de terceros o quedan expuestas. En la pantalla de registro solo se indica "Datos encriptados con AES-256" junto con los enlaces a Términos de Servicio y Política de Privacidad. La Política de Privacidad indica que los datos se usan para generar observaciones con IA y que el contenido del diario no se vende a terceros, pero ni ella, ni el mensaje del registro, ni la sección de Privacidad de Ajustes mencionan que el texto se envía a un proveedor externo de IA ni si se utiliza para entrenar modelos. El entrevistado del Segmento 2 señaló además que una política ambigua sobre APIs externas le restaría confianza (Figuras 172 y 173).
+Los dos entrevistados señalaron que su desconfianza vendría de no saber si sus reflexiones se usan para entrenar modelos de terceros o quedan expuestas. En la pantalla de registro solo se indica "Datos encriptados con AES-256" junto con los enlaces a Términos de Servicio y Política de Privacidad. La Política de Privacidad indica que los datos se usan para generar observaciones con IA y que el contenido del diario no se vende a terceros, pero ni ella, ni el mensaje del registro, ni la sección de Privacidad de Ajustes mencionan que el texto se envía a un proveedor externo de IA ni si se utiliza para entrenar modelos. El entrevistado del Segmento 2 señaló además que una política ambigua sobre APIs externas le restaría confianza (Figuras 202 y 203).
 
 <p align="center">
 <img src="assets/img/heuristics/app-03-registro.jpeg" alt="Problema 2: pantalla de registro" width="180"/>
 
-*Figura 172. Registro: el mensaje de privacidad solo menciona el cifrado.*
+*Figura 202. Registro: el mensaje de privacidad solo menciona el cifrado.*
 </p>
 
 <p align="center">
 <img src="assets/img/heuristics/app-06-ajustes-privacidad.jpeg" alt="Problema 2: ajustes de privacidad" width="180"/>
 
-*Figura 173. Ajustes de privacidad: sin información sobre el procesamiento por terceros.*
+*Figura 203. Ajustes de privacidad: sin información sobre el procesamiento por terceros.*
 </p>
 
 **Recomendación:**
@@ -6350,18 +6350,18 @@ Agregar en el registro y en Ajustes de Privacidad un texto claro, con enlace a l
 **Origen:** Revisión del equipo auditor.
 
 **Problema:**
-Los botones principales ("Ingresar a MindFlow", "Crear mi cuenta", "Guardar Registro") usan texto blanco sobre un degradado de #4F8DF5 a #6ED3A3. La relación de contraste del blanco es de 3.25:1 en el extremo azul y de 1.82:1 en el extremo verde. Los botones "+ Añadir" y "+ Crear" de Hábitos usan texto blanco sobre #6ED3A3 (1.82:1). WCAG 2.1 exige como mínimo 4.5:1 para texto normal y 3:1 para texto grande, por lo que las personas con baja visión o que usan la aplicación bajo luz intensa pueden no leer las acciones principales (Figuras 174 y 175).
+Los botones principales ("Ingresar a MindFlow", "Crear mi cuenta", "Guardar Registro") usan texto blanco sobre un degradado de #4F8DF5 a #6ED3A3. La relación de contraste del blanco es de 3.25:1 en el extremo azul y de 1.82:1 en el extremo verde. Los botones "+ Añadir" y "+ Crear" de Hábitos usan texto blanco sobre #6ED3A3 (1.82:1). WCAG 2.1 exige como mínimo 4.5:1 para texto normal y 3:1 para texto grande, por lo que las personas con baja visión o que usan la aplicación bajo luz intensa pueden no leer las acciones principales (Figuras 204 y 205).
 
 <p align="center">
 <img src="assets/img/heuristics/app-01-login.jpeg" alt="Problema 3: botón de inicio de sesión" width="180"/>
 
-*Figura 174. Inicio de sesión: botón principal con texto blanco sobre degradado.*
+*Figura 204. Inicio de sesión: botón principal con texto blanco sobre degradado.*
 </p>
 
 <p align="center">
 <img src="assets/img/heuristics/app-17-habitos-sugerencias-ia.jpeg" alt="Problema 3: sugerencias de IA con botones Añadir" width="180"/>
 
-*Figura 175. Sugerencias de IA: botones "Añadir" con texto blanco sobre verde claro.*
+*Figura 205. Sugerencias de IA: botones "Añadir" con texto blanco sobre verde claro.*
 </p>
 
 **Recomendación:**
@@ -6374,18 +6374,18 @@ Usar texto oscuro (#1F2937) sobre los fondos verdes claros o un tono más oscuro
 **Origen:** Revisión del equipo auditor sobre el código de la Landing Page.
 
 **Problema:**
-Las 13 imágenes de la Landing Page tienen el atributo `alt` vacío (`alt=""`), incluidas las capturas de la aplicación en la sección "Así se ve MindFlow en tu teléfono" y las fotos del equipo en la página "Nosotros". Un lector de pantalla las omite, por lo que una persona con discapacidad visual no recibe la información de las capturas ni de los integrantes. Una captura sí tiene un nombre visible debajo, pero no describe su contenido (Figuras 176 y 177).
+Las 13 imágenes de la Landing Page tienen el atributo `alt` vacío (`alt=""`), incluidas las capturas de la aplicación en la sección "Así se ve MindFlow en tu teléfono" y las fotos del equipo en la página "Nosotros". Un lector de pantalla las omite, por lo que una persona con discapacidad visual no recibe la información de las capturas ni de los integrantes. Una captura sí tiene un nombre visible debajo, pero no describe su contenido (Figuras 206 y 207).
 
 <p align="center">
 <img src="assets/img/heuristics/landing-01-capturas.png" alt="Problema 4: sección de capturas de la Landing Page" width="180"/>
 
-*Figura 176. Landing Page: capturas de la aplicación sin texto alternativo.*
+*Figura 206. Landing Page: capturas de la aplicación sin texto alternativo.*
 </p>
 
 <p align="center">
 <img src="assets/img/heuristics/landing-02-equipo.png" alt="Problema 4: página Nosotros" width="180"/>
 
-*Figura 177. Página Nosotros: fotos del equipo sin texto alternativo.*
+*Figura 207. Página Nosotros: fotos del equipo sin texto alternativo.*
 </p>
 
 **Recomendación:**
@@ -6398,12 +6398,12 @@ Describir cada imagen informativa en su atributo `alt` (por ejemplo, "Pantalla d
 **Origen:** Entrevista al Segmento 1.
 
 **Problema:**
-El entrevistado del Segmento 1 indicó que no le quedó claro qué funcionalidades son exclusivas de Premium frente a Freemium hasta llegar a la pantalla de Planes. En el resto de la aplicación la distinción aparece solo de forma puntual: la tarjeta de exportación menciona "(Requiere Premium)" al final de una frase y Ajustes muestra únicamente la lista del plan actual (Figura 178).
+El entrevistado del Segmento 1 indicó que no le quedó claro qué funcionalidades son exclusivas de Premium frente a Freemium hasta llegar a la pantalla de Planes. En el resto de la aplicación la distinción aparece solo de forma puntual: la tarjeta de exportación menciona "(Requiere Premium)" al final de una frase y Ajustes muestra únicamente la lista del plan actual (Figura 208).
 
 <p align="center">
 <img src="assets/img/heuristics/app-07-ajustes-suscripcion.jpeg" alt="Problema 5: tarjeta de suscripción en Ajustes" width="180"/>
 
-*Figura 178. Ajustes: la tarjeta de suscripción lista los beneficios sin compararlos con el plan gratuito.*
+*Figura 208. Ajustes: la tarjeta de suscripción lista los beneficios sin compararlos con el plan gratuito.*
 </p>
 
 **Recomendación:**
@@ -6416,12 +6416,12 @@ Identificar las funciones Premium con una etiqueta visible (por ejemplo, una ins
 **Origen:** Revisión del equipo auditor.
 
 **Problema:**
-Con la cuenta evaluada, Ajustes muestra "Plan Actual: Premium", pero la tarjeta "Exportar Reportes Clínicos" de Analíticas mantiene el texto "(Requiere Premium)". El mensaje es contradictorio: el usuario puede dudar de si su suscripción está activa o de si podrá usar la función (Figura 179).
+Con la cuenta evaluada, Ajustes muestra "Plan Actual: Premium", pero la tarjeta "Exportar Reportes Clínicos" de Analíticas mantiene el texto "(Requiere Premium)". El mensaje es contradictorio: el usuario puede dudar de si su suscripción está activa o de si podrá usar la función (Figura 209).
 
 <p align="center">
 <img src="assets/img/heuristics/app-13-analiticas-exportar.jpeg" alt="Problema 6: tarjeta de exportación en Analíticas" width="180"/>
 
-*Figura 179. Analíticas: la tarjeta de exportación indica "Requiere Premium" aunque el plan actual es Premium.*
+*Figura 209. Analíticas: la tarjeta de exportación indica "Requiere Premium" aunque el plan actual es Premium.*
 </p>
 
 **Recomendación:**
@@ -6434,18 +6434,18 @@ Mostrar el texto "(Requiere Premium)" únicamente a los usuarios del plan gratui
 **Origen:** Entrevista al Segmento 2.
 
 **Problema:**
-El entrevistado del Segmento 2 no tuvo claro si el cálculo de las analíticas se procesa localmente en su teléfono o se sincroniza en la nube. Las pantallas de Analíticas y Tendencias muestran resúmenes y gráficas, pero no informan el estado de la sincronización ni el origen de los datos (Figuras 180 y 181).
+El entrevistado del Segmento 2 no tuvo claro si el cálculo de las analíticas se procesa localmente en su teléfono o se sincroniza en la nube. Las pantallas de Analíticas y Tendencias muestran resúmenes y gráficas, pero no informan el estado de la sincronización ni el origen de los datos (Figuras 210 y 211).
 
 <p align="center">
 <img src="assets/img/heuristics/app-10-analiticas-resumen.jpeg" alt="Problema 7: resumen semanal de Analíticas" width="180"/>
 
-*Figura 180. Analíticas: el resumen no indica el origen ni el estado de sincronización de los datos.*
+*Figura 210. Analíticas: el resumen no indica el origen ni el estado de sincronización de los datos.*
 </p>
 
 <p align="center">
 <img src="assets/img/heuristics/app-12-analiticas-nube-tendencias.jpeg" alt="Problema 7: nube de palabras y tendencias" width="180"/>
 
-*Figura 181. Analíticas: nube de palabras y tendencias sin indicador de sincronización.*
+*Figura 211. Analíticas: nube de palabras y tendencias sin indicador de sincronización.*
 </p>
 
 **Recomendación:**
@@ -6458,12 +6458,12 @@ Agregar un indicador discreto de estado (por ejemplo, "Sincronizado hace 2 min" 
 **Origen:** Entrevistas a los Segmentos 1 y 2.
 
 **Problema:**
-El entrevistado del Segmento 1 pidió recordatorios más personalizables y el entrevistado del Segmento 2 esperaba una notificación configurable según su jornada laboral para registrar su ánimo al terminar la tarde. En Ajustes, "Recordatorios de Hábitos" es un único interruptor orientado a "hidratación y pausas", sin elegir horario, días ni tipo de recordatorio, y no existe un recordatorio para registrar el estado de ánimo (Figura 182).
+El entrevistado del Segmento 1 pidió recordatorios más personalizables y el entrevistado del Segmento 2 esperaba una notificación configurable según su jornada laboral para registrar su ánimo al terminar la tarde. En Ajustes, "Recordatorios de Hábitos" es un único interruptor orientado a "hidratación y pausas", sin elegir horario, días ni tipo de recordatorio, y no existe un recordatorio para registrar el estado de ánimo (Figura 212).
 
 <p align="center">
 <img src="assets/img/heuristics/app-06-ajustes-privacidad.jpeg" alt="Problema 8: ajustes de privacidad y experiencia" width="180"/>
 
-*Figura 182. Ajustes: el recordatorio es un único interruptor sin opciones de horario.*
+*Figura 212. Ajustes: el recordatorio es un único interruptor sin opciones de horario.*
 </p>
 
 **Recomendación:**
@@ -6476,12 +6476,12 @@ Permitir elegir la hora y los días de los recordatorios, y agregar un recordato
 **Origen:** Revisión del equipo auditor, contrastada con el código de la aplicación.
 
 **Problema:**
-El campo de fecha del historial emocional muestra el texto "mm/dd/yyyy" y el código aplica el patrón `MM/dd/yyyy`, propio de Estados Unidos, aunque la aplicación está en español latinoamericano. Un usuario peruano puede interpretar mal el valor (por ejemplo, 07/10 como 10 de julio) y filtrar por una fecha equivocada (Figura 183).
+El campo de fecha del historial emocional muestra el texto "mm/dd/yyyy" y el código aplica el patrón `MM/dd/yyyy`, propio de Estados Unidos, aunque la aplicación está en español latinoamericano. Un usuario peruano puede interpretar mal el valor (por ejemplo, 07/10 como 10 de julio) y filtrar por una fecha equivocada (Figura 213).
 
 <p align="center">
 <img src="assets/img/heuristics/app-20-diario-calendario.jpeg" alt="Problema 9: filtro de fecha del historial" width="180"/>
 
-*Figura 183. Historial emocional: el filtro de fecha usa el formato mm/dd/yyyy.*
+*Figura 213. Historial emocional: el filtro de fecha usa el formato mm/dd/yyyy.*
 </p>
 
 **Recomendación:**
@@ -6494,18 +6494,18 @@ Dar formato a la fecha según el idioma y la región del dispositivo (dd/MM/yyyy
 **Origen:** Revisión del equipo auditor.
 
 **Problema:**
-El botón flotante del chat con la IA se mantiene fijo en la esquina inferior derecha y cubre parte del contenido en varias pantallas: oculta el botón "Exportar CSV" en Analíticas, el borde del botón "Micro-meditación (3 min)" en Inicio y la leyenda "Negativo" del calendario. Para usar esas acciones el usuario debe desplazar la pantalla hasta una posición donde el botón no las cubra (Figuras 184 y 185).
+El botón flotante del chat con la IA se mantiene fijo en la esquina inferior derecha y cubre parte del contenido en varias pantallas: oculta el botón "Exportar CSV" en Analíticas, el borde del botón "Micro-meditación (3 min)" en Inicio y la leyenda "Negativo" del calendario. Para usar esas acciones el usuario debe desplazar la pantalla hasta una posición donde el botón no las cubra (Figuras 214 y 215).
 
 <p align="center">
 <img src="assets/img/heuristics/app-13-analiticas-exportar.jpeg" alt="Problema 10: botón flotante sobre Exportar CSV" width="180"/>
 
-*Figura 184. Analíticas: el botón flotante cubre el botón "Exportar CSV".*
+*Figura 214. Analíticas: el botón flotante cubre el botón "Exportar CSV".*
 </p>
 
 <p align="center">
 <img src="assets/img/heuristics/app-23-inicio-intervenciones.jpeg" alt="Problema 10: botón flotante sobre Intervenciones Rápidas" width="180"/>
 
-*Figura 185. Inicio: el botón flotante cubre la acción "Micro-meditación (3 min)".*
+*Figura 215. Inicio: el botón flotante cubre la acción "Micro-meditación (3 min)".*
 </p>
 
 **Recomendación:**
@@ -6518,18 +6518,18 @@ Agregar un espacio inferior al final de las listas para que el contenido nunca q
 **Origen:** Revisión del equipo auditor.
 
 **Problema:**
-En Hábitos, las pestañas "Mis Rutinas", "Sugerencias de IA" e "Historial" no caben en el ancho de la pantalla. Al abrir la pantalla solo se ve una parte de la tercera pestaña (un trazo), y al seleccionar "Historial" la primera queda cortada ("nas"). Sin un indicador de desplazamiento, un usuario puede no descubrir que existe el historial de hábitos (Figuras 186 y 187).
+En Hábitos, las pestañas "Mis Rutinas", "Sugerencias de IA" e "Historial" no caben en el ancho de la pantalla. Al abrir la pantalla solo se ve una parte de la tercera pestaña (un trazo), y al seleccionar "Historial" la primera queda cortada ("nas"). Sin un indicador de desplazamiento, un usuario puede no descubrir que existe el historial de hábitos (Figuras 216 y 217).
 
 <p align="center">
 <img src="assets/img/heuristics/app-15-habitos-rutinas.jpeg" alt="Problema 11: pestañas de Hábitos" width="180"/>
 
-*Figura 186. Hábitos: la tercera pestaña no es visible al abrir la pantalla.*
+*Figura 216. Hábitos: la tercera pestaña no es visible al abrir la pantalla.*
 </p>
 
 <p align="center">
 <img src="assets/img/heuristics/app-19-habitos-historial.jpeg" alt="Problema 11: pestaña Historial" width="180"/>
 
-*Figura 187. Hábitos: al seleccionar "Historial" la primera pestaña queda cortada.*
+*Figura 217. Hábitos: al seleccionar "Historial" la primera pestaña queda cortada.*
 </p>
 
 **Recomendación:**
@@ -6542,18 +6542,18 @@ Ajustar los textos y el espaciado para que las tres pestañas se vean completas,
 **Origen:** Revisión del equipo auditor, contrastada con el código de la aplicación.
 
 **Problema:**
-La casilla de la lista "Hábitos Diarios" mide 20 dp y el ícono para mostrar u ocultar la contraseña mide 24 dp, por debajo de los 48 dp recomendados por Material Design y WCAG para áreas táctiles. Usar la aplicación con una sola mano, en movimiento o con dificultades motoras aumenta la probabilidad de tocar mal (Figuras 188 y 189).
+La casilla de la lista "Hábitos Diarios" mide 20 dp y el ícono para mostrar u ocultar la contraseña mide 24 dp, por debajo de los 48 dp recomendados por Material Design y WCAG para áreas táctiles. Usar la aplicación con una sola mano, en movimiento o con dificultades motoras aumenta la probabilidad de tocar mal (Figuras 218 y 219).
 
 <p align="center">
 <img src="assets/img/heuristics/app-24-inicio-habitos.jpeg" alt="Problema 12: casilla de hábito diario" width="180"/>
 
-*Figura 188. Inicio: la casilla del hábito diario tiene un área táctil de 20 dp.*
+*Figura 218. Inicio: la casilla del hábito diario tiene un área táctil de 20 dp.*
 </p>
 
 <p align="center">
 <img src="assets/img/heuristics/app-01-login.jpeg" alt="Problema 12: ícono de contraseña" width="180"/>
 
-*Figura 189. Inicio de sesión: el ícono de mostrar contraseña tiene 24 dp.*
+*Figura 219. Inicio de sesión: el ícono de mostrar contraseña tiene 24 dp.*
 </p>
 
 **Recomendación:**
@@ -6566,18 +6566,18 @@ Mantener el tamaño visual de los controles, pero ampliar su área táctil a 48 
 **Origen:** Revisión del equipo auditor.
 
 **Problema:**
-La sección "Así se ve MindFlow en tu teléfono" se presenta como "Capturas reales de la app Android", pero las imágenes muestran una versión anterior: un menú lateral (Dashboard, Diario, Hábitos, Analíticas, Configuración) y datos de abril de 2026, mientras que la aplicación actual usa barra de navegación inferior. El visitante que descarga la aplicación encuentra una interfaz distinta de la que vio (Figuras 190 y 191).
+La sección "Así se ve MindFlow en tu teléfono" se presenta como "Capturas reales de la app Android", pero las imágenes muestran una versión anterior: un menú lateral (Dashboard, Diario, Hábitos, Analíticas, Configuración) y datos de abril de 2026, mientras que la aplicación actual usa barra de navegación inferior. El visitante que descarga la aplicación encuentra una interfaz distinta de la que vio (Figuras 220 y 221).
 
 <p align="center">
 <img src="assets/img/heuristics/landing-01-capturas.png" alt="Problema 13: capturas de la Landing Page" width="180"/>
 
-*Figura 190. Landing Page: capturas con menú lateral.*
+*Figura 220. Landing Page: capturas con menú lateral.*
 </p>
 
 <p align="center">
 <img src="assets/img/heuristics/app-22-inicio-chat-ia.jpeg" alt="Problema 13: Inicio de la aplicación actual" width="180"/>
 
-*Figura 191. Aplicación actual: Inicio con barra de navegación inferior.*
+*Figura 221. Aplicación actual: Inicio con barra de navegación inferior.*
 </p>
 
 **Recomendación:**
@@ -6590,12 +6590,12 @@ Reemplazar las capturas de la Landing Page por las de la versión vigente de la 
 **Origen:** Revisión del equipo auditor, contrastada con el código de la aplicación.
 
 **Problema:**
-El calendario del Diario comunica el estado de ánimo de cada día solo con color (positivo, neutral y negativo), y la leyenda usa un texto de 12 sp. El color de "Neutral" (#FFD166) tiene una relación de contraste de 1.44:1 sobre fondo blanco y el verde de "Positivo" (#6ED3A3) de 1.82:1, por lo que las personas con baja visión o daltonismo pueden no distinguir los estados (Figura 192).
+El calendario del Diario comunica el estado de ánimo de cada día solo con color (positivo, neutral y negativo), y la leyenda usa un texto de 12 sp. El color de "Neutral" (#FFD166) tiene una relación de contraste de 1.44:1 sobre fondo blanco y el verde de "Positivo" (#6ED3A3) de 1.82:1, por lo que las personas con baja visión o daltonismo pueden no distinguir los estados (Figura 222).
 
 <p align="center">
 <img src="assets/img/heuristics/app-20-diario-calendario.jpeg" alt="Problema 14: leyenda del calendario" width="180"/>
 
-*Figura 192. Historial emocional: la leyenda del calendario se apoya solo en el color.*
+*Figura 222. Historial emocional: la leyenda del calendario se apoya solo en el color.*
 </p>
 
 **Recomendación:**
@@ -6608,12 +6608,12 @@ Complementar el color con un ícono o una forma distinta por estado (por ejemplo
 **Origen:** Revisión del equipo auditor.
 
 **Problema:**
-En el idioma español, algunos títulos permanecen en inglés: "AI Mood Journal", "Dynamic Habit Tracker" y "Smart Interventions" en la pantalla de registro y en la tarjeta de suscripción, mientras que el resto de la interfaz está en español. Es una inconsistencia menor que no impide completar las tareas (Figura 193).
+En el idioma español, algunos títulos permanecen en inglés: "AI Mood Journal", "Dynamic Habit Tracker" y "Smart Interventions" en la pantalla de registro y en la tarjeta de suscripción, mientras que el resto de la interfaz está en español. Es una inconsistencia menor que no impide completar las tareas (Figura 223).
 
 <p align="center">
 <img src="assets/img/heuristics/app-04-registro-beneficios.jpeg" alt="Problema 15: beneficios en la pantalla de registro" width="180"/>
 
-*Figura 193. Registro: títulos de beneficios en inglés dentro de una interfaz en español.*
+*Figura 223. Registro: títulos de beneficios en inglés dentro de una interfaz en español.*
 </p>
 
 **Recomendación:**
@@ -6626,12 +6626,12 @@ Traducir los títulos al español (por ejemplo, "Diario emocional con IA", "Segu
 **Origen:** Entrevistas a los Segmentos 1 y 2.
 
 **Problema:**
-El entrevistado del Segmento 1 esperaba poder registrar entradas mediante notas de voz y programar hábitos con integración a Google Calendar. El entrevistado del Segmento 2 propuso etiquetar las entradas por proyecto o cliente. La pantalla de Inicio solo permite escribir texto y elegir una de las categorías predefinidas (Estudios, Trabajo, Familia, Reflexión Personal, Salud) (Figura 194).
+El entrevistado del Segmento 1 esperaba poder registrar entradas mediante notas de voz y programar hábitos con integración a Google Calendar. El entrevistado del Segmento 2 propuso etiquetar las entradas por proyecto o cliente. La pantalla de Inicio solo permite escribir texto y elegir una de las categorías predefinidas (Estudios, Trabajo, Familia, Reflexión Personal, Salud) (Figura 224).
 
 <p align="center">
 <img src="assets/img/heuristics/app-22-inicio-chat-ia.jpeg" alt="Problema 16: registro de entrada en el diario" width="180"/>
 
-*Figura 194. Inicio: el registro admite solo texto y categorías predefinidas.*
+*Figura 224. Inicio: el registro admite solo texto y categorías predefinidas.*
 </p>
 
 **Recomendación:**
@@ -6639,9 +6639,9 @@ Incorporar en el roadmap el registro por dictado de voz, la sincronización de h
 
 #### Resumen de hallazgos
 
-La distribución de los problemas según su severidad (Tabla 120) y según el eje evaluado (Tabla 121) se muestra a continuación.
+La distribución de los problemas según su severidad (Tabla 140) y según el eje evaluado (Tabla 141) se muestra a continuación.
 
-**Tabla 120. Evaluación según Heurísticas — Resumen de hallazgos por severidad.**
+**Tabla 140. Evaluación según Heurísticas — Resumen de hallazgos por severidad.**
 
 | Severidad | Cantidad | Problemas |
 |---|---|---|
@@ -6650,7 +6650,7 @@ La distribución de los problemas según su severidad (Tabla 120) y según el ej
 | Severidad 3 | 4 | #1, #2, #3, #4 |
 | Severidad 4 | 0 | — |
 
-**Tabla 121. Evaluación según Heurísticas — Resumen de hallazgos por eje evaluado.**
+**Tabla 141. Evaluación según Heurísticas — Resumen de hallazgos por eje evaluado.**
 
 | Eje evaluado | Problemas |
 |---|---|
@@ -6662,9 +6662,9 @@ Los resultados indican que MindFlow no presenta problemas muy graves (severidad 
 
 ##### Estado de los hallazgos en la aplicación oficial
 
-Los 16 hallazgos son históricos: se evaluaron sobre la aplicación Android del Sprint 1. La Tabla 121.1 indica el estado final de cada uno en la aplicación Flutter, que es la oficial, y en la Landing Page: ocho quedaron atendidos, dos se atendieron en su mayoría o en parte (#12 y #14), uno no aplica (#9) y cinco se cierran sin cambios en esta versión (#4, #7, #10, #13 y #16) y quedan como oportunidades de mejora (Recomendación 7). Los estados se verificaron contra el código de `mindflow-mobile-flutter` y de `mindflow-landingPage`.
+Los 16 hallazgos son históricos: se evaluaron sobre la aplicación Android del Sprint 1. La Tabla 142 indica el estado final de cada uno en la aplicación Flutter, que es la oficial, y en la Landing Page: ocho quedaron atendidos, dos se atendieron en su mayoría o en parte (#12 y #14), uno no aplica (#9) y cinco se cierran sin cambios en esta versión (#4, #7, #10, #13 y #16) y quedan como oportunidades de mejora (Recomendación 7). Los estados se verificaron contra el código de `mindflow-mobile-flutter` y de `mindflow-landingPage`.
 
-**Tabla 121.1. Evaluación según Heurísticas — Estado de los hallazgos en la aplicación Flutter.**
+**Tabla 142. Evaluación según Heurísticas — Estado de los hallazgos en la aplicación Flutter.**
 
 | # | Severidad | Estado | Evidencia |
 |---|---|---|---|
@@ -6672,7 +6672,7 @@ Los 16 hallazgos son históricos: se evaluaron sobre la aplicación Android del 
 | 2 | 3 | Atendido: Ajustes explica que el contenido del diario se guarda cifrado en el servidor y que se envían fragmentos de texto al servicio de IA (Gemini). | Pantalla Ajustes; garantías en el Anexo B |
 | 3 | 3 | Atendido: el botón principal es blanco sobre `#2B6AD9`, con relación de contraste de 5,04:1 (mínimo AA: 4,5:1). | `app_theme.dart` |
 | 4 | 3 | Cerrado sin cambios: la Landing Page no cambió desde el 16/10/2026 y las 7 imágenes de `index.html` mantienen el texto alternativo vacío. | `index.html` de `mindflow-landingPage` |
-| 5 | 2 | Atendido: la pantalla Planes lista lo que incluye cada plan. | Tabla 14.1 y pantalla Planes |
+| 5 | 2 | Atendido: la pantalla Planes lista lo que incluye cada plan. | Tabla 15 y pantalla Planes |
 | 6 | 2 | Atendido: una cuenta Premium exporta directamente y solo una cuenta Freemium ve el diálogo «Función Premium». | Pruebas de planes de `mindflow-mobile-flutter` |
 | 7 | 2 | Cerrado sin cambios: Análisis no indica si los datos se calculan en el dispositivo o en el servidor; los calcula el servidor. | `insights_page.dart` |
 | 8 | 2 | Atendido: Ajustes permite definir horario y frecuencia de los recordatorios (US27). | Sección 4.2.3.6 |
@@ -6698,11 +6698,11 @@ Los 16 hallazgos son históricos: se evaluaron sobre la aplicación Android del 
 2. El Style Guide, la Information Architecture y los wireframes/mock-ups del Capítulo III tradujeron de forma consistente los hallazgos del Lean UX Process (Capítulo I) en una experiencia concreta: los 8 User Flows diseñados para la Mobile Application cubren el recorrido completo de los dos User Personas (Jimena y Nordie) y están directamente trazados a las User Stories priorizadas en el Product Backlog.
 3. La evidencia del Sprint 1 (sección 4.2.1) muestra que el equipo construyó, en paralelo, el backend de los 8 Bounded Contexts —documentado con Swagger y desplegado en Railway (secciones 4.2.1.7 y 4.2.1.8)—, publicó el Landing Page en GitHub Pages (sección 4.1.4) y construyó las ocho vistas de la aplicación móvil que cubren el recorrido completo del usuario, desde el acceso hasta la gestión de la suscripción (sección 4.2.1.6).
 4. En el Sprint 2 (sección 4.2.2) el desarrollo de la Mobile Application se concentró en una nueva implementación en Flutter (`mindflow-mobile-flutter`), que desde entonces es la aplicación móvil oficial del producto. Sus commits en `develop` aportan evidencia de las nueve User Stories priorizadas sobre los Web Services reales: bloqueo por PIN, perfil y eliminación de cuenta (US04, US05 y US07), búsqueda y calendario del diario (US16 y US17), creación y cumplimiento de hábitos (US21 y US22), analíticas (US31) y soporte (US37) (sección 4.2.2.4). El backend se desplegó en un nuevo servicio de Railway desde la rama `develop`, y la aplicación se registró en Firebase, donde se observó la versión 1.0.0 en los dispositivos de prueba; el indicador de usuarios sin fallos del panel (100 %) cubre pocos usuarios y no sustituye las pruebas de aceptación (sección 4.2.2.8). La evidencia de pruebas del Sprint 2 fue limitada —un Widget Test de arranque y especificaciones Gherkin sin *step definitions* ni ejecución (sección 4.2.2.5)—, por lo que las pruebas automatizadas (US38) se incluyeron en el Sprint 3. El 30/11/2026 se ejecutaron además pruebas de aceptación de las nueve User Stories del Sprint 2 contra el backend desplegado (11 casos aprobados, sección 4.2.2.5); las especificaciones Gherkin siguen sin *step definitions*.
-5. La revisión de los tres repositorios posterior al Sprint 2 (17/11/2026) corrigió en el backend y en la aplicación Flutter el contrato de hábitos, las validaciones, el tratamiento de la sesión expirada y la eliminación de la cuenta, e incorporó pruebas automatizadas en ambos. Al contrastar el código con el Product Backlog (Tabla 14), el equipo planificó el Sprint 3 con las ocho User Stories que aún no estaban implementadas en la aplicación Flutter, 35 Story Points en total (sección 4.2.3.1). Como tecnología de aprendizaje autónomo, el equipo integró Firebase App Distribution con GitHub Actions, de modo que cada cambio en `develop` genera un APK firmado que se distribuye a los testers (secciones 4.1.4 y 4.2.3). Al cierre del Sprint, el Sprint Backlog 3 registra sus ocho User Stories y sus 23 tareas como completadas (Tabla 110): la aplicación Flutter incorpora el acceso con Google, el Diario sin conexión con etiquetas, el resumen semanal generado por IA, la nube de palabras y los recordatorios de hábitos e hidratación (sección 4.2.3.6). Las pruebas automatizadas se ejecutaron con 79 de 79 casos aprobados en Flutter (más 11 omitidas) y 73 de 73 en los Web Services (sección 4.2.3.5), y la documentación OpenAPI desplegada declara 75 operaciones sobre 53 rutas (sección 4.2.3.7).
+5. La revisión de los tres repositorios posterior al Sprint 2 (17/11/2026) corrigió en el backend y en la aplicación Flutter el contrato de hábitos, las validaciones, el tratamiento de la sesión expirada y la eliminación de la cuenta, e incorporó pruebas automatizadas en ambos. Al contrastar el código con el Product Backlog (Tabla 14), el equipo planificó el Sprint 3 con las ocho User Stories que aún no estaban implementadas en la aplicación Flutter, 35 Story Points en total (sección 4.2.3.1). Como tecnología de aprendizaje autónomo, el equipo integró Firebase App Distribution con GitHub Actions, de modo que cada cambio en `develop` genera un APK firmado que se distribuye a los testers (secciones 4.1.4 y 4.2.3). Al cierre del Sprint, el Sprint Backlog 3 registra sus ocho User Stories y sus 23 tareas como completadas (Tabla 113): la aplicación Flutter incorpora el acceso con Google, el Diario sin conexión con etiquetas, el resumen semanal generado por IA, la nube de palabras y los recordatorios de hábitos e hidratación (sección 4.2.3.6). Las pruebas automatizadas se ejecutaron con 79 de 79 casos aprobados en Flutter (más 11 omitidas) y 73 de 73 en los Web Services (sección 4.2.3.5), y la documentación OpenAPI desplegada declara 75 operaciones sobre 53 rutas (sección 4.2.3.7).
 6. Las cinco entrevistas de validación realizadas (tres del Segmento 1: Valeria, Cristian y Joaquín; dos del Segmento 2: Juan y Aldo) confirman la propuesta de valor de MindFlow en ambos segmentos —desahogo rápido, intervenciones breves de bienestar y pausa de hábitos sin culpa en época de exámenes para estudiantes; cierre de jornada laboral y trazabilidad de patrones de estrés para profesionales— y coinciden en una misma preocupación de confianza: la privacidad y el tratamiento de los datos emocionales registrados, tanto en el cifrado local como en su paso por APIs externas de IA. Además, los estudiantes coinciden en que la aplicación debe ser rápida y sencilla, y en que las funciones principales deben mantenerse en el plan gratuito. Las cinco entrevistas quedaron registradas en el video App Validation, de 52 minutos y 39 segundos, cuya secuencia se detalla en la sección Video App Validation.
 7. Frente a los Problem Statements, los supuestos y las hipótesis del Lean UX Process (sección 1.2.2), la evidencia disponible permite concluir lo siguiente. Problem Statement 1 (apoyo emocional): la entrada de diario con respuesta empática de la IA y el chat con MindFlow AI están implementados sobre el backend, y los entrevistados valoraron el desahogo rápido; sin embargo, el Supuesto de Confianza se cumple solo de forma condicionada, porque aceptan compartir información vulnerable siempre que el producto aclare que no reemplaza a un profesional clínico y explique cómo se tratan sus textos (problemas #1 y #2 de la evaluación heurística). Problem Statement 2 (adherencia a hábitos): los hábitos, las sugerencias de IA y la pausa de hábitos según el nivel de estrés están implementados, y los estudiantes valoraron poder pausar hábitos sin culpa en época de exámenes. Las tres hipótesis, en cambio, se formularon con métricas de uso real que el equipo no pudo medir: la retención semanal superior al 40 % con más de tres sesiones por semana (Hipótesis 1), el 50 % de los usuarios con una alerta de alto estrés que abre la recomendación y la califica con 4 o 5 estrellas de utilidad percibida, que no equivale a una reducción del estrés (Hipótesis 2) y la conversión del 5 % al plan Premium (Hipótesis 3) requieren usuarios activos durante semanas o meses, y la aplicación solo se usó en dispositivos de prueba y con el pago de Stripe en modo de prueba. Por eso las hipótesis no pueden darse por confirmadas ni refutadas todavía: la validación con usuarios respalda la propuesta de valor, pero no sus métricas de éxito.
-8. La evaluación heurística (sección 4.3.3) identificó 16 problemas de Usabilidad, Inclusive Design e Information Architecture, de los cuales 4 son de severidad 3 ("problema mayor", Tabla 119): la falta de aclaración de que la IA es un asistente de reflexión y no un servicio clínico (problema #1), la falta de información sobre cómo se tratan los textos del diario al ser procesados por servicios externos de IA (problema #2), el contraste insuficiente de los botones principales (problema #3) y la ausencia de texto alternativo en las imágenes de la Landing Page (problema #4). Los problemas #1 y #2 coinciden directamente con la preocupación por privacidad expresada en las entrevistas de validación (conclusión 6), confirmando desde dos fuentes independientes que la confianza del usuario en el manejo de sus datos emocionales es un punto crítico en la experiencia de MindFlow. Los problemas #1 y #2 (alcance de la IA y tratamiento de los textos) y #3 (contraste de los botones) se asignaron a las tareas T16 y T17 del Sprint Backlog 2 (Tabla 92). La evaluación se realizó sobre la aplicación Android del Sprint 1; la Tabla 121.1 indica el estado final de cada hallazgo en la aplicación Flutter y en la Landing Page.
-9. Durante el Sprint 2 el equipo avanzó de forma articulada en la entrega: los analíticos de colaboración de GitHub (sección 4.2.2.9, Tabla 106) registran el desarrollo de la Mobile Application en Flutter y los ajustes de los demás repositorios de producto, y la planificación, la evidencia y las conclusiones del Sprint se documentaron en el informe con aportes de varios integrantes. Como ya señaló la retrospectiva del Sprint 1, existe espacio para distribuir de forma más equilibrada la ejecución de tareas en los repositorios de producto, de acuerdo con la matriz de líderes y colaboradores (Tabla 91), considerando además que los commits no recogen todo el aporte del equipo (diseño, entrevistas, grabación de videos y revisión del informe). Para la entrega TB2 las secciones del informe se repartieron entre los cinco integrantes, cada una en su propia rama de trabajo y con su Pull Request. En el Sprint 3, los analíticos de colaboración (sección 4.2.3.9, Tabla 110.13) muestran que los commits de la aplicación Flutter y de los Web Services siguieron concentrados en Güere Calero, mientras que el informe tuvo aportes de los cinco integrantes.
+8. La evaluación heurística (sección 4.3.3) identificó 16 problemas de Usabilidad, Inclusive Design e Information Architecture, de los cuales 4 son de severidad 3 ("problema mayor", Tabla 139): la falta de aclaración de que la IA es un asistente de reflexión y no un servicio clínico (problema #1), la falta de información sobre cómo se tratan los textos del diario al ser procesados por servicios externos de IA (problema #2), el contraste insuficiente de los botones principales (problema #3) y la ausencia de texto alternativo en las imágenes de la Landing Page (problema #4). Los problemas #1 y #2 coinciden directamente con la preocupación por privacidad expresada en las entrevistas de validación (conclusión 6), confirmando desde dos fuentes independientes que la confianza del usuario en el manejo de sus datos emocionales es un punto crítico en la experiencia de MindFlow. Los problemas #1 y #2 (alcance de la IA y tratamiento de los textos) y #3 (contraste de los botones) se asignaron a las tareas T16 y T17 del Sprint Backlog 2 (Tabla 93). La evaluación se realizó sobre la aplicación Android del Sprint 1; la Tabla 142 indica el estado final de cada hallazgo en la aplicación Flutter y en la Landing Page.
+9. Durante el Sprint 2 el equipo avanzó de forma articulada en la entrega: los analíticos de colaboración de GitHub (sección 4.2.2.9, Tabla 109) registran el desarrollo de la Mobile Application en Flutter y los ajustes de los demás repositorios de producto, y la planificación, la evidencia y las conclusiones del Sprint se documentaron en el informe con aportes de varios integrantes. Como ya señaló la retrospectiva del Sprint 1, existe espacio para distribuir de forma más equilibrada la ejecución de tareas en los repositorios de producto, de acuerdo con la matriz de líderes y colaboradores (Tabla 92), considerando además que los commits no recogen todo el aporte del equipo (diseño, entrevistas, grabación de videos y revisión del informe). Para la entrega TB2 las secciones del informe se repartieron entre los cinco integrantes, cada una en su propia rama de trabajo y con su Pull Request. En el Sprint 3, los analíticos de colaboración (sección 4.2.3.9, Tabla 128) muestran que los commits de la aplicación Flutter y de los Web Services siguieron concentrados en Güere Calero, mientras que el informe tuvo aportes de los cinco integrantes.
 
 ## Recomendaciones
 
@@ -6711,8 +6711,8 @@ Los 16 hallazgos son históricos: se evaluaron sobre la aplicación Android del 
 3. Priorizar en el Product Backlog posterior los vacíos que señalaron los segmentos y que no están implementados: notificaciones push con Firebase Cloud Messaging (los recordatorios del Sprint 3 se programan en el dispositivo), registro de entradas por voz e integración de los hábitos con un calendario externo. Incluir también la historia técnica US20 (registro de interacciones de IA), que quedó fuera del Sprint 3.
 4. Aprovechar que Flutter es multiplataforma para compilar, probar y distribuir la aplicación en iOS, que hoy solo se distribuye para Android, y mantener `mindflow-frontend` como referencia histórica del Sprint 1.
 5. Revisar, antes de abrir la aplicación a usuarios reales, los Términos y Condiciones y la Política de Privacidad (Anexo A) con asesoría legal, mantener visible el aviso de que MindFlow no reemplaza a un profesional de la salud y verificar periódicamente el borrado de datos al eliminar la cuenta y el tratamiento de los textos por el proveedor de IA, que fue la mayor preocupación de los entrevistados.
-6. Validar con usuarios de ambos segmentos qué funciones justifican el plan Premium: los estudiantes entrevistados pidieron mantener las funciones principales en el plan gratuito, lo que pone en riesgo la meta de conversión del 5 % (Hipótesis 3). Hoy la única función exclusiva de Premium es la exportación de reportes (Tabla 14.1). Antes de cobrar, la integración con Stripe debe pasar del modo de prueba al de producción.
-7. Repetir las entrevistas y la evaluación heurística sobre la aplicación Flutter oficial y atender los hallazgos cerrados sin cambios de la Tabla 121.1 (texto alternativo y capturas de la Landing Page, origen del cálculo de las analíticas, ubicación del chat y registro por voz), con prioridad en la accesibilidad (texto alternativo, áreas táctiles y leyenda del calendario).
+6. Validar con usuarios de ambos segmentos qué funciones justifican el plan Premium: los estudiantes entrevistados pidieron mantener las funciones principales en el plan gratuito, lo que pone en riesgo la meta de conversión del 5 % (Hipótesis 3). Hoy la única función exclusiva de Premium es la exportación de reportes (Tabla 15). Antes de cobrar, la integración con Stripe debe pasar del modo de prueba al de producción.
+7. Repetir las entrevistas y la evaluación heurística sobre la aplicación Flutter oficial y atender los hallazgos cerrados sin cambios de la Tabla 142 (texto alternativo y capturas de la Landing Page, origen del cálculo de las analíticas, ubicación del chat y registro por voz), con prioridad en la accesibilidad (texto alternativo, áreas táctiles y leyenda del calendario).
 8. Mantener en todos los repositorios el flujo GitFlow con ramas `feature/*`, Pull Requests y Conventional Commits, incluidos los ajustes posteriores a la integración de las funcionalidades principales, y contrastar a mitad de cada Sprint el reparto de tareas con los analíticos de colaboración de GitHub, registrando también el trabajo que no genera commits (diseño, entrevistas, pruebas y videos).
 
 ## Video App Validation
@@ -6726,10 +6726,10 @@ Este video reúne las cinco entrevistas de validación descritas en la sección 
 <p align="center">
 <img src="assets/img/video-validation/Video_App_Validation_AV2.png" alt="Fotograma del video App Validation durante la entrevista 5" width="700"/>
 
-*Figura 195. Fotograma del video App Validation, durante la entrevista 5 (Segmento 2).*
+*Figura 225. Fotograma del video App Validation, durante la entrevista 5 (Segmento 2).*
 </p>
 
-**Tabla 122. Video App Validation — Secuencia del video.**
+**Tabla 143. Video App Validation — Secuencia del video.**
 
 | Tiempo (hh:mm:ss) | Escena |
 |---|---|
@@ -6760,7 +6760,7 @@ Su propósito es comunicar de manera breve y atractiva las principales caracter�
 <p align="center">
 <img src="https://img.youtube.com/vi/kcir1Opjq90/hqdefault.jpg" alt="Vista previa del video About the Product de MindFlow" width="700"/>
 
-*Figura 196. Vista previa del video About the Product de MindFlow.*
+*Figura 226. Vista previa del video About the Product de MindFlow.*
 </p>
 
 ## Video About the team
@@ -6779,7 +6779,7 @@ Asimismo, complementa las evidencias del Student Outcome 7, destacando la adquis
 <p align="center">
 <img src="https://img.youtube.com/vi/Aq2nWZGpI1U/hqdefault.jpg" alt="Vista previa del video About the Team de CogniTech" width="700"/>
 
-*Figura 197. Vista previa del video About the Team de CogniTech.*
+*Figura 227. Vista previa del video About the Team de CogniTech.*
 </p>
 
 # Glosario
