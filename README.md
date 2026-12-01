@@ -34,7 +34,7 @@ Proyecto
 
 ### Integrantes
 
-<table style="border:none;border-collapse:collapse;width:auto;margin:6px 0 12px 0;">
+<table style="border:none;border-collapse:collapse;width:auto;margin:6px auto 12px auto;">
   <tr><th style="border:none;background:none;padding:2px 28px 6px 0;text-align:left;font-weight:bold;">Código</th><th style="border:none;background:none;padding:2px 28px 6px 0;text-align:left;font-weight:bold;">Apellidos y Nombres</th></tr>
   <tr><td style="border:none;background:none;padding:2px 28px 2px 0;text-align:left;font-weight:normal;">u202412462</td><td style="border:none;background:none;padding:2px 28px 2px 0;text-align:left;font-weight:normal;">Cabrera Sotelo, Camila Celeste</td></tr>
   <tr><td style="border:none;background:none;padding:2px 28px 2px 0;text-align:left;font-weight:normal;">u202410421</td><td style="border:none;background:none;padding:2px 28px 2px 0;text-align:left;font-weight:normal;">Diaz de la Cruz, Sebastian Gabriel</td></tr>

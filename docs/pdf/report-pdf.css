@@ -38,9 +38,9 @@ td {
   word-break: normal;
 }
 
-/* La primera columna (clase, endpoint, US) nunca queda más angosta que ~14 caracteres */
-th:first-child,
-td:first-child {
+/* La primera columna (clase, endpoint, US) de las tablas del informe nunca queda más angosta que ~14 caracteres */
+table:not([style]) th:first-child,
+table:not([style]) td:first-child {
   min-width: 14ch;
 }
 
