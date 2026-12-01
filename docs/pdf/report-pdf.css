@@ -38,10 +38,10 @@ td {
   word-break: normal;
 }
 
-/* La primera columna (clase, endpoint, US) nunca queda más angosta que ~17 caracteres */
+/* La primera columna (clase, endpoint, US) nunca queda más angosta que ~14 caracteres */
 th:first-child,
 td:first-child {
-  min-width: 17ch;
+  min-width: 14ch;
 }
 
 th {
@@ -81,9 +81,10 @@ li code {
   font-size: 0.95em;
 }
 
-/* Hash de commit u otro código dentro de un enlace: corto y sin partirse */
-td a code,
-th a code {
+/* Hash de commit dentro de un enlace: corto y sin partirse. Otros enlaces con código
+   (rutas de archivos largas) sí pueden partirse para que la tabla entre en la hoja. */
+td a[href*="/commit/"] code,
+th a[href*="/commit/"] code {
   white-space: nowrap;
   overflow-wrap: normal;
 }
