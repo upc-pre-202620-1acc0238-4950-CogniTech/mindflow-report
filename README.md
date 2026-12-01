@@ -5951,11 +5951,11 @@ Cada cambio integrado en la rama `develop` de [mindflow-backend](https://github.
 
 *Figura 171.21. Versiones de MindFlow Android en Firebase App Distribution, con la versión final del Sprint 3.*
 
-**3. Testers invitados.** La versión se distribuye al grupo `equipo-curso`, que reúne a los [COMPLETAR: número] testers invitados (Figura 171.22). Cada tester recibe un correo con la invitación y descarga la aplicación desde la aplicación *App Tester* de Firebase o desde el enlace del correo.
+**3. Testers invitados.** El proyecto tiene 2 verificadores registrados en App Distribution: Güere Calero, Fernando Julio y Díaz De la Cruz, Sebastián Gabriel. Las versiones se envían al grupo `equipo-curso`, que reúne a 1 de ellos (Figura 171.22). Cada tester recibe un correo con la invitación y descarga la aplicación desde la aplicación *App Tester* de Firebase o desde el enlace del correo.
 
 <img src="assets/img/deployment/13-firebase-app-distribution-testers.png" alt="Grupo de testers equipo-curso en Firebase App Distribution" width="700"/>
 
-*Figura 171.22. Grupo de testers `equipo-curso` en Firebase App Distribution.*
+*Figura 171.22. Verificadores registrados y grupo `equipo-curso` en Firebase App Distribution. Se ocultó el correo de uno de los verificadores.*
 
 **4. Versión instalada en los dispositivos de prueba.** La versión final se instaló desde Firebase App Distribution en los dispositivos de prueba del equipo, conectada a los Web Services desplegados en Railway (Figura 171.23). Es la versión usada en la evidencia de ejecución de la sección 4.2.3.6.
 
