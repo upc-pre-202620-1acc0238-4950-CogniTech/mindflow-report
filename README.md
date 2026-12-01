@@ -582,6 +582,9 @@ En el siguiente cuadro se describe las acciones realizadas y enunciados de concl
       <u>AV2</u><br>
       Actualizó sus conocimientos sobre trazabilidad de entregables, control de versiones y aseguramiento de calidad al contrastar el Sprint Backlog 2 con los historiales de los repositorios backend, Android Kotlin/Jetpack Compose, Flutter y Landing Page. Diferenció la aplicación Android original de la nueva implementación móvil en Flutter, relacionó los commits verificables con las User Stories priorizadas y revisó la evidencia de pruebas unitarias y de widget. Aplicó estos hallazgos para documentar de forma precisa la evidencia del Sprint Review, separando implementaciones confirmadas de pruebas y resultados aún pendientes.
       <br><br>
+      <u>TB2</u><br>
+      Actualizó y aplicó sus conocimientos en gestión ágil de proyectos mediante la elaboración de la matriz de líderes y colaboradores (sección 4.2.3.2) y del Sprint Backlog 3 (sección 4.2.3.3). Aplicó criterios de distribución de responsabilidades, descomposición de User Stories en tareas y seguimiento de actividades utilizando Trello. Asimismo, documentó la organización de ocho User Stories, 23 tareas y 35 Story Points, fortaleciendo sus competencias en planificación, coordinación de equipos y trazabilidad de entregables de software.
+      <br><br>
       <b>Güere Calero, Fernando Julio</b><br>
       <u>AV1</u><br>
       Investigó y aplicó por primera vez las técnicas de Big Picture EventStorming y EventStorming estratégico para modelar el dominio de negocio de MindFlow, adquiriendo conocimientos nuevos de Domain-Driven Design y aplicándolos en la identificación de los Bounded Contexts candidatos del proyecto.
@@ -657,6 +660,9 @@ En el siguiente cuadro se describe las acciones realizadas y enunciados de concl
       <br><br>
       <u>AV2</u><br>
       Reconoció la necesidad de aprender continuamente al identificar la coexistencia de una aplicación Android Kotlin/Jetpack Compose y una nueva aplicación Flutter/Dart dentro del mismo Sprint. Reforzó de manera autónoma la revisión de commits, diferencias, pruebas Unit, Widget, Integration y Acceptance, así como la especificación BDD en Gherkin. Al comprobar que el repositorio Flutter contiene un Widget Test versionado pero que no había resultados de ejecución disponibles en el entorno revisado ni suites automatizadas de integración o aceptación, identificó acciones pendientes para mejorar la automatización, la integración continua y la evidencia reproducible del producto.
+      <br><br>
+      <u>TB2</u><br>
+      Reconoció la necesidad de continuar aprendiendo al organizar las responsabilidades del equipo y documentar el Sprint Backlog 3, comprendiendo que la planificación ágil debe adaptarse a los requerimientos, capacidades y avances reales del proyecto. La elaboración de la matriz de líderes y colaboradores y el seguimiento de las User Stories mediante Trello le permitieron identificar la importancia de fortalecer sus conocimientos en estimación de esfuerzo, coordinación de equipos y verificación del cumplimiento de las tareas mediante evidencias. Esta experiencia reafirmó la necesidad del aprendizaje permanente para mejorar la gestión y ejecución de proyectos de software en entornos colaborativos.
       <br><br>
       <b>Güere Calero, Fernando Julio</b><br>
       <u>AV1</u><br>
